@@ -1,23 +1,20 @@
-12:02:15 Chasseur ORBE — annonces publiées du 21/11 13:02 au 28/11 13:02
-12:02:15 France Travail : identifiant 81 caractères (commence par PAR_ : oui), clé secrète 64 caractères
-12:02:16 France Travail : jeton refusé (portée « api_offresdemploiv2 o2dsoffre ») : 400 {"error_description":"Client authentication failed","error":"invalid_client"}
-12:02:17 France Travail : jeton refusé (portée « api_offresdemploiv2 ») : 400 {"error_description":"Client authentication failed","error":"invalid_client"}
-12:02:17 France Travail : connexion refusée (HTTP Error 400: Bad Request)
-12:05:32 France Travail (site) : 77 page(s) lue(s), 362 offre(s), 77 entreprise(s) nouvelle(s) sur la période
-12:06:33   LinkedIn « community manager » : erreur 429
-12:07:38   LinkedIn « social media manager » : erreur 429
-12:09:47   LinkedIn « chargé de communication » : erreur 429
-12:11:53   LinkedIn « chargé de communication digitale » : erreur 429
-12:15:06   LinkedIn « responsable marketing » : erreur 429
-12:17:14   LinkedIn « growth marketing » : erreur 429
-12:20:26   LinkedIn « webmaster » : erreur 429
-12:22:33   LinkedIn « développeur wordpress » : erreur 429
-12:24:01   LinkedIn « chargé e-commerce » : erreur 429
-12:26:53   LinkedIn « traffic manager » : erreur 429
-12:30:54   LinkedIn « chargé de marketing » : erreur 429
-12:33:00   LinkedIn « assistant communication » : erreur 429
-12:34:47   LinkedIn « webdesigner » : erreur 429
-12:35:52   LinkedIn « rédacteur web » : erreur 429
-12:37:42   LinkedIn « content manager » : erreur 429
-12:39:07   LinkedIn « chargé de projet web » : erreur 429
-12:39:07 LinkedIn : 314 offre(s) trouvée(s), 249 entreprise(s) nouvelle(s) ; lecture de 160 annonce(s)
+12:15:59 Chasseur ORBE — annonces publiées du 22/11 13:15 au 29/11 13:15
+12:15:59 France Travail : identifiant 81 caractères (commence par PAR_ : oui), clé secrète 64 caractères
+12:16:00 France Travail : jeton refusé (portée « api_offresdemploiv2 o2dsoffre ») : 400 {"error_description":"Client authentication failed","error":"invalid_client"}
+12:16:00 France Travail : jeton refusé (portée « api_offresdemploiv2 ») : 400 {"error_description":"Client authentication failed","error":"invalid_client"}
+12:16:00 France Travail : connexion refusée (HTTP Error 400: Bad Request)
+12:18:50 France Travail (site) : 77 page(s) lue(s), 361 offre(s), 76 entreprise(s) nouvelle(s) sur la période
+12:19:50   LinkedIn « community manager » : erreur 429
+12:29:54   LinkedIn « marketing digital » : erreur 429
+12:31:01   LinkedIn « responsable marketing » : erreur 429
+12:32:04   LinkedIn « growth marketing » : erreur 429
+12:33:29   LinkedIn « SEO » : erreur 429
+12:34:55   LinkedIn « webmaster » : erreur 429
+12:36:44   LinkedIn « développeur wordpress » : erreur 429
+12:38:10   LinkedIn « chargé e-commerce » : erreur 429
+12:39:36   LinkedIn « responsable e-commerce » : erreur 429
+12:42:03   LinkedIn « traffic manager » : erreur 429
+12:43:31   LinkedIn « assistant marketing » : erreur 429
+12:52:02   LinkedIn « webdesigner » : erreur 429
+12:54:59   LinkedIn « content manager » : erreur 429
+12:56:51 LinkedIn : 366 offre(s) trouvée(s), 285 entreprise(s) nouvelle(s) ; lecture de 160 annonce(s)
