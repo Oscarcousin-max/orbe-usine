@@ -1,158 +1,78 @@
-03:04:13 Demande : 20 site(s)
-03:04:13 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-03:04:14 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
-03:04:14 Départements : 33, 43, 44, 45, 46
-03:06:08     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:08:38     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-03:11:08     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-03:12:01 Carte : cuisinistes et salles de bain — 6 sans site noté et joignables
-03:12:03     note trop basse (< 50) : 1
-03:12:05     note trop basse (< 50) : 1
-03:12:07     note trop basse (< 50) : 1
-03:12:07     écarté : 20 salariés ou plus : 1
-03:12:07   2 notés 50/100 ou plus
-03:12:07     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:16:36     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-03:21:04     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-03:21:49     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-03:21:57     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:21:57   poseurs de sols, parqueteurs et menuisiers / 33 : carte illisible (HTTP Error 502: Bad Gateway)
-03:23:05     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:27:33     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-03:29:50     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:32:16     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-03:34:46     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-03:35:33     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-03:36:21 Carte : poseurs de sols, parqueteurs et menuisiers — 27 sans site noté et joignables
-03:36:25     note trop basse (< 50) : 4
-03:36:37     note trop basse (< 50) : 8
-03:36:37     écarté : entreprise fermée : 1
-03:36:37     écarté : 20 à 49 salariés : 1
-03:36:41     note trop basse (< 50) : 5
-03:36:41   8 notés 50/100 ou plus
-03:39:38 Carte : charpentiers, couvreurs et maçons — 41 sans site noté et joignables
-03:39:43     écarté : 20 à 49 salariés : 2
-03:39:43     note trop basse (< 50) : 2
-03:39:43     écarté : 20 salariés ou plus : 1
-03:39:44     note trop basse (< 50) : 2
-03:40:06     note trop basse (< 50) : 10
-03:40:06     écarté : entreprise fermée : 1
-03:40:06     écarté : association, organisme public ou société civile : 1
-03:40:11     note trop basse (< 50) : 8
-03:40:11   14 notés 50/100 ou plus
-03:41:31     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:46:01     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-03:50:29     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-03:51:05     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-03:55:34     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-03:59:51     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:00:38     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-04:00:46     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:00:46   peintres, plaquistes, carreleurs et menuisiers alu / 45 : carte illisible (HTTP Error 502: Bad Gateway)
-04:01:28 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 25 sans site noté et joignables
-04:01:48     note trop basse (< 50) : 18
-04:01:48     écarté : entreprise fermée : 3
-04:01:48     écarté : association, organisme public ou société civile : 1
-04:01:48   3 notés 50/100 ou plus
-04:01:48     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:06:17     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-04:10:45     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-04:11:24     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:15:52     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-04:20:07     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:21:06     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:23:11     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-04:27:40     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-04:28:11     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-04:29:14     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:33:43     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-04:36:21     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-04:36:57     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-04:38:21 Carte : paysagistes et créateurs de jardins — 11 sans site noté et joignables
-04:38:25     écarté : entreprise fermée : 2
-04:38:25     note trop basse (< 50) : 1
-04:38:29     note trop basse (< 50) : 6
-04:38:29   2 notés 50/100 ou plus
-04:38:29 29 candidats
-04:38:29 Commerce : Pinel père et fils (Saint-Vincent)
-04:38:30   écarté : Site trouvé : http://pinel-pere-et-fils.fr/
-04:38:30 Commerce : Maisons Alysia (?)
-04:38:34   écarté : Site trouvé : https://www.maisons-alysia.com/
-04:38:34 Commerce : Favreau Paysagiste (Couffé)
-04:38:34       DuckDuckGo : bloqué (202)
-04:38:38       Mojeek : HTTP Error 403: Forbidden
-04:38:40   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:38:40     modèles gemini : gemini-2.5-flash, gemini-2.5-pro, gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview
-04:41:23   photos : 4 (Unsplash)
-04:41:23     modèles groq : openai/gpt-oss-120b, openai/gpt-oss-safeguard-20b, whisper-large-v3, openai/gpt-oss-20b, meta-llama/llama-prompt-guard-2-22m, meta-llama/llama-prompt-guard-2-86m, canopylabs/orpheus-arabic-saudi, qwen/qwen3.8-27b, canopylabs/orpheus-v1-english, whisper-large-v3-turbo, allam-2-7b
-04:41:31   prêt : https://oscarcousin-max.github.io/orbe-usine/favreau-paysagiste/
-04:41:31 Commerce : Corbe (?)
-04:41:33       DuckDuckGo : bloqué (202)
-04:41:36       Mojeek : HTTP Error 403: Forbidden
-04:41:38   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:41:45     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:41:46     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:42:08   photos : 4 (Unsplash)
-04:42:15   prêt : https://oscarcousin-max.github.io/orbe-usine/corbe/
-04:42:15 Commerce : Corbard Jean Michel (?)
-04:42:15       DuckDuckGo : bloqué (202)
-04:42:19       Mojeek : HTTP Error 403: Forbidden
-04:42:21   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:42:23     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:42:26     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:42:51   photos : 4 (Unsplash)
-04:42:58   prêt : https://oscarcousin-max.github.io/orbe-usine/corbard-jean-michel/
-04:42:58 Commerce : Menuiserie Jousset (Ligné)
-04:43:35   écarté : Site trouvé : https://www.menuiserie-jousset.fr/
-04:43:35 Commerce : Atlantique Couverture (Saint-Mars-du-Désert)
-04:44:16   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:44:18     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:49:18     gemini/gemini-3.7-flash : The read operation timed out
-04:49:41   photos : 4 (Unsplash)
-04:49:49   prêt : https://oscarcousin-max.github.io/orbe-usine/atlantique-couverture/
-04:49:49 Commerce : Pavage 44 (?)
-04:49:56   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:49:57     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:49:58     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:50:16   photos : 4 (Unsplash)
-04:50:23   prêt : https://oscarcousin-max.github.io/orbe-usine/pavage-44/
-04:50:23 Commerce : L'Atelier de la cuisine (?)
-04:50:23   écarté : Site trouvé : https://www.recettes.com/
-04:50:23 Commerce : Picot-Bego (?)
-04:50:25   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:55:25     gemini/gemini-3.8-flash : The read operation timed out
-04:55:26     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:56:13   photos : 4 (Unsplash)
-04:56:20   prêt : https://oscarcousin-max.github.io/orbe-usine/picot-bego/
-04:56:20 Commerce : Guillet Menuiserie (Maumusson)
-04:56:21   écarté : Site trouvé : https://www.guillet.com/
-04:56:21 Commerce : Ronald Quebaud (?)
-04:56:23   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:56:24     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:56:25     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-04:57:32   photos : 4 (Unsplash)
-04:57:39   prêt : https://oscarcousin-max.github.io/orbe-usine/ronald-quebaud/
-04:57:39 Commerce : Nicolas Poirier (?)
-04:57:40   écarté : Site trouvé : https://www.nicolaspoirier.fr/
-04:57:40 Commerce : Lebas (?)
-04:57:42   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-05:02:43     gemini/gemini-3.8-flash : The read operation timed out
-05:02:47     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-05:03:06   photos : 4 (Unsplash)
-05:03:13   prêt : https://oscarcousin-max.github.io/orbe-usine/lebas/
-05:03:13 Commerce : Grevêche Pierre-Michel (?)
-05:03:15   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-05:08:16     gemini/gemini-3.8-flash : The read operation timed out
-05:12:43   photos : 4 (Unsplash)
-05:12:50   prêt : https://oscarcousin-max.github.io/orbe-usine/greveche-pierre-michel/
-05:12:50 Commerce : Côté Réno (?)
-05:12:51   écarté : Site trouvé : https://www.cuisinescloet.fr/
-05:12:51 Commerce : Couverture Tanguille (?)
-05:12:53   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-05:12:59     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-05:17:59     gemini/gemini-3.7-flash : The read operation timed out
-05:19:03   photos : 4 (Unsplash)
-05:19:10   prêt : https://oscarcousin-max.github.io/orbe-usine/couverture-tanguille/
-05:19:10 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 10 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
-05:19:10 Écartés car déjà un site : 7 · fermés : 0 · non vérifiables : 0
-05:19:10 Terminé : 10 site(s) prêt(s).
+03:29:29 Demande : 20 site(s)
+03:29:29 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+03:29:29 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
+03:29:29 Départements : 33, 91, 92, 93, 94
+03:30:10     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+03:34:40     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+03:38:12     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+03:40:15 Carte : cuisinistes et salles de bain — 5 sans site noté et joignables
+03:40:16     note trop basse (< 50) : 1
+03:40:18     note trop basse (< 50) : 1
+03:40:18     écarté : 20 salariés ou plus : 1
+03:40:19     note trop basse (< 50) : 2
+03:40:19   0 notés 50/100 ou plus
+03:40:19     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+03:44:47     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+03:49:15     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+03:50:34     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+03:55:33     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+03:59:44 Carte : poseurs de sols, parqueteurs et menuisiers — 8 sans site noté et joignables
+03:59:45     écarté : 20 salariés ou plus : 1
+03:59:46     note trop basse (< 50) : 2
+03:59:48     note trop basse (< 50) : 2
+03:59:50     écarté : entreprise fermée : 2
+03:59:50     note trop basse (< 50) : 1
+03:59:50   0 notés 50/100 ou plus
+03:59:51     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:04:19     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+04:08:48     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+04:09:34     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+04:09:42     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:09:42   charpentiers, couvreurs et maçons / 33 : carte illisible (HTTP Error 502: Bad Gateway)
+04:10:16     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:14:44     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+04:19:13     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+04:19:56     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+04:20:54     carte overpass-api.de : HTTP Error 504: Gateway Timeout  (nouvel essai)
+04:20:54   charpentiers, couvreurs et maçons / 92 : carte illisible (HTTP Error 504: Gateway Timeout)
+04:21:45     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:26:13     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+04:30:41     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+04:31:27     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+04:31:36     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:31:36   charpentiers, couvreurs et maçons / 94 : carte illisible (HTTP Error 502: Bad Gateway)
+04:31:36 Carte : charpentiers, couvreurs et maçons — 6 sans site noté et joignables
+04:31:40     note trop basse (< 50) : 6
+04:31:40   0 notés 50/100 ou plus
+04:31:40     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:36:08     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+04:40:37     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+04:41:28     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+04:41:36     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:41:36   peintres, plaquistes, carreleurs et menuisiers alu / 33 : carte illisible (HTTP Error 502: Bad Gateway)
+04:44:16 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 11 sans site noté et joignables
+04:44:20     note trop basse (< 50) : 3
+04:44:20     écarté : entreprise fermée : 1
+04:44:23     note trop basse (< 50) : 3
+04:44:23     écarté : entreprise fermée : 1
+04:44:25     écarté : entreprise fermée : 2
+04:44:25     note trop basse (< 50) : 1
+04:44:25   0 notés 50/100 ou plus
+04:44:26     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+04:48:54     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+04:53:23     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+04:56:01     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+05:00:29     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+05:03:05     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
+05:03:35     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+05:08:03     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+05:10:48     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
+05:10:57     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+05:11:43 Carte : paysagistes et créateurs de jardins — 2 sans site noté et joignables
+05:11:45     note trop basse (< 50) : 1
+05:11:46     note trop basse (< 50) : 1
+05:11:46   0 notés 50/100 ou plus
+05:11:46 0 candidats
+05:11:46 Moteurs de recherche : DuckDuckGo 0 ok / 0 bloqué, Bing 0 ok / 0 bloqué, Mojeek 0 ok / 0 bloqué
+05:11:46 Écartés car déjà un site : 0 · fermés : 0 · non vérifiables : 0
+05:11:46 Terminé : 0 site(s) prêt(s).
