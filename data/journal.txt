@@ -1,169 +1,190 @@
-10:57:45 Demande : 20 site(s)
-10:57:45 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-10:57:45 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
-10:57:45 Départements : 33, 60, 61, 62, 63
-10:57:46     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:02:15     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-11:04:57     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-11:06:43     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:09:21 Carte : cuisinistes et salles de bain — 6 sans site noté et joignables
-11:09:25     note trop basse (< 50) : 1
-11:09:32     écarté : entreprise fermée : 2
-11:09:34     écarté : nom d'organisme, de santé ou d'enseigne : 1
-11:09:34   2 notés 50/100 ou plus
-11:11:14     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:15:43     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-11:17:59     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:22:27     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-11:26:56     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-11:27:05     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-11:28:52 Carte : poseurs de sols, parqueteurs et menuisiers — 28 sans site noté et joignables
-11:28:53     écarté : 20 salariés ou plus : 1
-11:29:01     note trop basse (< 50) : 5
-11:29:01     écarté : 20 salariés ou plus : 1
-11:29:03     note trop basse (< 50) : 3
-11:29:13     note trop basse (< 50) : 4
-11:29:13     écarté : entreprise fermée : 1
-11:29:13     écarté : 20 à 49 salariés : 1
-11:29:20     note trop basse (< 50) : 2
-11:29:20   10 notés 50/100 ou plus
-11:30:01     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:34:31     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-11:38:50     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:38:59     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-11:39:08     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:39:08   charpentiers, couvreurs et maçons / 60 : carte illisible (HTTP Error 502: Bad Gateway)
-11:40:30     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:44:59     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-11:49:27     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-11:50:05 Carte : charpentiers, couvreurs et maçons — 20 sans site noté et joignables
-11:50:09     note trop basse (< 50) : 4
-11:50:09     écarté : 20 à 49 salariés : 1
-11:50:10     note trop basse (< 50) : 2
-11:50:15     note trop basse (< 50) : 8
-11:50:19     note trop basse (< 50) : 3
-11:50:19   2 notés 50/100 ou plus
-11:50:19     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-11:54:48     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-11:59:16     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-11:59:38     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:04:06     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-12:07:20     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:11:49     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-12:16:13     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:16:42 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 12 sans site noté et joignables
-12:16:49     note trop basse (< 50) : 2
-12:16:49     écarté : 20 salariés ou plus : 1
-12:16:51     note trop basse (< 50) : 1
-12:17:07     note trop basse (< 50) : 2
-12:17:11     écarté : association, organisme public ou société civile : 1
-12:17:11     note trop basse (< 50) : 1
-12:17:11   4 notés 50/100 ou plus
-12:17:11     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:21:39     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-12:26:08     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-12:26:40     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-12:27:41     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:32:09     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-12:36:38     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-12:37:22     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:41:51     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-12:46:19     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-12:47:18     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-12:51:47     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-12:56:15     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-12:57:39 Carte : paysagistes et créateurs de jardins — 1 sans site noté et joignables
-12:57:42   1 notés 50/100 ou plus
-12:57:42 19 candidats
-12:57:42 Commerce : Amc Solutions (Erquinvillers)
-12:57:44       DuckDuckGo : bloqué (202)
-12:57:48       Mojeek : HTTP Error 403: Forbidden
-12:57:49   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-12:57:49     modèles gemini : gemini-2.5-flash, gemini-2.5-pro, gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview
-12:57:52     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-12:57:53     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:00:08   photos : 4 (Unsplash)
-13:00:08     modèles groq : whisper-large-v3-turbo, openai/gpt-oss-20b, openai/gpt-oss-120b, openai/gpt-oss-safeguard-20b, meta-llama/llama-prompt-guard-2-86m, qwen/qwen3.8-27b, whisper-large-v3, canopylabs/orpheus-v1-english, allam-2-7b, canopylabs/orpheus-arabic-saudi, meta-llama/llama-prompt-guard-2-22m
-13:00:15   prêt : https://oscarcousin-max.github.io/orbe-usine/amc-solutions/
-13:00:15 Commerce : Aviva Cuisines (?)
-13:00:16       DuckDuckGo : bloqué (202)
-13:00:20       Mojeek : HTTP Error 403: Forbidden
-13:00:21   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:04:49     gemini/gemini-3.8-flash : Remote end closed connection without response
-13:04:50     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:08:30     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:08:48     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:08:48     gemini/gemini-2.5-flash : 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer 
-13:08:50     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:08:50     gemini/gemini-omni-1.1-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-13:08:50     gemini/gemini-omni-1.2-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-13:09:07   photos : 4 (Unsplash)
-13:09:14   prêt : https://oscarcousin-max.github.io/orbe-usine/aviva-cuisines/
-13:09:14 Commerce : Sylvain Construction Bois (Ménétrol)
-13:09:15       DuckDuckGo : bloqué (202)
-13:09:19       Mojeek : HTTP Error 403: Forbidden
-13:09:20   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:09:21     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:09:21     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:09:26     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:09:28     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:09:28     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:09:46   photos : 4 (Unsplash)
-13:09:54   prêt : https://oscarcousin-max.github.io/orbe-usine/sylvain-construction-bois/
-13:09:54 Commerce : L'Espace Vert (?)
-13:09:58   écarté : Site trouvé : https://tm-paysage.fr/
-13:09:58 Commerce : Art & Fenêtres (?)
-13:10:00   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:10:00     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:10:01     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:11:01     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:11:05     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:11:06     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:11:22   photos : 4 (Unsplash)
-13:11:29   prêt : https://oscarcousin-max.github.io/orbe-usine/art-fenetres/
-13:11:29 Commerce : Cuisines Cloet Arras (?)
-13:11:32   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:11:33     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:11:34     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:16:27   photos : 4 (Unsplash)
-13:16:35   prêt : https://oscarcousin-max.github.io/orbe-usine/cuisines-cloet-arras/
-13:16:35 Commerce : Ma Construction (?)
-13:16:56   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:17:13     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:17:15     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:17:57   photos : 4 (Unsplash)
-13:18:04   prêt : https://oscarcousin-max.github.io/orbe-usine/ma-construction/
-13:18:04 Commerce : Izel Alu (?)
-13:18:09   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:18:10     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:18:25   photos : 4 (Unsplash)
-13:18:33   prêt : https://oscarcousin-max.github.io/orbe-usine/izel-alu/
-13:18:33 Commerce : Atelier Hersan (?)
-13:18:36   écarté : Site trouvé : https://www.atelier-hersan.com/
-13:18:36 Commerce : Eco House (?)
-13:18:39   écarté : Site trouvé : https://www.eco-house.fr/
-13:18:39 Commerce : AP-Menuiserie (?)
-13:18:43   écarté : Site trouvé : https://apmenuiserie.com/
-13:18:43 Commerce : Picardie Charpente (?)
-13:18:55   écarté : Site trouvé : https://www.picardie-charpente.fr/
-13:18:55 Commerce : Bauduin et Fils (Courrières)
-13:18:57   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:18:58     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:18:58     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:19:11     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:19:23     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:19:26     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:19:39   photos : 4 (Unsplash)
-13:19:46   prêt : https://oscarcousin-max.github.io/orbe-usine/bauduin-et-fils/
-13:19:46 Commerce : Sarl Gomes Frères (La Roche-Blanche)
-13:19:48   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-13:19:54     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:20:00     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:20:01     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:20:02     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-13:20:02     gemini/gemini-flash-latest : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-13:20:12   photos : 4 (Unsplash)
-13:20:20   prêt : https://oscarcousin-max.github.io/orbe-usine/sarl-gomes-freres/
-13:20:20 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 9 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
-13:20:20 Écartés car déjà un site : 5 · fermés : 0 · non vérifiables : 0
-13:20:20 Terminé : 9 site(s) prêt(s).
+18:33:08 Demande : 20 site(s)
+18:33:08 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+18:33:08     modèles groq : qwen/qwen3.8-27b, openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-safeguard-20b, canopylabs/orpheus-arabic-saudi, canopylabs/orpheus-v1-english, meta-llama/llama-prompt-guard-2-86m, whisper-large-v3, whisper-large-v3-turbo
+18:33:31   photos : 4 (Unsplash)
+18:33:31   refait : Amc Solutions (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:33:48   photos : 4 (Unsplash)
+18:33:48   refait : Aviva Cuisines (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+18:34:01   textes de l'IA indisponibles (pas de JSON) : textes de secours
+18:34:07   photos : 4 (Unsplash)
+18:34:07   refait : Sylvain Construction Bois (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+18:34:23   photos : 4 (Unsplash)
+18:34:23   refait : Art & Fenêtres (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+18:34:33   photos : 4 (Unsplash)
+18:34:33   refait : Cuisines Cloet Arras (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+18:34:43   photos : 4 (Unsplash)
+18:34:43   refait : Ma Construction (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:34:43     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:34:50   photos : 4 (Unsplash)
+18:34:50   refait : Izel Alu (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
+18:35:02   photos : 4 (Unsplash)
+18:35:02   refait : Bauduin et Fils (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:35:14   photos : 4 (Unsplash)
+18:35:14   refait : Sarl Gomes Frères (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+18:35:14     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:35:28   photos : 4 (Unsplash)
+18:35:28   refait : Favreau Paysagiste (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
+18:35:38   photos : 4 (Unsplash)
+18:35:38   refait : Corbe (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+18:35:38     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:35:47   photos : 4 (Unsplash)
+18:35:47   refait : Corbard Jean Michel (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
+18:35:47     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:35:47     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
+18:35:49     groq/openai/gpt-oss-20b : réponse vide
+18:35:50     modèles gemini : gemini-2.5-flash, gemini-2.5-pro, gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview
+18:35:51     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:35:52     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:35:54     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:35:55     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:35:56     gemini/gemini-2.5-flash : 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer 
+18:35:58     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:35:59     gemini/gemini-omni-1.1-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
+18:35:59     gemini/gemini-omni-1.2-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
+18:35:59     modèles or : scaledown/toolcall:free, baidu/ernie-5.5-flash-preview:free, liquid/lfm-3-1.7b:free, particle-ai/particle-1:free, recursive/flint-v1.0:free, nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-26b-a4b-it:free, google/gemma-4-31b-it:free
+18:35:59     or/scaledown/toolcall:free : 400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can onl
+18:35:59   textes de l'IA indisponibles (400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",) : textes de secours
+18:35:59   photos : 4 (Unsplash)
+18:35:59   refait : Atlantique Couverture (modèle v2-atelier/terracotta/split · textes de secours)
+18:36:11   photos : 4 (Unsplash)
+18:36:11   refait : Pavage 44 (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:36:21   photos : 4 (Unsplash)
+18:36:21   refait : Picot-Bego (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:36:21     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:36:28   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d
+18:36:28   photos : 4 (Unsplash)
+18:36:28   refait : Ronald Quebaud (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
+18:36:28     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:36:36   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
+18:36:36   photos : 4 (Unsplash)
+18:36:36   refait : Lebas (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
+18:36:45   photos : 4 (Unsplash)
+18:36:45   refait : Grevêche Pierre-Michel (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+18:36:45     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:36:52   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
+18:36:52   photos : 4 (Unsplash)
+18:36:52   refait : Couverture Tanguille (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
+18:37:05   textes de l'IA indisponibles (pas de JSON) : textes de secours
+18:37:05   photos : 4 (Unsplash)
+18:37:05   refait : Rénovation Décor (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:37:05     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:37:05     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
+18:37:08     groq/openai/gpt-oss-20b : réponse vide
+18:37:10     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:37:14     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:37:19     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:37:21     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:37:28     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:37:28     or/scaledown/toolcall:free : 400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can onl
+18:37:28   textes de l'IA indisponibles (400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",) : textes de secours
+18:37:28   photos : 4 (Unsplash)
+18:37:28   refait : Les fleurs du bien (modèle v2-atelier/encre/cadre · textes de secours)
+18:37:39   photos : 4 (Unsplash)
+18:37:39   refait : Menuiserie Huet (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+18:37:40     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:37:47   photos : 4 (Unsplash)
+18:37:47   refait : Cyril Lasry (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
+18:38:00   photos : 4 (Unsplash)
+18:38:00   refait : Elf Habitat (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+18:38:00     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:38:07   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_t
+18:38:07   photos : 4 (Unsplash)
+18:38:07   refait : Rémy Gautier (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
+18:38:19   photos : 4 (Unsplash)
+18:38:19   refait : TECHNIQUES DE FERMETURES (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+18:38:19     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:38:26   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_t
+18:38:26   photos : 4 (Unsplash)
+18:38:26   refait : La Maison Des Travaux (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
+18:38:33     groq/openai/gpt-oss-120b : réponse vide
+18:38:40   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
+18:38:40   photos : 4 (Unsplash)
+18:38:40   refait : BRM (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
+18:38:40     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+18:38:40     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
+18:38:42     groq/openai/gpt-oss-20b : réponse vide
+18:38:43     gemini/gemini-3.8-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
+18:38:43     gemini/gemini-3.7-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
+18:38:44     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:38:46     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
+18:38:46     gemini/gemini-flash-latest : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
+18:38:46     or/scaledown/toolcall:free : 400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can onl
+18:38:46   textes de l'IA indisponibles (400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",) : textes de secours
+18:38:46   photos : 4 (Unsplash)
+18:38:46   refait : Maçonnerie Perrot (modèle v2-atelier/vert_rose/plein · textes de secours)
+18:38:46 29 site(s) récent(s) refait(s) avec les nouveaux modèles
+18:38:46 Rythme : 9 déjà faits aujourd'hui, 10 au plus par jour → 1 pour ce passage
+18:38:46 Départements : 33, 76, 77, 78, 79
+18:38:47     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:43:17     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+18:47:45     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+18:51:40 Carte : cuisinistes et salles de bain — 10 sans site noté et joignables
+18:51:42     note trop basse (< 50) : 1
+18:51:42     écarté : pas de numéro français joignable : 1
+18:51:44     note trop basse (< 50) : 1
+18:51:44     écarté : entreprise fermée : 1
+18:51:47     note trop basse (< 50) : 3
+18:51:48     écarté : 20 salariés ou plus : 1
+18:51:48   2 notés 50/100 ou plus
+18:51:49     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:54:20     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
+18:54:31     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:55:13     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:58:32     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+19:00:52     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
+19:05:20     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+19:06:52 Carte : poseurs de sols, parqueteurs et menuisiers — 35 sans site noté et joignables
+19:06:54     écarté : 20 salariés ou plus : 1
+19:07:05     note trop basse (< 50) : 7
+19:07:05     écarté : association, organisme public ou société civile : 1
+19:07:09     note trop basse (< 50) : 2
+19:07:20     note trop basse (< 50) : 7
+19:07:26     note trop basse (< 50) : 4
+19:07:26   13 notés 50/100 ou plus
+19:08:07     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+19:12:22 Carte : charpentiers, couvreurs et maçons — 45 sans site noté et joignables
+19:12:29     note trop basse (< 50) : 3
+19:12:29     écarté : 20 à 49 salariés : 1
+19:12:29     écarté : entreprise fermée : 1
+19:12:29     écarté : 20 salariés ou plus : 1
+19:12:33     note trop basse (< 50) : 2
+19:12:51     note trop basse (< 50) : 7
+19:12:51     écarté : 20 salariés ou plus : 1
+19:12:51     écarté : pas de numéro français joignable : 1
+19:13:01     note trop basse (< 50) : 9
+19:13:01     écarté : pas de numéro français joignable : 1
+19:13:01     écarté : 20 à 49 salariés : 1
+19:13:01     écarté : entreprise fermée : 1
+19:13:01   16 notés 50/100 ou plus
+19:14:39     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+19:19:09     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+19:21:29     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
+19:23:17 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 24 sans site noté et joignables
+19:23:21     note trop basse (< 50) : 3
+19:23:21     écarté : association, organisme public ou société civile : 1
+19:23:22     note trop basse (< 50) : 2
+19:23:29     note trop basse (< 50) : 7
+19:23:37     note trop basse (< 50) : 4
+19:23:37   7 notés 50/100 ou plus
+19:25:50     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+19:30:18     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+19:34:47     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+19:38:01 Carte : paysagistes et créateurs de jardins — 7 sans site noté et joignables
+19:38:03     note trop basse (< 50) : 1
+19:38:03     écarté : 20 à 49 salariés : 1
+19:38:07     note trop basse (< 50) : 2
+19:38:07     écarté : 20 salariés ou plus : 1
+19:38:08     écarté : 20 salariés ou plus : 1
+19:38:08     note trop basse (< 50) : 1
+19:38:08   0 notés 50/100 ou plus
+19:38:08 38 candidats
+19:38:08 Commerce : Julien Caillé Carrelage et Faïence (Mauléon)
+19:38:09       DuckDuckGo : bloqué (202)
+19:38:13       Mojeek : HTTP Error 403: Forbidden
+19:38:14   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:38:27   2 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_1, esprit_2
+19:38:27   photos : 4 (Unsplash)
+19:38:34   prêt : https://oscarcousin-max.github.io/orbe-usine/julien-caille-carrelage-et-faience/
+19:38:34 Moteurs de recherche : DuckDuckGo 0 ok / 1 bloqué, Bing 1 ok / 0 bloqué, Mojeek 0 ok / 1 bloqué
+19:38:34 Écartés car déjà un site : 0 · fermés : 0 · non vérifiables : 0
+19:38:34 Terminé : 1 site(s) prêt(s).
