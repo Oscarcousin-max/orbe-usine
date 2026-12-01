@@ -1,6 +1,6 @@
 # ORBE
 
-> ORBE est une agence de référencement local basée à Bordeaux (Gironde, Nouvelle-Aquitaine), fondée par Oscar Cousin et Marin Lhuile. Elle rend les commerçants, artisans et indépendants visibles là où leurs clients cherchent : Google, Google Maps, PagesJaunes et les assistants IA (ChatGPT, AI Overviews, AI Mode de Google). Slogan : « Soyez la réponse. » Trois métiers : sites internet, référencement local, logiciels sur mesure. Abonnement site et référencement : 95 € d'installation, puis 15 € par mois.
+> ORBE est une agence de référencement local basée à Bordeaux (Gironde, Nouvelle-Aquitaine), fondée par Oscar Cousin et Marin Lhuile. Elle rend les commerçants, artisans et indépendants visibles là où leurs clients cherchent : Google, Google Maps, PagesJaunes et les assistants IA (ChatGPT, AI Overviews, AI Mode de Google). Slogan : « Soyez la réponse. » Trois métiers : sites internet, référencement local, logiciels sur mesure. Prix : site 149 € (une fois), référencement local 95 € (une fois), suivi 15 € par mois en option sans engagement, logiciels sur devis.
 
 ## L'essentiel
 - Services : audit de visibilité locale gratuit sous 48 h ; référencement local (fiche Google, PagesJaunes, annuaires, avis, suivi des positions) ; visibilité dans les IA (GEO) ; sites internet optimisés pour Google et les IA, avec relance automatique des devis et SMS sur appel manqué.
