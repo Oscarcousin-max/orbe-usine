@@ -6,9 +6,9 @@ name: Chasseur d'annonces ORBE
 #
 # Il part aussi tout seul quand tu colles une annonce dans data/annonces-manuelles.txt,
 # ou à la main : onglet « Actions » → « Chasseur d'annonces ORBE » → « Run workflow ».
+# 01/12/2026 : plus de passage automatique (clé France Travail refusée, LinkedIn bloque, 0 prospect retenu).
+# Il reste lançable à la main.
 on:
-  schedule:
-    - cron: "23 3 * * *"
   push:
     branches: [main]
     paths:

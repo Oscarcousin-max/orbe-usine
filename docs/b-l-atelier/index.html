@@ -378,4 +378,12 @@ if(!calme&&w.matchMedia('(hover: hover)').matches){
 fit();window.addEventListener('resize',fit);if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);})();
 
 </script>
+<script>/* ORBE 01/12/2026 : alerte « maquette ouverte ». Prévient Oscar sur son téléphone (appli ntfy, sujet orbe-qg-eaf6c83c20eb)
+   quand un prospect ouvre sa maquette. Une seule alerte par page et par visiteur. Pas de cookie, aucune donnée personnelle.
+   Pour ne pas se déclencher soi-même : ouvrir une fois n'importe quelle maquette avec ?moi à la fin de l'adresse. */
+(function(){try{var q=location.search,ls=window.localStorage;if(/[?&]moi\b/.test(q)){ls.setItem('orbe-moi','1');return}
+if(ls.getItem('orbe-moi'))return;var k='orbe-vu:'+location.pathname;if(ls.getItem(k))return;ls.setItem(k,'1');
+var nom=(document.title||location.pathname).split(/[·|–-]/)[0].trim();
+fetch('https://ntfy.sh/orbe-qg-eaf6c83c20eb',{method:'POST',body:nom+' vient d’ouvrir sa maquette. Appelle maintenant !',headers:{'Title':'Maquette ouverte','Tags':'eyes','Click':location.href,'Priority':'high'}}).catch(function(){})}catch(e){}})();
+</script>
 </body></html>

@@ -72,3 +72,10 @@ jobs:
           git commit -m "Usine : sites du $(date +%F)" || exit 0
           git pull --rebase -X theirs origin main || true
           git push
+      - name: Prévenir Oscar sur son téléphone
+        if: always()
+        run: |
+          N=$(grep -c "prêt :" data/journal.txt 2>/dev/null || echo 0)
+          [ "$N" -gt 0 ] || exit 0
+          curl -s -H "Title: Usine ORBE" -H "Tags: factory" -H "Click: https://claude.ai/artifact/D1EneUSahN9ogJ4byk5v7v" \
+            -d "$N nouvelle(s) maquette(s) prête(s) dans le QG." https://ntfy.sh/orbe-qg-eaf6c83c20eb || true

@@ -19,4 +19,12 @@ a:focus-visible{outline:2px solid var(--encre);outline-offset:4px}
 <p>Trois ambiances, trois façons de présenter votre travail. Cliquez sur une proposition pour la voir en grand, sur ordinateur comme sur téléphone. Les photos sont des exemples : elles seront remplacées par les vôtres.</p></header>
 <main><a class="c" href="https://oscarcousin-max.github.io/orbe-usine/bistrot-creole-by-cocosheshel/1/"><div class="f"><iframe src="https://oscarcousin-max.github.io/orbe-usine/bistrot-creole-by-cocosheshel/1/" loading="lazy" tabindex="-1" title="Proposition 1"></iframe></div><p><b>Proposition 1</b><span>Brasserie · photo encadrée</span></p></a><a class="c" href="https://oscarcousin-max.github.io/orbe-usine/bistrot-creole-by-cocosheshel/2/"><div class="f"><iframe src="https://oscarcousin-max.github.io/orbe-usine/bistrot-creole-by-cocosheshel/2/" loading="lazy" tabindex="-1" title="Proposition 2"></iframe></div><p><b>Proposition 2</b><span>Cacao · photo à côté du titre</span></p></a><a class="c" href="https://oscarcousin-max.github.io/orbe-usine/bistrot-creole-by-cocosheshel/3/"><div class="f"><iframe src="https://oscarcousin-max.github.io/orbe-usine/bistrot-creole-by-cocosheshel/3/" loading="lazy" tabindex="-1" title="Proposition 3"></iframe></div><p><b>Proposition 3</b><span>Olive · grande photo plein écran</span></p></a></main>
 <footer>Propositions réalisées par ORBE, studio digital · societe.orbe@gmail.com · 06 76 05 84 80</footer>
+<script>/* ORBE 01/12/2026 : alerte « maquette ouverte ». Prévient Oscar sur son téléphone (appli ntfy, sujet orbe-qg-eaf6c83c20eb)
+   quand un prospect ouvre sa maquette. Une seule alerte par page et par visiteur. Pas de cookie, aucune donnée personnelle.
+   Pour ne pas se déclencher soi-même : ouvrir une fois n'importe quelle maquette avec ?moi à la fin de l'adresse. */
+(function(){try{var q=location.search,ls=window.localStorage;if(/[?&]moi\b/.test(q)){ls.setItem('orbe-moi','1');return}
+if(ls.getItem('orbe-moi'))return;var k='orbe-vu:'+location.pathname;if(ls.getItem(k))return;ls.setItem(k,'1');
+var nom=(document.title||location.pathname).split(/[·|–-]/)[0].trim();
+fetch('https://ntfy.sh/orbe-qg-eaf6c83c20eb',{method:'POST',body:nom+' vient d’ouvrir sa maquette. Appelle maintenant !',headers:{'Title':'Maquette ouverte','Tags':'eyes','Click':location.href,'Priority':'high'}}).catch(function(){})}catch(e){}})();
+</script>
 </body></html>

@@ -38,4 +38,12 @@ footer{padding:30px 0 50px;color:var(--muted);font-size:13px}
 <a class="btn" href="mailto:societe.orbe@gmail.com?subject=Mini-audit%20Agora%20Lib%27">Écrire à l'équipe ORBE</a></section>
 </main>
 <footer class="wrap">ORBE, studio digital · societe.orbe@gmail.com · 06 72 61 66 09<br>Constats relevés automatiquement le 08/11/2026 sur les pages publiques de votre site. Cette page n'est pas référencée sur les moteurs de recherche.</footer>
+<script>/* ORBE 01/12/2026 : alerte « maquette ouverte ». Prévient Oscar sur son téléphone (appli ntfy, sujet orbe-qg-eaf6c83c20eb)
+   quand un prospect ouvre sa maquette. Une seule alerte par page et par visiteur. Pas de cookie, aucune donnée personnelle.
+   Pour ne pas se déclencher soi-même : ouvrir une fois n'importe quelle maquette avec ?moi à la fin de l'adresse. */
+(function(){try{var q=location.search,ls=window.localStorage;if(/[?&]moi\b/.test(q)){ls.setItem('orbe-moi','1');return}
+if(ls.getItem('orbe-moi'))return;var k='orbe-vu:'+location.pathname;if(ls.getItem(k))return;ls.setItem(k,'1');
+var nom=(document.title||location.pathname).split(/[·|–-]/)[0].trim();
+fetch('https://ntfy.sh/orbe-qg-eaf6c83c20eb',{method:'POST',body:nom+' vient d’ouvrir sa maquette. Appelle maintenant !',headers:{'Title':'Maquette ouverte','Tags':'eyes','Click':location.href,'Priority':'high'}}).catch(function(){})}catch(e){}})();
+</script>
 </body></html>

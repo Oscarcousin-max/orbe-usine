@@ -454,7 +454,7 @@ def fabriquer_site(fiche, faits, theme=None, mise=None, recherches=None, cle_pho
     famille = rendu.famille_de(fiche["secteur"])[0]
     brut, auteur = None, "textes de secours"
     try:
-        txt, _, auteur = ia([("gemini", "", False), ("groq", "", False), ("or", "deepseek", False)],
+        txt, _, auteur = ia([("groq", "", False), ("gemini", "", False), ("or", "deepseek", False)],
                             rendu.consigne_textes(fiche["secteur"], faits),
                             "Fiche du commerce (faits relevés sur la carte OpenStreetMap : n'utilise rien d'autre) :\n"
                             + json.dumps(faits, ensure_ascii=False, indent=1))

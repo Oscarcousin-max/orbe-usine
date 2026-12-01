@@ -1,0 +1,20 @@
+name: Rappels ORBE sur le téléphone
+# 01/12/2026 : notifications envoyées sur l'appli ntfy (sujet orbe-qg-eaf6c83c20eb).
+# Heures en UTC : 15 h 13 UTC = 16 h 13 à Paris l'hiver.
+on:
+  schedule:
+    - cron: "13 15 * * 1-5"   # chaque jour de semaine, avant le créneau prospection
+    - cron: "47 18 * * 0"     # dimanche soir : préparer la semaine
+  workflow_dispatch:
+jobs:
+  rappel:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Envoyer
+        run: |
+          if [ "$(date -u +%u)" = "7" ]; then
+            T="Bilan de la semaine"; M="Dimanche soir : note tes rendez-vous et ventes dans le QG, et choisis la zone de la carte de la semaine."
+          else
+            T="16 h 20 : prospection"; M="C'est l'heure : messages LinkedIn du jour, 5 commerces à voir ou appeler. Ouvre le QG."
+          fi
+          curl -s -H "Title: $T" -H "Tags: rocket" -H "Click: https://claude.ai/artifact/D1EneUSahN9ogJ4byk5v7v" -d "$M" https://ntfy.sh/orbe-qg-eaf6c83c20eb
