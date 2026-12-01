@@ -1,0 +1,44 @@
+name: Site orbe33.com
+# 01/12/2026 : le site orbe33.com vit maintenant ici (dossier site-orbe33/).
+# - « aspirer » : recopie le site actuellement en ligne dans le dépôt (une seule fois).
+# - à chaque modification de site-orbe33/ : mise en ligne sur Netlify,
+#   si le secret NETLIFY_AUTH_TOKEN existe (Settings > Secrets > Actions).
+on:
+  workflow_dispatch:
+    inputs:
+      action:
+        description: "aspirer ou publier"
+        default: publier
+  push:
+    branches: [main]
+    paths: ["site-orbe33/**"]
+permissions:
+  contents: write
+jobs:
+  aspirer:
+    if: github.event_name == 'workflow_dispatch' && github.event.inputs.action == 'aspirer'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Copier orbe33.com
+        run: |
+          rm -rf /tmp/m && mkdir -p /tmp/m && cd /tmp/m
+          wget -q -e robots=off --mirror --page-requisites --adjust-extension --no-host-directories --restrict-file-names=nocontrol https://orbe33.com/ || true
+          for p in robots.txt sitemap.xml llms.txt googleed3fb310b3626ab5.html mentions-legales confidentialite 404.html favicon.ico favicon.svg og.jpg og.png; do wget -q -x -nH "https://orbe33.com/$p" || true; done
+          find . -type f | sort
+          cd - && rsync -a /tmp/m/ site-orbe33/
+      - name: Enregistrer
+        run: |
+          git config user.name "orbe-bot"; git config user.email "orbe-bot@users.noreply.github.com"
+          git add site-orbe33 && git commit -m "Site orbe33 : copie du site en ligne [skip netlify]" && git push || echo "rien à enregistrer"
+  publier:
+    if: github.event_name == 'push' || github.event.inputs.action == 'publier'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Mettre en ligne sur Netlify
+        env:
+          NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
+        run: |
+          if [ -z "$NETLIFY_AUTH_TOKEN" ]; then echo "::warning::Ajoute le secret NETLIFY_AUTH_TOKEN pour publier automatiquement."; exit 0; fi
+          npx -y netlify-cli@latest deploy --prod --dir=site-orbe33 --site=cabf6ec3-10a7-4267-bc89-5289c75e26b2 --message "$(git log -1 --pretty=%s)"
