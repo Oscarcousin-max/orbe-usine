@@ -41,4 +41,10 @@ jobs:
           NETLIFY_AUTH_TOKEN: ${{ secrets.NETLIFY_AUTH_TOKEN }}
         run: |
           if [ -z "$NETLIFY_AUTH_TOKEN" ]; then echo "::warning::Ajoute le secret NETLIFY_AUTH_TOKEN pour publier automatiquement."; exit 0; fi
-          npx -y netlify-cli@latest deploy --prod --dir=site-orbe33 --site=cabf6ec3-10a7-4267-bc89-5289c75e26b2 --message "$(git log -1 --pretty=%s)"
+          npx -y netlify-cli@latest deploy --prod --dir=site-orbe33 --site=cabf6ec3-10a7-4267-bc89-5289c75e26b2 --message "$(git log -1 --pretty=%s)" && touch /tmp/publie
+      - name: Prévenir Bing et les moteurs IndexNow des nouvelles pages
+        run: |
+          [ -f /tmp/publie ] || exit 0
+          URLS=$(grep -o '<loc>[^<]*' site-orbe33/sitemap.xml | sed 's/<loc>//' | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          curl -s -X POST https://api.indexnow.org/indexnow -H "Content-Type: application/json" \
+            -d "{\"host\":\"orbe33.com\",\"key\":\"aa3d1f32a91be6314788c40193a38462\",\"keyLocation\":\"https://orbe33.com/aa3d1f32a91be6314788c40193a38462.txt\",\"urlList\":$URLS}" -w "IndexNow : %{http_code}\n"
