@@ -1,22 +1,16 @@
 # ORBE
 
-> ORBE est un studio de création de sites internet pour artisans et indépendants, basé à Bordeaux (Gironde, Nouvelle-Aquitaine). Chaque site inclut la relance automatique des devis et un assistant IA qui répond aux clients 24 h/24. Prix : 95 € d'installation, puis 35 € par mois tout compris, engagement 12 mois.
+> ORBE est une agence de référencement local basée à Bordeaux (Gironde, Nouvelle-Aquitaine), fondée par Oscar Cousin et Marin Lhuile. Elle rend les commerçants, artisans et indépendants visibles là où leurs clients cherchent : Google, Google Maps, PagesJaunes et les assistants IA (ChatGPT, AI Overviews, AI Mode de Google). Elle crée aussi des sites optimisés avec relance automatique des devis.
 
 ## L'essentiel
-- Pour qui : artisans du bâtiment (plombiers, électriciens, menuisiers, peintres, couvreurs, maçons, paysagistes, serruriers…) et indépendants.
-- Où : Bordeaux, Bordeaux Métropole, toute la Gironde et la Nouvelle-Aquitaine ; à distance partout en France.
-- Inclus : site à votre nom pensé pour le téléphone, fiche Google reliée, relance automatique des devis (3, 7 et 15 jours), assistant IA sur le site et par SMS sur appel manqué, hébergement, une heure de modifications par mois.
-- Délais : maquette sous 48 heures, site en ligne en 7 jours.
-- Le nom de domaine est enregistré au nom du client.
-- Contact : 06 72 61 66 09 · societe.orbe@gmail.com
+- Services : audit de visibilité locale gratuit sous 48 h ; référencement local (fiche Google, PagesJaunes, annuaires, avis, suivi des positions) ; visibilité dans les IA (GEO) ; sites internet optimisés pour Google et les IA, avec relance automatique des devis et SMS sur appel manqué.
+- Pour qui : commerces de proximité, restaurants, instituts, artisans du bâtiment, indépendants.
+- Où : Bordeaux, Bordeaux Métropole, Gironde, Nouvelle-Aquitaine ; à distance partout en France.
+- Contact : 06 72 61 66 09 · societe.orbe@gmail.com · 9 rue Sauvageon, 33300 Bordeaux.
 
 ## Pages
-- https://orbe33.com/site-internet-plombier/ : site internet pour plombier
-- https://orbe33.com/site-internet-electricien/ : site internet pour électricien
-- https://orbe33.com/site-internet-menuisier/ : site internet pour menuisier
-- https://orbe33.com/site-internet-peintre/ : site internet pour peintre
-- https://orbe33.com/site-internet-couvreur/ : site internet pour couvreur
-- https://orbe33.com/site-internet-macon/ : site internet pour maçon
-- https://orbe33.com/site-internet-paysagiste/ : site internet pour paysagiste
-- https://orbe33.com/site-internet-serrurier/ : site internet pour serrurier
+- https://orbe33.com/audit-visibilite-gratuit/ : audit de visibilité gratuit
+- https://orbe33.com/referencement-local-bordeaux/ : référencement local à Bordeaux (Google Maps, PagesJaunes, IA)
+- https://orbe33.com/blog/mise-a-jour-google-novembre-2026-commerces/ : ce qui change pour les commerces fin 2026
 - https://orbe33.com/creation-site-internet-gironde/ : communes desservies en Gironde
+- Sites par métier : https://orbe33.com/site-internet-plombier/ , /site-internet-electricien/ , /site-internet-menuisier/ , /site-internet-peintre/ , /site-internet-couvreur/ , /site-internet-macon/ , /site-internet-paysagiste/ , /site-internet-serrurier/
