@@ -1,192 +1,137 @@
-19:38:47 Demande : 20 site(s)
-19:38:47 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-19:38:47     modèles groq : whisper-large-v3, allam-2-7b, canopylabs/orpheus-arabic-saudi, qwen/qwen3.8-27b, meta-llama/llama-prompt-guard-2-86m, canopylabs/orpheus-v1-english, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-120b, openai/gpt-oss-20b, whisper-large-v3-turbo, openai/gpt-oss-safeguard-20b
-19:39:07   photos : 4 (Unsplash)
-19:39:07   refait : Amc Solutions (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:39:20   photos : 4 (Unsplash)
-19:39:20   refait : Aviva Cuisines (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-19:39:35   photos : 4 (Unsplash)
-19:39:35   refait : Sylvain Construction Bois (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-19:39:47   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_1
-19:39:51   photos : 4 (Unsplash)
-19:39:51   refait : Art & Fenêtres (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-19:40:01   photos : 4 (Unsplash)
-19:40:01   refait : Cuisines Cloet Arras (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-19:40:11   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d
-19:40:11   photos : 4 (Unsplash)
-19:40:11   refait : Ma Construction (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:40:22   photos : 4 (Unsplash)
-19:40:22   refait : Izel Alu (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-19:40:22     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:40:31   photos : 4 (Unsplash)
-19:40:31   refait : Bauduin et Fils (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
-19:40:43   photos : 4 (Unsplash)
-19:40:43   refait : Sarl Gomes Frères (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-19:40:59   photos : 4 (Unsplash)
-19:40:59   refait : Favreau Paysagiste (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:40:59     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:41:07   photos : 4 (Unsplash)
-19:41:07   refait : Corbe (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
-19:41:18   photos : 4 (Unsplash)
-19:41:18   refait : Corbard Jean Michel (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-19:41:18     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:41:26   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
-19:41:26   photos : 4 (Unsplash)
-19:41:26   refait : Atlantique Couverture (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
-19:41:35   photos : 4 (Unsplash)
-19:41:35   refait : Pavage 44 (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:41:35     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:41:43   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d
-19:41:43   photos : 4 (Unsplash)
-19:41:43   refait : Picot-Bego (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
-19:41:52     groq/openai/gpt-oss-120b : réponse vide
-19:41:59   photos : 4 (Unsplash)
-19:41:59   refait : Ronald Quebaud (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
-19:41:59     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:41:59     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-19:42:02     groq/openai/gpt-oss-20b : réponse vide
-19:42:02     modèles gemini : gemini-2.5-flash, gemini-2.5-pro, gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, lyria-3-clip-preview, lyria-3-pro-preview, lyria-3.5, gemini-3.1-flash-tts-preview
-19:42:02     gemini/gemini-3.8-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-19:42:03     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:04     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:04     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:04     gemini/gemini-2.5-flash : 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer 
-19:42:07     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:07     gemini/gemini-omni-1.1-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-19:42:07     gemini/gemini-omni-1.2-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-19:42:07     modèles or : scaledown/toolcall:free, baidu/ernie-5.5-flash-preview:free, liquid/lfm-3-1.7b:free, particle-ai/particle-1:free, recursive/flint-v1.0:free, nvidia/nemotron-3.5-super-vl:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-26b-a4b-it:free, google/gemma-4-31b-it:free
-19:42:08     or/scaledown/toolcall:free : 400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can onl
-19:42:08   textes de l'IA indisponibles (400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",) : textes de secours
-19:42:08   photos : 4 (Unsplash)
-19:42:08   refait : Lebas (modèle v2-atelier/terracotta/split · textes de secours)
-19:42:17   photos : 4 (Unsplash)
-19:42:17   refait : Grevêche Pierre-Michel (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-19:42:17     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:42:25   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
-19:42:25   photos : 4 (Unsplash)
-19:42:25   refait : Couverture Tanguille (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
-19:42:36   photos : 4 (Unsplash)
-19:42:36   refait : Rénovation Décor (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:42:36     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:42:36     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-19:42:39     groq/openai/gpt-oss-20b : réponse vide
-19:42:40     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:40     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:41     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:44     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:42:45     or/scaledown/toolcall:free : 400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can onl
-19:42:45   textes de l'IA indisponibles (400 {"error":{"message":"The toolcall model requires a non-empty 'tools' array; it can only respond with a tool choice",) : textes de secours
-19:42:45   photos : 4 (Unsplash)
-19:42:45   refait : Les fleurs du bien (modèle v2-atelier/encre/cadre · textes de secours)
-19:42:45     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:42:52   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_t
-19:42:53   photos : 4 (Unsplash)
-19:42:53   refait : Menuiserie Huet (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
-19:43:03   photos : 4 (Unsplash)
-19:43:03   refait : Cyril Lasry (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-19:43:09     groq/openai/gpt-oss-120b : réponse vide
-19:43:19   photos : 4 (Unsplash)
-19:43:19   refait : Elf Habitat (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-19:43:19     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:43:19     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-19:43:22     groq/openai/gpt-oss-20b : réponse vide
-19:43:39     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-19:45:11   photos : 4 (Unsplash)
-19:45:11   refait : Rémy Gautier (modèle v2-atelier/encre/cadre · gemini-3.6-flash)
-19:45:24   photos : 4 (Unsplash)
-19:45:24   refait : TECHNIQUES DE FERMETURES (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:45:33   photos : 4 (Unsplash)
-19:45:33   refait : La Maison Des Travaux (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-19:45:46   textes de l'IA indisponibles (pas de JSON) : textes de secours
-19:45:46   photos : 4 (Unsplash)
-19:45:46   refait : BRM (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-19:45:46     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-19:45:54   photos : 4 (Unsplash)
-19:45:54   refait : Maçonnerie Perrot (modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b)
-19:45:54 29 site(s) récent(s) refait(s) avec les nouveaux modèles
-19:45:54 Rythme : 9 déjà faits aujourd'hui, 10 au plus par jour → 1 pour ce passage
-19:45:54 Départements : 33, 76, 77, 78, 79
-19:49:31 Carte : cuisinistes et salles de bain — 10 sans site noté et joignables
-19:49:32     note trop basse (< 50) : 1
-19:49:32     écarté : pas de numéro français joignable : 1
-19:49:34     note trop basse (< 50) : 1
-19:49:34     écarté : entreprise fermée : 1
-19:49:37     note trop basse (< 50) : 3
-19:49:38     écarté : 20 salariés ou plus : 1
-19:49:38   2 notés 50/100 ou plus
-19:50:19     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-19:54:49     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-19:59:17     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-20:00:04     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-20:00:13     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:00:13   poseurs de sols, parqueteurs et menuisiers / 76 : carte illisible (HTTP Error 502: Bad Gateway)
-20:00:13     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:04:41     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-20:09:10     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-20:09:19     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-20:09:28     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:09:28   poseurs de sols, parqueteurs et menuisiers / 77 : carte illisible (HTTP Error 502: Bad Gateway)
-20:10:11     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:14:39     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-20:19:07     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-20:19:59 Carte : poseurs de sols, parqueteurs et menuisiers — 19 sans site noté et joignables
-20:20:00     écarté : 20 salariés ou plus : 1
-20:20:08     note trop basse (< 50) : 7
-20:20:12     note trop basse (< 50) : 4
-20:20:12   7 notés 50/100 ou plus
-20:22:52     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:26:21 Carte : charpentiers, couvreurs et maçons — 33 sans site noté et joignables
-20:26:27     écarté : 20 à 49 salariés : 2
-20:26:27     note trop basse (< 50) : 2
-20:26:27     écarté : entreprise fermée : 1
-20:26:27     écarté : 20 salariés ou plus : 1
-20:26:32     note trop basse (< 50) : 5
-20:26:32     écarté : entreprise fermée : 1
-20:26:32     écarté : pas de numéro français joignable : 1
-20:26:32     écarté : 20 salariés ou plus : 1
-20:26:35     note trop basse (< 50) : 3
-20:26:45     note trop basse (< 50) : 6
-20:26:45     écarté : entreprise fermée : 1
-20:26:45     écarté : 20 à 49 salariés : 1
-20:26:45     écarté : pas de numéro français joignable : 1
-20:26:45   7 notés 50/100 ou plus
-20:26:45     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:31:13     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-20:35:42     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-20:36:19     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:40:48     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-20:43:32     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-20:44:10     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-20:44:19     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:44:19   peintres, plaquistes, carreleurs et menuisiers alu / 76 : carte illisible (HTTP Error 502: Bad Gateway)
-20:44:20     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:45:17     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-20:49:46     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-20:54:14     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-20:54:29 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 19 sans site noté et joignables
-20:54:30     note trop basse (< 50) : 1
-20:54:37     note trop basse (< 50) : 6
-20:54:43     note trop basse (< 50) : 3
-20:54:43   9 notés 50/100 ou plus
-20:57:02     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-21:01:32     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
-21:06:00     carte overpass.private.coffee : The read operation timed out (nouvel essai)
-21:06:09     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-21:09:39 Carte : paysagistes et créateurs de jardins — 7 sans site noté et joignables
-21:09:40     écarté : 20 salariés ou plus : 1
-21:09:41     écarté : 20 à 49 salariés : 1
-21:09:43     note trop basse (< 50) : 2
-21:09:43     écarté : 20 salariés ou plus : 1
-21:09:45     écarté : 20 salariés ou plus : 1
-21:09:45     note trop basse (< 50) : 1
-21:09:45   0 notés 50/100 ou plus
-21:09:45 25 candidats
-21:09:45 Commerce : Alex'Color (?)
-21:09:46       DuckDuckGo : bloqué (202)
-21:09:50       Mojeek : HTTP Error 403: Forbidden
-21:09:51   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-21:10:01   photos : 4 (Unsplash)
-21:10:09   prêt : https://oscarcousin-max.github.io/orbe-usine/alex-color/
-21:10:09 Moteurs de recherche : DuckDuckGo 0 ok / 1 bloqué, Bing 1 ok / 0 bloqué, Mojeek 0 ok / 1 bloqué
-21:10:09 Écartés car déjà un site : 0 · fermés : 0 · non vérifiables : 0
-21:10:09 Terminé : 1 site(s) prêt(s).
+17:28:52 Demande : 20 site(s)
+17:28:52 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+17:28:52 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
+17:28:52 Départements : 33, 24, 25, 26, 27
+17:29:44     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+17:34:13     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+17:36:40     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
+17:36:59     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+17:41:27     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+17:43:55     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
+17:44:52     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+17:45:39     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+17:50:08     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+17:54:36     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+17:55:00     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+17:59:28     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+18:03:47     carte overpass.private.coffee : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:03:56     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+18:04:48 Carte : cuisinistes et salles de bain — 3 sans site noté et joignables
+18:04:49     note trop basse (< 50) : 1
+18:04:50     note trop basse (< 50) : 1
+18:04:50   1 notés 50/100 ou plus
+18:05:42     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:08:03     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
+18:12:31     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+18:14:23     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:15:04     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
+18:15:45     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
+18:15:54     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+18:16:48 Carte : poseurs de sols, parqueteurs et menuisiers — 40 sans site noté et joignables
+18:16:49     note trop basse (< 50) : 2
+18:17:01     note trop basse (< 50) : 9
+18:17:01     écarté : pas de numéro français joignable : 6
+18:17:01     écarté : entreprise fermée : 2
+18:17:01     écarté : association, organisme public ou société civile : 1
+18:17:05     note trop basse (< 50) : 3
+18:17:05     écarté : pas de numéro français joignable : 1
+18:17:09     note trop basse (< 50) : 5
+18:17:10     écarté : 20 salariés ou plus : 1
+18:17:10   10 notés 50/100 ou plus
+18:18:50     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:23:19     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+18:27:47     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+18:28:33     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+18:28:41     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:28:41   charpentiers, couvreurs et maçons / 25 : carte illisible (HTTP Error 502: Bad Gateway)
+18:28:42     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:33:10     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+18:37:38     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+18:37:47     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+18:39:26 Carte : charpentiers, couvreurs et maçons — 15 sans site noté et joignables
+18:39:27     écarté : 20 à 49 salariés : 1
+18:39:33     note trop basse (< 50) : 4
+18:39:37     note trop basse (< 50) : 3
+18:39:37     écarté : 20 à 49 salariés : 2
+18:39:37     écarté : 20 salariés ou plus : 1
+18:39:37   4 notés 50/100 ou plus
+18:42:06     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:46:55 Carte : plombiers, électriciens et chauffagistes — 25 sans site noté et joignables
+18:47:00     écarté : pas de numéro français joignable : 7
+18:47:00     note trop basse (< 50) : 5
+18:47:00     écarté : entreprise fermée : 1
+18:47:03     note trop basse (< 50) : 3
+18:47:03     écarté : pas de numéro français joignable : 1
+18:47:05     note trop basse (< 50) : 1
+18:47:05     écarté : entreprise fermée : 1
+18:47:06     note trop basse (< 50) : 1
+18:47:06   5 notés 50/100 ou plus
+18:47:06     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+18:47:46     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
+18:52:14     carte overpass.private.coffee : The read operation timed out (nouvel essai)
+18:57:07     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+19:01:35     carte overpass.kumi.systems : The read operation timed out (nouvel essai)
+19:05:05     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
+19:05:15     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+19:06:32 Carte : piscinistes et pergolas — 7 sans site noté et joignables
+19:06:33     note trop basse (< 50) : 1
+19:06:33     écarté : pas de numéro français joignable : 1
+19:06:36     note trop basse (< 50) : 4
+19:06:36   1 notés 50/100 ou plus
+19:06:36 21 candidats
+19:06:36 Commerce : La Menuiserie du Pont Rouge (?)
+19:06:51       DuckDuckGo : bloqué (202)
+19:06:55       Mojeek : HTTP Error 403: Forbidden
+19:06:56   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:06:56     modèles groq : meta-llama/llama-prompt-guard-2-86m, allam-2-7b, canopylabs/orpheus-arabic-saudi, openai/gpt-oss-20b, whisper-large-v3, openai/gpt-oss-120b, whisper-large-v3-turbo, qwen/qwen3.8-27b, canopylabs/orpheus-v1-english, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-safeguard-20b
+19:07:14   photos : 4 (Unsplash)
+19:07:22   prêt : https://oscarcousin-max.github.io/orbe-usine/la-menuiserie-du-pont-rouge/
+19:07:22 Commerce : JGE (?)
+19:07:22       DuckDuckGo : bloqué (202)
+19:07:25       Mojeek : HTTP Error 403: Forbidden
+19:07:27   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:07:41   photos : 4 (Unsplash)
+19:07:48   prêt : https://oscarcousin-max.github.io/orbe-usine/jge/
+19:07:48 Commerce : Piscines Vauban (?)
+19:07:50   écarté : Site trouvé : https://piscines-vauban.fr/
+19:07:50 Commerce : A Baie Pose (?)
+19:07:51       DuckDuckGo : bloqué (202)
+19:07:54       Mojeek : HTTP Error 403: Forbidden
+19:07:56   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:08:08   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_2
+19:08:18   photos : 4 (Unsplash)
+19:08:25   prêt : https://oscarcousin-max.github.io/orbe-usine/a-baie-pose/
+19:08:25 Commerce : Rima (?)
+19:08:27   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:08:42   photos : 4 (Unsplash)
+19:08:49   prêt : https://oscarcousin-max.github.io/orbe-usine/rima/
+19:08:49 Commerce : Atelier Malpassien (?)
+19:08:52   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:09:05   photos : 4 (Unsplash)
+19:09:12   prêt : https://oscarcousin-max.github.io/orbe-usine/atelier-malpassien/
+19:09:12 Commerce : D2m (Montélimar)
+19:09:14   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:09:25   photos : 4 (Unsplash)
+19:09:32   prêt : https://oscarcousin-max.github.io/orbe-usine/d2m/
+19:09:32 Commerce : BR (?)
+19:09:37   vérifié : Vérifié sur Bing : aucun site à son nom (seulement wikipedia). — fabrication du site…
+19:09:47   photos : 4 (Unsplash, Wikimedia Commons)
+19:09:55   prêt : https://oscarcousin-max.github.io/orbe-usine/br/
+19:09:55 Commerce : Expert Fen (?)
+19:09:57   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:10:09   photos : 4 (Unsplash)
+19:10:16   prêt : https://oscarcousin-max.github.io/orbe-usine/expert-fen/
+19:10:16 Commerce : Concept Elec (Roche-lez-Beaupré)
+19:10:17   écarté : Site trouvé : https://www.conceptelec.fr/
+19:10:17 Commerce : Bazire toitures (?)
+19:10:19   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:10:30   photos : 4 (Unsplash, Wikimedia Commons)
+19:10:30     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+19:10:36   prêt : https://oscarcousin-max.github.io/orbe-usine/bazire-toitures/
+19:10:36 Commerce : Florent Brischoux (?)
+19:10:38   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+19:10:48   photos : 4 (Unsplash)
+19:10:55   prêt : https://oscarcousin-max.github.io/orbe-usine/florent-brischoux/
+19:10:55 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 10 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
+19:10:55 Écartés car déjà un site : 2 · fermés : 0 · non vérifiables : 0
+19:10:55 Terminé : 10 site(s) prêt(s).
