@@ -1,0 +1,23 @@
+{
+ "nombre": 0,
+ "clients": [
+  {
+   "nom": "Corep",
+   "secteur": "librairies, boutiques cadeaux, créateurs",
+   "telephone": "05 61 77 28 79",
+   "maquettes": 4,
+   "specialites": "Imprimerie et reprographie (copie et impression), PAS une librairie : cartes de visite, flyers, mémoires et thèses reliés, plastification, grand format, roll-up ; commande en ligne, retrait en agence ou livraison ; 50 agences en France",
+   "photos": [
+    "printing press",
+    "printing workshop",
+    "business cards",
+    "paper stack colors",
+    "print shop",
+    "posters printing"
+   ],
+   "source": "https://www.corep.fr/fr/",
+   "note": "Demande d'Oscar le 05/12/2026. Maquette à relire avant tout envoi.",
+   "message": "Bonjour, voici une proposition de maquette préparée par ORBE : {LIEN}"
+  }
+ ]
+}
