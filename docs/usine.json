@@ -1,6 +1,36 @@
 {
  "items": [
   {
+   "id": "agent-20261205-corep",
+   "source": "commande",
+   "nom": "Corep",
+   "type": "librairies, boutiques cadeaux, créateurs",
+   "quartier": "",
+   "adresse": "",
+   "canal": "Téléphone",
+   "contact": "05 61 77 28 79",
+   "telephone": "05 61 77 28 79",
+   "verif": "commande",
+   "preuve": "Tél. 05 61 77 28 79 · Demande d'Oscar le 05/12/2026. Maquette à relire avant tout envoi.",
+   "preuve_url": "https://www.corep.fr/fr/",
+   "objet": "",
+   "message": "Bonjour, voici une proposition de maquette préparée par ORBE : https://oscarcousin-max.github.io/orbe-usine/corep/",
+   "site_url": "https://oscarcousin-max.github.io/orbe-usine/corep/",
+   "maquettes": [
+    {
+     "url": "https://oscarcousin-max.github.io/orbe-usine/corep/1/",
+     "theme": "encre",
+     "mise": "cadre",
+     "par": "modèle v2-atelier/encre/cadre · openai/gpt-oss-120b"
+    }
+   ],
+   "par": "commande client · 1 maquettes",
+   "cree_le": "2026-12-05T12:58:25Z",
+   "note": null,
+   "pourquoi": "",
+   "gerant": ""
+  },
+  {
    "id": "agent-20261204-bati-or",
    "nom": "Bâti'Or",
    "type": "poseurs de sols, parqueteurs et menuisiers",
@@ -9503,24 +9533,6 @@
    "site_url": "https://oscarcousin-max.github.io/orbe-usine/l-aire-du-temps/",
    "par": "modèle v2-table/cacao/cadre · openai/gpt-oss-120b",
    "cree_le": "2026-11-05T13:01:36Z"
-  },
-  {
-   "id": "agent-20261105-carrosserie-le-juge",
-   "nom": "Carrosserie Le Juge",
-   "type": "garages et carrosseries indépendants",
-   "quartier": "",
-   "adresse": "",
-   "canal": "Email",
-   "contact": "patricelejuge@orange.fr",
-   "telephone": "06 12 26 63 80",
-   "verif": "sans_site",
-   "preuve": "Tél. 06 12 26 63 80 · Vérifié sur DuckDuckGo et Bing : aucun site à son nom (seulement infobel, le-site-de, pagesjaunes, societe).",
-   "preuve_url": "https://www.google.com/search?q=Carrosserie%20Le%20Juge",
-   "objet": "Votre nouveau site web",
-   "message": "Bonjour Monsieur Le Juge,\nJ’ai remarqué que votre carrosserie ouvre du lundi au jeudi 8h‑12h / 13h30‑18h et le vendredi jusqu’à 17h, ce qui montre votre disponibilité pour vos clients.\nJ’ai donc préparé un site web sur mesure pour mettre en avant vos services de réparation automobile, à voir ici : https://oscarcousin-max.github.io/orbe-usine/carrosserie-le-juge/\nJe peux le mettre en ligne à votre nom et y intégrer vos propres photos dès que vous le souhaitez.\nSi cela ne vous intéresse pas, il suffit de répondre « non merci » et je ne vous relancerai pas.\nOscar · ORBE, studio digital\nsociete.orbe@gmail.com · 06 72 61 66 09",
-   "site_url": "https://oscarcousin-max.github.io/orbe-usine/carrosserie-le-juge/",
-   "par": "modèle v2-atelier/terracotta/split · gemini-3.7-flash",
-   "cree_le": "2026-11-05T13:06:37Z"
   }
  ],
  "maj": "2026-12-04T11:32:01Z"

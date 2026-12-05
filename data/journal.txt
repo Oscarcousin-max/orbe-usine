@@ -1,4 +1,8 @@
-03:39:58 Demande : 20 site(s)
-03:39:58 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-03:39:59 Rythme : 10 déjà faits aujourd'hui, 10 au plus par jour → 0 pour ce passage
-03:39:59 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
+12:58:02 Demande : 0 site(s)
+12:58:02 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+12:58:02 Commande client : Corep — 1 maquettes (librairies, boutiques cadeaux, créateurs)
+12:58:02     modèles groq : whisper-large-v3-turbo, openai/gpt-oss-120b, allam-2-7b, canopylabs/orpheus-arabic-saudi, whisper-large-v3, meta-llama/llama-prompt-guard-2-86m, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-safeguard-20b, openai/gpt-oss-20b, canopylabs/orpheus-v1-english, qwen/qwen3.8-27b
+12:58:25   photos : 4 (Unsplash, Wikimedia Commons)
+12:58:25   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+12:58:25   page de choix : https://oscarcousin-max.github.io/orbe-usine/corep/
+12:58:25 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
