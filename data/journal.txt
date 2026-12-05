@@ -1,8 +1,16 @@
-12:58:02 Demande : 0 site(s)
-12:58:02 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-12:58:02 Commande client : Corep — 1 maquettes (librairies, boutiques cadeaux, créateurs)
-12:58:02     modèles groq : whisper-large-v3-turbo, openai/gpt-oss-120b, allam-2-7b, canopylabs/orpheus-arabic-saudi, whisper-large-v3, meta-llama/llama-prompt-guard-2-86m, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-safeguard-20b, openai/gpt-oss-20b, canopylabs/orpheus-v1-english, qwen/qwen3.8-27b
-12:58:25   photos : 4 (Unsplash, Wikimedia Commons)
-12:58:25   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-12:58:25   page de choix : https://oscarcousin-max.github.io/orbe-usine/corep/
-12:58:25 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
+13:05:13 Demande : 0 site(s)
+13:05:13 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+13:05:13 Commande client : Corep — 4 maquettes (librairies, boutiques cadeaux, créateurs)
+13:05:14     modèles groq : qwen/qwen3.8-27b, allam-2-7b, whisper-large-v3, meta-llama/llama-prompt-guard-2-22m, canopylabs/orpheus-arabic-saudi, whisper-large-v3-turbo, meta-llama/llama-prompt-guard-2-86m, canopylabs/orpheus-v1-english, openai/gpt-oss-20b, openai/gpt-oss-safeguard-20b, openai/gpt-oss-120b
+13:05:32   photos : 4 (Unsplash, Wikimedia Commons)
+13:05:32   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+13:05:42   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : sous_titre
+13:05:43   photos : 4 (Unsplash)
+13:05:43   maquette 2 prête (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
+13:05:54   2 textes écartés (faits non vérifiables), remplacés par des textes sobres : o2_d, e3_d
+13:05:55   photos : 4 (Unsplash, Wikimedia Commons)
+13:05:55   maquette 3 prête (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
+13:06:07   photos : 4 (Unsplash)
+13:06:07   maquette 4 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+13:06:07   page de choix : https://oscarcousin-max.github.io/orbe-usine/corep-2/
+13:06:08 Aucun nouveau site pour ce passage : seulement les sites récents refaits.

@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "agent-20261205-corep-2",
+   "source": "commande",
+   "nom": "Corep",
+   "type": "librairies, boutiques cadeaux, créateurs",
+   "quartier": "",
+   "adresse": "",
+   "canal": "Téléphone",
+   "contact": "05 61 77 28 79",
+   "telephone": "05 61 77 28 79",
+   "verif": "commande",
+   "preuve": "Tél. 05 61 77 28 79 · Demande d'Oscar le 05/12/2026. Maquette à relire avant tout envoi.",
+   "preuve_url": "https://www.corep.fr/fr/",
+   "objet": "",
+   "message": "Bonjour, voici une proposition de maquette préparée par ORBE : https://oscarcousin-max.github.io/orbe-usine/corep-2/",
+   "site_url": "https://oscarcousin-max.github.io/orbe-usine/corep-2/",
+   "maquettes": [
+    {
+     "url": "https://oscarcousin-max.github.io/orbe-usine/corep-2/1/",
+     "theme": "encre",
+     "mise": "cadre",
+     "par": "modèle v2-atelier/encre/cadre · openai/gpt-oss-120b"
+    },
+    {
+     "url": "https://oscarcousin-max.github.io/orbe-usine/corep-2/2/",
+     "theme": "terracotta",
+     "mise": "split",
+     "par": "modèle v2-atelier/terracotta/split · openai/gpt-oss-120b"
+    },
+    {
+     "url": "https://oscarcousin-max.github.io/orbe-usine/corep-2/3/",
+     "theme": "vert_rose",
+     "mise": "plein",
+     "par": "modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b"
+    },
+    {
+     "url": "https://oscarcousin-max.github.io/orbe-usine/corep-2/4/",
+     "theme": "encre",
+     "mise": "cadre",
+     "par": "modèle v2-atelier/encre/cadre · openai/gpt-oss-120b"
+    }
+   ],
+   "par": "commande client · 4 maquettes",
+   "cree_le": "2026-12-05T13:06:07Z",
+   "note": null,
+   "pourquoi": "",
+   "gerant": ""
+  },
+  {
    "id": "agent-20261205-corep",
    "source": "commande",
    "nom": "Corep",
@@ -9515,24 +9563,6 @@
    "site_url": "https://oscarcousin-max.github.io/orbe-usine/le-moulin-du-puits-sale/",
    "par": "modèle v2-table/cacao/cadre · openai/gpt-oss-120b",
    "cree_le": "2026-11-05T12:59:07Z"
-  },
-  {
-   "id": "agent-20261105-l-aire-du-temps",
-   "nom": "L'Aire du Temps",
-   "type": "pâtissiers, chocolatiers, épiceries fines",
-   "quartier": "Moliets-et-Maâ",
-   "adresse": "2570 Avenue des Lacs, 40660 Moliets-et-Maâ",
-   "canal": "Téléphone",
-   "contact": "+33 5 58 48 59 25",
-   "telephone": "05 58 48 59 25",
-   "verif": "sans_site",
-   "preuve": "Tél. 05 58 48 59 25 · Vérifié sur DuckDuckGo et Bing : aucun site à son nom (seulement lefigaro, mairiedemoliets).",
-   "preuve_url": "https://www.google.com/search?q=L%27Aire%20du%20Temps%20Moliets-et-Ma%C3%A2",
-   "objet": "",
-   "message": "Bonjour, je suis Oscar du studio digital ORBE à Bordeaux.\nJ’ai remarqué que votre boutique L'Aire du Temps, réputée pour ses pâtisseries, chocolats et épicerie fine à Moliets‑et‑Maâ, propose une belle sélection de délices.\nJ’ai donc pris l’initiative de créer un site sur mesure pour vous, que vous pouvez voir ici : https://oscarcousin-max.github.io/orbe-usine/l-aire-du-temps/.\nVous pouvez le mettre en ligne à votre nom, avec vos propres photos, si cela vous convient.\nSi vous ne souhaitez pas, il suffit de dire « non merci » et je ne vous recontacterai plus.\nOscar · ORBE, studio digital",
-   "site_url": "https://oscarcousin-max.github.io/orbe-usine/l-aire-du-temps/",
-   "par": "modèle v2-table/cacao/cadre · openai/gpt-oss-120b",
-   "cree_le": "2026-11-05T13:01:36Z"
   }
  ],
  "maj": "2026-12-04T11:32:01Z"
