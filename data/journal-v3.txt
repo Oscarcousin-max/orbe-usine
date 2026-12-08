@@ -1,0 +1,26 @@
+prêt : Chez Remi — style nuit, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/chez-remi/
+prêt : Bistro Pharell — style editorial, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/bistro-pharell/
+prêt : Au Bistrot — style mosaique, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/au-bistrot/
+prêt : Restaurant Essence Ordinaire — style carnet, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/restaurant-essence-ordinaire/
+prêt : L'auberge du bourg — style marche, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/l-auberge-du-bourg/
+prêt : L'auberge du clocher — style riviera, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/l-auberge-du-clocher/
+prêt : Le Bistrot Maritime — style nuit, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/le-bistrot-maritime/
+prêt : Ferme-auberge Gauvry — style editorial, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/ferme-auberge-gauvry/
+prêt : Auberge girondine — style mosaique, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/auberge-girondine/
+prêt : Le Comptoir du passage — style carnet, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/le-comptoir-du-passage/
+prêt : La Brasserie Foch — style marche, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/la-brasserie-foch/
+prêt : Le Comptoir Bordelais — style riviera, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/le-comptoir-bordelais/
+prêt : Le Calebassier — style nuit, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/le-calebassier/
+prêt : Le Comptoir de la Rose — style editorial, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/le-comptoir-de-la-rose/
+prêt : Le Plan B — style mosaique, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/le-plan-b/
+prêt : L'accolade — style carnet, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/l-accolade/
+prêt : Bass'Bill — style marche, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/bass-bill/
+prêt : La Cambuse — style riviera, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/la-cambuse/
+prêt : O'Quai — style nuit, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/o-quai/
+prêt : Café Bastide — style editorial, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/cafe-bastide/
+prêt : Chez Les Martin — style mosaique, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/chez-les-martin/
+prêt : Villa Séquoia — style carnet, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/villa-sequoia/
+prêt : Au bord des Landes — style marche, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/au-bord-des-landes/
+prêt : Chez les atypiques — style riviera, 5 pages — https://oscarcousin-max.github.io/orbe-usine/v3/chez-les-atypiques/
+prêt : Garage Mercier — style nuit, 4 pages — https://oscarcousin-max.github.io/orbe-usine/v3/garage-mercier/
+25 sites v3
