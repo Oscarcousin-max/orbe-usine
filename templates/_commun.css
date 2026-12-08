@@ -195,3 +195,8 @@ form.demo .retour{font-size:.92rem;color:var(--accent);min-height:1.4em;margin:0
 .galerie-note a{color:inherit}
 @media (max-width:720px){.galerie{grid-template-columns:1fr;grid-auto-rows:220px}.galerie .g1,.galerie .g2,.galerie .g3,.galerie .g4{grid-column:auto;grid-row:auto}.galerie .g1{grid-row:span 1;min-height:280px}}
 @media (prefers-reduced-motion:reduce){.galerie img{transition:none}}
+
+/* Finitions tactiles (principes Emil Kowalski) : retour immédiat au toucher sur mobile */
+a,button,.btn,.tel,.nav-cta,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn:active,.tel:active,.nav-cta:active{transform:scale(.97);transition:transform .12s cubic-bezier(.23,1,.32,1)}
+@media (hover:none){.btn:hover .fl{transform:none}}

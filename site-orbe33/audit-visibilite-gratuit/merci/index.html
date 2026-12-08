@@ -67,6 +67,11 @@ footer{background:var(--ink);color:#C9D1DB;font-size:14px}footer a{color:inherit
 .etapes li::before{content:counter(e);position:absolute;left:18px;top:14px;width:28px;height:28px;border-radius:50%;background:var(--cobalt);color:#fff;font-weight:700;display:grid;place-items:center;font-size:14px}
 .doc p,.doc li{max-width:46em}.source{font-size:14px;color:var(--muted)}
 .chiffre{font-family:var(--display);font-size:clamp(2rem,4vw,3rem);font-weight:800;color:var(--cobalt)}
+
+/* Finitions tactiles (principes Emil Kowalski) : retour au toucher, pas de faux survol sur mobile */
+a,button,.btn,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn:active{transform:scale(.97);transition:transform .12s cubic-bezier(.23,1,.32,1)}
+@media (hover:none){.btn:hover,.btn:hover .fl,.serv:hover,.auto:hover{transform:none}}
 </style>
 </head>
 <body>

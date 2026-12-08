@@ -3,12 +3,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Site internet pour paysagiste en Gironde et à Bordeaux · ORBE</title>
-<meta name="description" content="Création de site internet pour paysagiste à Bordeaux et en Gironde : relance automatique des devis, assistant IA 24 h/24 et fiche Google. Site dès 149 €, référencement 95 €.">
+<title>Site internet paysagiste en Gironde et à Bordeaux · ORBE</title>
+<meta name="description" content="Site internet pour paysagiste à Bordeaux et en Gironde : relance automatique des devis, assistant IA 24 h/24 et fiche Google. Dès 149 €.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://orbe33.com/site-internet-paysagiste/">
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
-<meta property="og:url" content="https://orbe33.com/site-internet-paysagiste/"><meta property="og:title" content="Site internet pour paysagiste en Gironde et à Bordeaux · ORBE"><meta property="og:description" content="Création de site internet pour paysagiste à Bordeaux et en Gironde : relance automatique des devis, assistant IA 24 h/24 et fiche Google. Site dès 149 €, référencement 95 €.">
+<meta property="og:url" content="https://orbe33.com/site-internet-paysagiste/"><meta property="og:title" content="Site internet paysagiste en Gironde et à Bordeaux · ORBE"><meta property="og:description" content="Site internet pour paysagiste à Bordeaux et en Gironde : relance automatique des devis, assistant IA 24 h/24 et fiche Google. Dès 149 €.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23111418'/%3E%3Ccircle cx='32' cy='32' r='17' fill='none' stroke='%23fff' stroke-width='3'/%3E%3Cellipse cx='32' cy='32' rx='27' ry='8' fill='none' stroke='%236F8BFF' stroke-width='2.4' transform='rotate(-22 32 32)'/%3E%3Ccircle cx='39' cy='25' r='6' fill='%236F8BFF'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700;12..96,800&family=Instrument+Sans:wght@400;600&family=IBM+Plex+Mono:wght@500&display=swap">
@@ -57,6 +57,11 @@ footer{background:var(--ink);color:#C9D1DB;font-size:14px}footer a{color:inherit
 .pied{display:flex;flex-wrap:wrap;justify-content:space-between;gap:20px 40px;padding-block:38px}
 .pied .logo{color:#fff}
 @media (max-width:600px){.prix .btn{margin-left:0;width:100%}.btn{width:100%}.top .btn{width:auto}}
+
+/* Finitions tactiles (principes Emil Kowalski) : retour au toucher, pas de faux survol sur mobile */
+a,button,.btn,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn:active{transform:scale(.97);transition:transform .12s cubic-bezier(.23,1,.32,1)}
+@media (hover:none){.btn:hover,.btn:hover .fl,.serv:hover,.auto:hover{transform:none}}
 </style>
 </head>
 <body>

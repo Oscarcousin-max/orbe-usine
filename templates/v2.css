@@ -162,3 +162,8 @@ footer a{color:inherit}
   .plein .hero .fond img{animation:zoom 14s ease-out both}
   @keyframes zoom{from{transform:scale(1.07)}to{transform:none}}
 }
+
+/* Finitions tactiles (principes Emil Kowalski) : retour immédiat au toucher sur mobile */
+a,button,.btn,.tel,.nav-cta,summary{-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn:active,.tel:active,.nav-cta:active{transform:scale(.97);transition:transform .12s cubic-bezier(.23,1,.32,1)}
+@media (hover:none){.btn:hover .fl{transform:none}}
