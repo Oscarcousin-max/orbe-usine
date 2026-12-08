@@ -26,3 +26,10 @@ Ajouté à tous les modèles, d'après 8 familles de références de design :
 - **CTA** : bande sombre avec carte en verre et bouton aimanté (`_cta.html`) ;
 - **footer** : 4 colonnes et grand nom du commerce ajusté à la largeur (`_pied.html`) ;
 - **style** : barre de progression de lecture, couleurs de sélection, tout reste lié aux variables du thème.
+
+## Usine v3 (8 décembre 2026) : vrais sites de plusieurs pages
+- `site_v3.py` + `.github/workflows/usine-v3.yml`. Commande : `data/commande-v3.json` (liste `clients` : nom, type, ville, adresse, téléphone, note, avis, `photos` = vraies photos de la fiche Google, `avis_clients` = vrais avis).
+- Chaque client reçoit 4 à 5 pages (accueil, carte / chambres / prestations, galerie, avis, réservation) dans `docs/v3/<nom>/`.
+- 6 directions artistiques très différentes (nuit, éditorial, mosaïque, carnet, marché, riviera) × 3 palettes : deux clients qui se suivent n'ont jamais le même style.
+- Rien d'inventé : carte, prix, horaires et équipements sont marqués « à compléter ».
+- Types : restaurant, brunch, bar-vins, ferme-auberge, hotel-restaurant, gite, chambres, epicerie, garage.

@@ -1,0 +1,49 @@
+name: Usine v3 (sites multi-pages)
+
+# 08/12/2026 : vrais sites de plusieurs pages, un style différent par client (site_v3.py).
+# Se lance quand une commande arrive dans data/commande-v3.json (déposée par Claude ou par Oscar),
+# ou à la main : onglet « Actions » → « Usine v3 » → « Run workflow ».
+on:
+  push:
+    branches: [main]
+    paths:
+      - "data/commande-v3.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: usine
+  cancel-in-progress: false
+
+jobs:
+  v3:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Fabriquer les sites v3
+        run: |
+          mkdir -p data
+          set -o pipefail
+          python site_v3.py 2>&1 | tee data/journal-v3.txt
+      - name: Mettre en ligne
+        if: always()
+        run: |
+          git config user.name "Usine ORBE"
+          git config user.email "usine-orbe@users.noreply.github.com"
+          git add -A docs data
+          git commit -m "Usine v3 : sites du $(date +%F)" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
+      - name: Prévenir Oscar sur son téléphone
+        if: always()
+        run: |
+          N=$(grep -c "prêt :" data/journal-v3.txt 2>/dev/null || echo 0)
+          [ "$N" -gt 0 ] || exit 0
+          curl -s -H "Title: Usine ORBE v3" -H "Tags: factory" \
+            -d "$N nouveaux sites multi-pages prêts pour tes appels." https://ntfy.sh/orbe-qg-eaf6c83c20eb || true
