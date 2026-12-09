@@ -1,175 +1,21 @@
-17:26:47 Demande : 20 site(s)
-17:26:47 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-17:26:47     modèles groq : whisper-large-v3-turbo, allam-2-7b, openai/gpt-oss-120b, canopylabs/orpheus-arabic-saudi, whisper-large-v3, meta-llama/llama-prompt-guard-2-22m, qwen/qwen3.8-27b, meta-llama/llama-prompt-guard-2-86m, openai/gpt-oss-20b, openai/gpt-oss-safeguard-20b, canopylabs/orpheus-v1-english
-17:26:58   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : sous_titre
-17:27:05   photos : 4 (Unsplash)
-17:27:05   refait : 4X4 Pyrénées Passion (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-17:27:15   photos : 4 (Unsplash)
-17:27:15   refait : Garage du Cabardes (modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b)
-17:27:25   photos : 4 (Unsplash)
-17:27:25   refait : Relais de Gonzague (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-17:27:36   photos : 4 (Unsplash)
-17:27:36   refait : Carrosserie Pierre Benjamin (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-17:27:46   photos : 4 (Unsplash)
-17:27:46   refait : Le Pneu Futé (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-17:27:46     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-17:28:01   photos : 4 (Unsplash)
-17:28:01   refait : Steve Venisse (modèle v2-atelier/terracotta/split · qwen/qwen3.8-27b)
-17:28:20   photos : 4 (Unsplash)
-17:28:20   refait : Yohann Angot (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-17:28:20     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-17:28:28   photos : 4 (Unsplash)
-17:28:28   refait : Christophe Lambard (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-17:28:35     groq/openai/gpt-oss-120b : réponse vide
-17:28:49   photos : 4 (Unsplash)
-17:28:49   refait : Clément Lebuffe Paysagiste (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-17:29:01   photos : 4 (Unsplash)
-17:29:01   refait : SARL Thomas et Fils (modèle v2-atelier/terracotta/split · openai/gpt-oss-120b)
-17:29:11   photos : 4 (Unsplash)
-17:29:11   refait : Nicolas Ozouf (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-17:29:11 11 site(s) récent(s) refait(s) avec les nouveaux modèles
-17:29:12 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
-17:29:12 Départements : 33, 27, 28, 29, 30
-17:29:12     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:29:22     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:29:30     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:29:39     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-17:29:47     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:29:47   cuisinistes et salles de bain / 33 : carte illisible (HTTP Error 502: Bad Gateway)
-17:32:43 Carte : cuisinistes et salles de bain — 2 sans site noté et joignables
-17:32:44     note trop basse (< 50) : 1
-17:32:45     note trop basse (< 50) : 1
-17:32:45   0 notés 50/100 ou plus
-17:33:34     carte overpass-api.de : HTTP Error 504: Gateway Timeout  (nouvel essai)
-17:33:42     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:33:51     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:34:00     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-17:34:54     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:35:02     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:35:10     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:35:37     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:35:45     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:35:54     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:36:03     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-17:38:23 Carte : poseurs de sols, parqueteurs et menuisiers — 27 sans site noté et joignables
-17:38:28     note trop basse (< 50) : 4
-17:38:31     note trop basse (< 50) : 2
-17:38:31     écarté : pas de numéro français joignable : 2
-17:38:31     écarté : entreprise fermée : 1
-17:38:36     note trop basse (< 50) : 5
-17:38:36     écarté : entreprise fermée : 1
-17:38:40     note trop basse (< 50) : 4
-17:38:40     écarté : entreprise fermée : 1
-17:38:41     écarté : 20 salariés ou plus : 1
-17:38:41   6 notés 50/100 ou plus
-17:40:01     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:40:09     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:40:18     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:41:32     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:41:41     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:41:49     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:42:21 Carte : charpentiers, couvreurs et maçons — 43 sans site noté et joignables
-17:42:23     note trop basse (< 50) : 3
-17:42:23     écarté : 20 salariés ou plus : 1
-17:42:31     note trop basse (< 50) : 11
-17:42:31     écarté : pas de numéro français joignable : 4
-17:42:40     note trop basse (< 50) : 9
-17:42:40     écarté : entreprise fermée : 1
-17:42:42     note trop basse (< 50) : 2
-17:42:47     note trop basse (< 50) : 3
-17:42:47     écarté : 20 salariés ou plus : 1
-17:42:47     écarté : 20 à 49 salariés : 1
-17:42:47     écarté : entreprise fermée : 1
-17:42:47   6 notés 50/100 ou plus
-17:42:47     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:42:56     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:43:04     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:44:21     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:44:30     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:44:38     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:44:47     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-17:47:06 Carte : plombiers, électriciens et chauffagistes — 37 sans site noté et joignables
-17:47:08     note trop basse (< 50) : 1
-17:47:08     écarté : entreprise fermée : 1
-17:47:19     écarté : entreprise fermée : 3
-17:47:19     note trop basse (< 50) : 3
-17:47:31     note trop basse (< 50) : 2
-17:47:31     écarté : 20 à 49 salariés : 1
-17:47:31     écarté : entreprise fermée : 1
-17:47:36     note trop basse (< 50) : 4
-17:47:37     note trop basse (< 50) : 1
-17:47:37   20 notés 50/100 ou plus
-17:47:38     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-17:47:46     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:47:54     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-17:54:21 Carte : piscinistes et pergolas — 7 sans site noté et joignables
-17:54:23     note trop basse (< 50) : 3
-17:54:26     note trop basse (< 50) : 3
-17:54:26   1 notés 50/100 ou plus
-17:54:26 33 candidats
-17:54:26 Commerce : SAS Electricité Torchon (Houx)
-17:54:28       DuckDuckGo : bloqué (202)
-17:54:32       Mojeek : HTTP Error 403: Forbidden
-17:54:33   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:54:50   photos : 4 (Unsplash)
-17:54:57   prêt : https://oscarcousin-max.github.io/orbe-usine/sas-electricite-torchon/
-17:54:57 Commerce : Thierry Guillerm (guissény)
-17:54:59   écarté : Site trouvé : https://www.thierry-guillerm.fr/
-17:54:59 Commerce : Clôtures Services (?)
-17:55:01       DuckDuckGo : bloqué (202)
-17:55:05       Mojeek : HTTP Error 403: Forbidden
-17:55:06   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:55:19   textes de l'IA indisponibles (pas de JSON) : textes de secours
-17:55:25   photos : 4 (Unsplash)
-17:55:34   prêt : https://oscarcousin-max.github.io/orbe-usine/clotures-services/
-17:55:34 Commerce : Pacific Piscines (?)
-17:55:37   écarté : Site trouvé : https://www.pacific-piscines.fr/
-17:55:37 Commerce : Paulo Soares (?)
-17:55:39       DuckDuckGo : bloqué (202)
-17:55:43       Mojeek : HTTP Error 403: Forbidden
-17:55:44   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:55:55   photos : 4 (Unsplash)
-17:56:03   prêt : https://oscarcousin-max.github.io/orbe-usine/paulo-soares/
-17:56:03 Commerce : Salliot Eric (?)
-17:56:05   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:56:14   photos : 4 (Unsplash)
-17:56:22   prêt : https://oscarcousin-max.github.io/orbe-usine/salliot-eric/
-17:56:22 Commerce : L'artisan du bâtiment (?)
-17:56:22   écarté : Site trouvé : https://artisanbatiment.fr/
-17:56:22 Commerce : Besnard Élec (?)
-17:56:24   écarté : Site trouvé : https://besnardelec.fr/
-17:56:24 Commerce : LG Façades (Saint-Chaptes)
-17:56:26   écarté : Site trouvé : https://www.cabete-facades.fr/
-17:56:26 Commerce : Gloaguen Couverture (?)
-17:57:09   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:57:27   photos : 4 (Unsplash)
-17:57:34   prêt : https://oscarcousin-max.github.io/orbe-usine/gloaguen-couverture/
-17:57:34 Commerce : Iroise habitat élec (?)
-17:57:37   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:57:48   photos : 4 (Unsplash)
-17:57:54   prêt : https://oscarcousin-max.github.io/orbe-usine/iroise-habitat-elec/
-17:57:54 Commerce : Pastor Maconnerie (Saint-Hippolyte-du-Fort)
-17:57:57   écarté : Site trouvé : https://www.pastor-maconnerie.fr/
-17:57:57 Commerce : Magnani Bois (Gallardon)
-17:57:59   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:58:10   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_t
-17:58:11   photos : 4 (Unsplash)
-17:58:19   prêt : https://oscarcousin-max.github.io/orbe-usine/magnani-bois/
-17:58:19 Commerce : Entreprise Barbier (?)
-17:58:21   écarté : Site trouvé : https://www.entreprise.fr/
-17:58:21 Commerce : Couverture Vincent (?)
-17:58:26   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:58:33     groq/openai/gpt-oss-120b : réponse vide
-17:58:41   photos : 4 (Unsplash)
-17:58:48   prêt : https://oscarcousin-max.github.io/orbe-usine/couverture-vincent/
-17:58:48 Commerce : Menuiserie Générale Salteiro (Nogent-le-Roi)
-17:58:50   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:59:00   photos : 4 (Unsplash)
-17:59:08   prêt : https://oscarcousin-max.github.io/orbe-usine/menuiserie-generale-salteiro/
-17:59:08 Commerce : Toulemont élec (?)
-17:59:24   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-17:59:34   photos : 4 (Unsplash)
-17:59:42   prêt : https://oscarcousin-max.github.io/orbe-usine/toulemont-elec/
-17:59:42 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 10 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
-17:59:42 Écartés car déjà un site : 7 · fermés : 0 · non vérifiables : 0
-17:59:42 Terminé : 10 site(s) prêt(s).
+06:48:05 Demande : 20 site(s)
+06:48:10   retiré : Chez Remi — Site trouvé : https://www.chezremi.fr/
+06:48:10       DuckDuckGo : bloqué (202)
+06:48:14       Mojeek : HTTP Error 403: Forbidden
+06:48:19   retiré : Au Bistrot — Site trouvé : https://www.bistrot.fr/
+06:48:26       DuckDuckGo : bloqué (202)
+06:48:29       Mojeek : HTTP Error 403: Forbidden
+06:48:31       DuckDuckGo : bloqué (202)
+06:48:35       Mojeek : HTTP Error 403: Forbidden
+06:48:41   retiré : L'auberge du clocher — Site trouvé : https://auberge-du-clocher.com/
+06:49:19   retiré : Le Calebassier — Site trouvé : https://pharmacie-calebassiers-sainte-clotilde.mesoigner.fr/
+06:49:32   retiré : L'accolade — Site trouvé : https://www.accolade.com/members
+06:50:10   retiré : La Cambuse — Site trouvé : https://www.la-cambuse.fr/
+06:50:16   retiré : Café Bastide — Site trouvé : https://bastide.com/
+06:50:17   retiré : Chez Les Martin — Site trouvé : https://www.martin.com/en-US
+06:50:22   retiré : Villa Séquoia — Site trouvé : https://www.villa-sequoia.com/
+06:50:26   retiré : Chez les atypiques — Site trouvé : https://atypiques.fr/
+06:50:28   retiré : Garage Mercier — Site trouvé : https://mercier.fr/
+06:50:28 Revérification des sites récents : 11 retiré(s) car le commerce a déjà un site
+06:50:28 Rythme : 24 déjà faits aujourd'hui, 10 au plus par jour → 0 pour ce passage
+06:50:28 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
