@@ -58,7 +58,7 @@ window.qte=function(id,d){var p=lire();p.forEach(function(x){if(x.id===id)x.q+=d
 function eur(v){return v.toFixed(2).replace('.',',')+' €'}
 window.dessiner=function(){var z=document.getElementById('lignes');if(!z)return;var p=lire(),t=0,sans=false;
 if(!p.length){z.innerHTML='<p style="padding:20px 0">Votre panier est vide. <a href="boutique.html">Voir la boutique</a></p>';document.getElementById('tot').textContent='—';return}
-z.innerHTML=p.map(function(x){if(x.prix)t+=x.prix*x.q;else sans=true;return '<div class="ligne"><img src="'+x.img+'" alt=""><div><b>'+x.nom+'</b><br><span style="opacity:.7">'+(x.prix?eur(x.prix):'Prix à compléter')+'</span></div><div><button onclick="qte(''+x.id+'',-1)">−</button> '+x.q+' <button onclick="qte(''+x.id+'',1)">+</button></div></div>'}).join('');
+z.innerHTML=p.map(function(x){if(x.prix)t+=x.prix*x.q;else sans=true;return '<div class="ligne"><img src="'+x.img+'" alt=""><div><b>'+x.nom+'</b><br><span style="opacity:.7">'+(x.prix?eur(x.prix):'Prix à compléter')+'</span></div><div><button data-id="'+x.id+'" onclick="qte(this.dataset.id,-1)">−</button> '+x.q+' <button data-id="'+x.id+'" onclick="qte(this.dataset.id,1)">+</button></div></div>'}).join('');
 document.getElementById('tot').textContent=sans?(t?eur(t)+' + articles à compléter':'à compléter'):eur(t)};
 window.payer=function(f){f.style.display='none';f.nextElementSibling.style.display='block';ecrire([]);return false};
 maj();dessiner()})();
