@@ -49,6 +49,9 @@ METIERS = {
                      offre_titre="Les chambres", offre_intro="", resa="sejour"),
     "epicerie": dict(label="Épicerie fine & cave", ld="Store", cta="Nous rendre visite", pages=[("produits", "Produits"), ("galerie", "La boutique"), ("avis", "Avis"), ("contact", "Venir")],
                      offre_titre="Nos produits", offre_intro="Spécialités régionales et belles bouteilles : la sélection du moment s'affiche ici.", resa=None),
+    # 13/12/2026 : boutique en ligne (catalogue, panier qui marche, retrait en boutique ou livraison).
+    "boutique": dict(label="Boutique & idées cadeaux", ld="Store", cta="Voir la boutique", pages=[("boutique", "Boutique en ligne"), ("panier", "Panier"), ("avis", "Avis"), ("contact", "Retrait & livraison")],
+                     offre_titre="La boutique en ligne", offre_intro="Commandez en ligne, retirez en boutique ou faites-vous livrer.", resa=None),
     "garage": dict(label="Garage automobile", ld="AutoRepair", cta="Prendre rendez-vous", pages=[("prestations", "Prestations"), ("avis", "Avis"), ("reserver", "Rendez-vous")],
                    offre_titre="Prestations", offre_intro="Entretien, réparation, diagnostic : appelez pour un devis.", resa="rdv"),
 }
@@ -230,7 +233,8 @@ def hero(c, st, m, photos, tel_href, maps):
     nom, ville = e(c["nom"]), e(c.get("ville"))
     nt = note_txt(c)
     soustitre = "%s à %s.%s" % (m["label"], c.get("ville", ""), (" " + nt + ".") if nt else "")
-    cible = "reserver.html" if any(p == "reserver" for p, _ in m["pages"]) else "contact.html"
+    cles = [p for p, _ in m["pages"]]
+    cible = "boutique.html" if "boutique" in cles else ("reserver.html" if "reserver" in cles else "contact.html")
     acts = '<div class="acts"><a class="btn p" href="%s">%s</a><a class="btn" href="%s">Appeler</a><a class="btn" href="%s" target="_blank" rel="noopener">Itinéraire</a></div>' % (cible, e(m["cta"]), tel_href, e(maps))
     p0 = '<img src="%s" alt="%s, %s" fetchpriority="high">' % (img(photos[0]), nom, ville) if photos else '<div class="ph">Votre photo ici</div>'
     if st == "editorial":
@@ -302,6 +306,70 @@ def page_offre(c, m, photos, cle):
             '<div class="gal">%s</div></div></section>') % (e(titre), e(m["offre_intro"]), ims)
 
 
+CSS_SHOP = """
+.filtres{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}.filtres button{font:inherit;font-size:14px;padding:9px 16px;border:1px solid currentColor;background:none;color:inherit;border-radius:999px;cursor:pointer}
+.filtres button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.prods{display:grid;gap:26px 18px;grid-template-columns:repeat(auto-fill,minmax(min(100%,230px),1fr))}.prod img{width:100%;aspect-ratio:4/5;object-fit:cover;background:var(--soft)}
+.prod h3{font-size:19px;margin:12px 0 2px}.prod .px{opacity:.7;font-size:14px}.prod button{margin-top:10px;width:100%;justify-content:center;cursor:pointer;font:inherit;font-weight:600}
+.bandeau{background:var(--ink);color:var(--bg);text-align:center;font-size:14px;padding:9px 16px}
+.fab{position:fixed;right:16px;bottom:84px;z-index:40;background:var(--acc);color:#fff;text-decoration:none;border-radius:999px;padding:13px 18px;font-weight:600;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.ligne{display:grid;grid-template-columns:72px 1fr auto;gap:14px;align-items:center;padding:14px 0;border-bottom:1px solid color-mix(in srgb,var(--ink) 14%,transparent)}.ligne img{width:72px;height:72px;object-fit:cover}
+.ligne button{font:inherit;border:1px solid currentColor;background:none;color:inherit;width:32px;height:32px;cursor:pointer}
+.choix{display:grid;gap:10px;margin:22px 0}.choix label{display:flex;gap:10px;align-items:flex-start;padding:14px;border:1px solid color-mix(in srgb,var(--ink) 20%,transparent);cursor:pointer}
+"""
+
+JS_PANIER = """<script>
+(function(){var K='panier-'+location.pathname.split('/').slice(-2,-1)[0];
+function lire(){try{return JSON.parse(localStorage.getItem(K)||'[]')}catch(e){return window.__p||[]}}
+function ecrire(p){window.__p=p;try{localStorage.setItem(K,JSON.stringify(p))}catch(e){}maj()}
+function maj(){var n=lire().reduce(function(a,x){return a+x.q},0);document.querySelectorAll('.nb').forEach(function(el){el.textContent=n})}
+window.ajouter=function(b){var d=b.dataset,p=lire(),x=p.find(function(y){return y.id===d.id});if(x)x.q++;else p.push({id:d.id,nom:d.nom,prix:parseFloat(d.prix)||0,img:d.img,q:1});ecrire(p);b.textContent='Ajouté ✓';setTimeout(function(){b.textContent='Ajouter au panier'},1200)};
+window.filtrer=function(b){document.querySelectorAll('.filtres button').forEach(function(x){x.setAttribute('aria-pressed',x===b)});document.querySelectorAll('.prod').forEach(function(el){el.style.display=(b.dataset.cat==='*'||el.dataset.cat===b.dataset.cat)?'':'none'})};
+window.qte=function(id,d){var p=lire();p.forEach(function(x){if(x.id===id)x.q+=d});ecrire(p.filter(function(x){return x.q>0}));dessiner()};
+function eur(v){return v.toFixed(2).replace('.',',')+' €'}
+window.dessiner=function(){var z=document.getElementById('lignes');if(!z)return;var p=lire(),t=0,sans=false;
+if(!p.length){z.innerHTML='<p style="padding:20px 0">Votre panier est vide. <a href="boutique.html">Voir la boutique</a></p>';document.getElementById('tot').textContent='—';return}
+z.innerHTML=p.map(function(x){if(x.prix)t+=x.prix*x.q;else sans=true;return '<div class="ligne"><img src="'+x.img+'" alt=""><div><b>'+x.nom+'</b><br><span style="opacity:.7">'+(x.prix?eur(x.prix):'Prix à compléter')+'</span></div><div><button onclick="qte(\''+x.id+'\',-1)">−</button> '+x.q+' <button onclick="qte(\''+x.id+'\',1)">+</button></div></div>'}).join('');
+document.getElementById('tot').textContent=sans?(t?eur(t)+' + articles à compléter':'à compléter'):eur(t)};
+window.payer=function(f){f.style.display='none';f.nextElementSibling.style.display='block';ecrire([]);return false};
+maj();dessiner()})();
+</script>"""
+
+
+def page_boutique(c, photos):
+    prods = list(c.get("produits") or [])
+    if not prods:
+        prods = [{"nom": "Article %d" % (i + 1)} for i in range(min(len(photos), 8) or 6)]
+    cats = []
+    for x in prods:
+        if x.get("categorie") and x["categorie"] not in cats:
+            cats.append(x["categorie"])
+    filt = ('<div class="filtres"><button aria-pressed="true" data-cat="*" onclick="filtrer(this)">Tout</button>%s</div>' % "".join(
+        '<button aria-pressed="false" data-cat="%s" onclick="filtrer(this)">%s</button>' % (e(k), e(k)) for k in cats)) if cats else ""
+    cartes = []
+    for i, x in enumerate(prods):
+        ph = img(photos[i % len(photos)], 800, 1000) if photos else ""
+        prix = x.get("prix")
+        cartes.append('<article class="prod" data-cat="%s">%s<h3>%s</h3><p class="px">%s</p><button class="btn p" data-id="p%d" data-nom="%s" data-prix="%s" data-img="%s" onclick="ajouter(this)">Ajouter au panier</button></article>' % (
+            e(x.get("categorie", "")), ('<img src="%s" alt="%s" loading="lazy">' % (ph, e(x["nom"]))) if ph else '<div class="ph" style="aspect-ratio:4/5">Photo</div>',
+            e(x["nom"]), e(("%s €" % prix) if prix else "Prix à compléter"), i, e(x["nom"]), e(prix or ""), e(ph)))
+    return ('<section class="sec"><div class="w"><p class="k">Commande en ligne · %s</p><h1 style="font-size:clamp(40px,6vw,72px);margin:10px 0 14px">La boutique en ligne</h1>'
+            '<p style="max-width:56ch;font-size:18px;margin-bottom:22px">Choisissez en ligne, payez en sécurité, puis retirez votre commande en boutique ou recevez-la chez vous.</p>'
+            '<div class="todo" style="margin-bottom:28px"><b>Vos produits ici.</b> Noms, prix et photos : vous nous les envoyez, ils sont en ligne le jour même et vous les modifiez quand vous voulez.</div>'
+            '%s<div class="prods">%s</div></div></section><a class="fab" href="panier.html">Panier (<span class="nb">0</span>)</a>') % (e(c.get("ville")), filt, "".join(cartes))
+
+
+def page_panier(c):
+    return ('<section class="sec"><div class="w info"><div><h1 style="font-size:clamp(38px,5.5vw,64px);margin-bottom:18px">Votre panier</h1><div id="lignes"></div>'
+            '<p style="margin-top:16px;font-size:18px">Total : <b id="tot">—</b></p></div><div>'
+            '<form onsubmit="return payer(this)"><div class="choix"><label><input type="radio" name="mode" checked> <span><b>Retrait en boutique</b><br><span style="opacity:.7">Gratuit · %s</span></span></label>'
+            '<label><input type="radio" name="mode"> <span><b>Livraison à domicile</b><br><span style="opacity:.7">Tarif à compléter</span></span></label></div>'
+            '<div class="row2"><label>Nom<input required autocomplete="name"></label><label>Téléphone<input type="tel" required autocomplete="tel"></label></div>'
+            '<button class="btn p" type="submit" style="margin-top:14px;width:100%%;justify-content:center">Payer par carte / Apple Pay</button></form>'
+            '<p class="ok">Merci ! (démonstration : sur le vrai site, le paiement est encaissé en sécurité et la commande arrive directement chez %s.)</p></div></div></section>') % (
+        e(c.get("adresse") or c.get("ville")), e(c["nom"]))
+
+
 def page_galerie(c, photos):
     ims = "".join('<img src="%s" alt="%s" loading="lazy">' % (img(p, 1200, 900), e(c["nom"])) for p in photos)
     return '<section class="sec"><div class="w"><h1 style="font-size:clamp(40px,6vw,72px);margin-bottom:26px">En images</h1><div class="gal">%s</div><p style="margin-top:16px;font-size:13px;opacity:.6">Photos de la fiche Google publique.</p></div></section>' % ims
@@ -335,7 +403,8 @@ def page_reserver(c, m, tel, tel_href, maps, q):
 def faq(c, m, tel):
     v, n, lab = c.get("ville", ""), c["nom"], m["label"].lower()
     q = [("Où se trouve %s ?" % n, "%s se trouve %s." % (n, ("au " + c["adresse"]) if c.get("adresse") else "à " + v)),
-         ("Comment réserver chez %s ?" % n, "Par téléphone au %s, ou avec le formulaire de la page Réserver." % tel),
+         (("Comment commander chez %s ?" % n, "En ligne sur la page Boutique (retrait en boutique ou livraison), ou par téléphone au %s." % tel) if m.get("ld") == "Store" and "boutique" in dict(m["pages"]) else
+          ("Comment réserver chez %s ?" % n, "Par téléphone au %s, ou avec le formulaire de la page Réserver." % tel)),
          ("%s est-il bien noté ?" % n, ("Oui : %s/5 sur %s avis Google." % (c["note"], c["avis"])) if c.get("avis") else "Les avis Google s'affichent sur la page Avis."),
          ("Quels sont les horaires de %s ?" % n, "Horaires à compléter (identiques à la fiche Google)."),
          ("Un bon %s à %s ?" % (lab, v), "%s, %s à %s, joignable au %s." % (n, lab, v, tel))]
@@ -359,6 +428,12 @@ def page(c, st, pal, m, cle, corps, titre_page, desc, pages, tel, tel_href, maps
     pied = '<footer><div class="w" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap"><span>© %s · %s</span><span>Mentions légales à compléter · Maquette préparée par ORBE (orbe33.com) avec les photos et avis publics de la fiche Google</span></div></footer>' % (e(c["nom"]), e(c.get("ville")))
     sticky = '<div class="sticky"><a class="btn p" href="%s">Appeler %s</a></div>' % (tel_href, e(tel))
     css = (":root{--bg:%s;--ink:%s;--acc:%s;--soft:%s;--t:%s}" % (bg, ink, acc, soft, S["t"])) + CSS_BASE % {"t": S["t"], "b": S["b"]} + CSS_STYLE[st]
+    shop = m.get("ld") == "Store" and any(k == "boutique" for k, _ in pages)
+    if shop:
+        css += CSS_SHOP
+        corps = '<div class="bandeau">Commandez en ligne · retrait gratuit en boutique ou livraison</div>' + corps + JS_PANIER
+    if c.get("_illus"):
+        pied = pied.replace("avec les photos et avis publics de la fiche Google", "photos d'illustration (Unsplash / Pexels) en attendant les vôtres")
     return ('<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">'
             '<title>%s</title><meta name="description" content="%s"><meta name="robots" content="noindex">'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet">'
@@ -373,6 +448,13 @@ def fabriquer(c, rang):
     st = c.get("style") if c.get("style") in STYLES else ORDRE_STYLES[rang % len(ORDRE_STYLES)]
     pal = STYLES[st]["pal"][(rang // len(ORDRE_STYLES) + int(hashlib.sha1(c["nom"].encode()).hexdigest(), 16)) % 3]
     photos = list(c.get("photos") or [])
+    if not photos and c.get("photos_requetes"):
+        try:
+            import photos as banque
+            photos = [p["src"] for p in banque.photos_pour(c.get("type", ""), c["nom"], n=8, recherches=c["photos_requetes"])]
+            c["_illus"] = bool(photos)
+        except Exception as err:
+            print("  photos d'illustration indisponibles :", err)
     pages = list(m["pages"])
     s = slug(c["nom"])
     d = DOCS / "v3" / s
@@ -383,6 +465,10 @@ def fabriquer(c, rang):
     for cle, lab in pages:
         if cle in ("carte", "chambres", "prestations", "produits"):
             rendu[cle] = page_offre(c, m, photos[1:] + photos[:1], cle)
+        elif cle == "boutique":
+            rendu[cle] = page_boutique(c, photos)
+        elif cle == "panier":
+            rendu[cle] = page_panier(c)
         elif cle == "galerie":
             rendu[cle] = page_galerie(c, photos)
         elif cle == "avis":

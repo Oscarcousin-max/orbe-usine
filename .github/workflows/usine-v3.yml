@@ -27,6 +27,9 @@ jobs:
         with:
           python-version: "3.12"
       - name: Fabriquer les sites v3
+        env:
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
         run: |
           mkdir -p data
           set -o pipefail
