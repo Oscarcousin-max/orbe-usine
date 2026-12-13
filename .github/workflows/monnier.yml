@@ -1,0 +1,23 @@
+name: Monnier - 10 versions
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['monnier/build.py', 'monnier/base.css', 'monnier/themes.css', 'monnier/app.js', '.github/workflows/monnier.yml']
+permissions:
+  contents: write
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python monnier/build.py
+      - name: Enregistrer
+        run: |
+          git config user.name "usine"
+          git config user.email "usine@users.noreply.github.com"
+          git add docs/monnier
+          if git diff --cached --quiet; then echo "rien à enregistrer"; exit 0; fi
+          git commit -qm "Monnier : 10 versions construites par l'usine"
+          git pull -q --rebase origin main
+          git push -q origin HEAD:main
