@@ -1,6 +1,25 @@
 {
  "items": [
   {
+   "id": "v3-20261213-o-bordelais",
+   "source": "commande-v3",
+   "nom": "Ô Bordelais",
+   "type": "Boutique & idées cadeaux",
+   "quartier": "Bordeaux",
+   "adresse": "38 rue Saint-Rémi, 33000 Bordeaux",
+   "canal": "Téléphone",
+   "contact": "09 84 05 07 89",
+   "telephone": "09 84 05 07 89",
+   "verif": "fiche Google vérifiée : Facebook seulement (facebook.com/OBordelais)",
+   "preuve": "None/5 sur None avis Google · Facebook seulement (facebook.com/OBordelais)",
+   "preuve_url": "https://www.google.com/search?q=%C3%94%20Bordelais%20Bordeaux",
+   "objet": "",
+   "message": "",
+   "site_url": "https://oscarcousin-max.github.io/orbe-usine/v3/o-bordelais/",
+   "par": "usine v3 · style editorial · 5 pages",
+   "cree_le": "2026-12-13T16:31:20Z"
+  },
+  {
    "id": "agent-20261213-basque-echafaudage",
    "nom": "Basque Echafaudage",
    "type": "charpentiers, couvreurs et maçons",
