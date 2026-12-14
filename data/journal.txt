@@ -1,96 +1,96 @@
-09:41:15 Demande : 20 site(s)
-09:41:15 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-09:41:15 Rythme : 8 déjà faits aujourd'hui, 10 au plus par jour → 2 pour ce passage
-09:41:15 Départements : 33, 62, 63, 64, 65
-09:43:28     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-09:43:38     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:44:45 Carte : cuisinistes et salles de bain — 5 sans site noté et joignables
-09:44:47     note trop basse (< 50) : 1
-09:44:47     écarté : nom d'organisme, de santé ou d'enseigne : 1
-09:44:49     note trop basse (< 50) : 2
-09:44:49     écarté : 20 salariés ou plus : 1
-09:44:49   0 notés 50/100 ou plus
-09:48:57 Carte : poseurs de sols, parqueteurs et menuisiers — 16 sans site noté et joignables
-09:48:59     écarté : 20 salariés ou plus : 1
-09:49:04     note trop basse (< 50) : 4
-09:49:04     écarté : 20 à 49 salariés : 1
-09:49:04     écarté : entreprise fermée : 1
-09:49:05     note trop basse (< 50) : 2
-09:49:09     note trop basse (< 50) : 4
-09:49:11     note trop basse (< 50) : 1
-09:49:11   2 notés 50/100 ou plus
-09:50:07     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-09:50:16     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:50:24     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:50:58     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
-09:51:47     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-09:51:55     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:52:03     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:52:51     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-09:53:00     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:53:08     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:54:11 Carte : charpentiers, couvreurs et maçons — 22 sans site noté et joignables
-09:54:17     note trop basse (< 50) : 2
-09:54:17     écarté : 20 à 49 salariés : 2
-09:54:17     écarté : entreprise fermée : 1
-09:54:17     écarté : 20 salariés ou plus : 1
-09:54:22     note trop basse (< 50) : 5
-09:54:22     écarté : entreprise fermée : 1
-09:54:22     écarté : 20 à 49 salariés : 1
-09:54:24     note trop basse (< 50) : 1
-09:54:26     écarté : 20 salariés ou plus : 1
-09:54:26     note trop basse (< 50) : 1
-09:54:30     note trop basse (< 50) : 3
-09:54:30   3 notés 50/100 ou plus
-09:55:08     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-09:55:16     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:55:24     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:57:47     carte overpass-api.de : HTTP Error 504: Gateway Timeout  (nouvel essai)
-09:57:56     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:58:04     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:58:20 Carte : plombiers, électriciens et chauffagistes — 10 sans site noté et joignables
-09:58:21     note trop basse (< 50) : 1
-09:58:26     note trop basse (< 50) : 2
-09:58:26     écarté : entreprise fermée : 1
-09:58:28     note trop basse (< 50) : 1
-09:58:29     note trop basse (< 50) : 1
-09:58:29   4 notés 50/100 ou plus
-09:58:30     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-09:58:38     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:58:46     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-09:58:56     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-10:00:15     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-10:00:24     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-10:00:32     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-10:01:38     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-10:01:47     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-10:01:55     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-10:02:04     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-10:04:55     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-10:05:03     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-10:05:11     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
-10:06:15 Carte : piscinistes et pergolas — 8 sans site noté et joignables
-10:06:18     note trop basse (< 50) : 3
-10:06:19     note trop basse (< 50) : 2
-10:06:22     note trop basse (< 50) : 2
-10:06:22   1 notés 50/100 ou plus
-10:06:22 10 candidats
-10:06:22 Commerce : Basque Echafaudage (Hasparren)
-10:06:24       DuckDuckGo : bloqué (202)
-10:06:28       Mojeek : HTTP Error 403: Forbidden
-10:06:29   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-10:06:29     modèles groq : canopylabs/orpheus-v1-english, whisper-large-v3-turbo, openai/gpt-oss-20b, whisper-large-v3, openai/gpt-oss-safeguard-20b, openai/gpt-oss-120b, allam-2-7b, qwen/qwen3.8-27b, meta-llama/llama-prompt-guard-2-86m, meta-llama/llama-prompt-guard-2-22m, canopylabs/orpheus-arabic-saudi
-10:06:36     groq/openai/gpt-oss-120b : réponse vide
-10:06:49   photos : 4 (Unsplash)
-10:06:56   prêt : https://oscarcousin-max.github.io/orbe-usine/basque-echafaudage/
-10:06:56 Commerce : Comptoir de la Piscine (?)
-10:06:59   écarté : Site trouvé : https://www.comptoir-piscine.com//
-10:06:59 Commerce : Nico Plako (Bizous)
-10:07:00       DuckDuckGo : bloqué (202)
-10:07:03       Mojeek : HTTP Error 403: Forbidden
-10:07:05   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-10:07:27   photos : 4 (Unsplash)
-10:07:34   prêt : https://oscarcousin-max.github.io/orbe-usine/nico-plako/
-10:07:34 Moteurs de recherche : DuckDuckGo 0 ok / 2 bloqué, Bing 2 ok / 0 bloqué, Mojeek 0 ok / 2 bloqué
-10:07:34 Écartés car déjà un site : 1 · fermés : 0 · non vérifiables : 0
-10:07:34 Terminé : 2 site(s) prêt(s).
+10:00:26 Demande : 20 site(s)
+10:00:28       DuckDuckGo : bloqué (202)
+10:00:32       Mojeek : HTTP Error 403: Forbidden
+10:00:34 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+10:00:34 Rythme : 1 déjà faits aujourd'hui, 10 au plus par jour → 9 pour ce passage
+10:00:34 Départements : 33, 19, 2A, 2B, 21
+10:00:34     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:00:44     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:00:52     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:01:02     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+10:01:55     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:02:03     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:02:12     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:04:42 Carte : cuisinistes et salles de bain — 4 sans site noté et joignables
+10:04:45     écarté : entreprise fermée : 2
+10:04:45     note trop basse (< 50) : 1
+10:04:46     note trop basse (< 50) : 1
+10:04:46   0 notés 50/100 ou plus
+10:04:47     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:04:55     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:05:04     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:05:32     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:06:14     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:06:23     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:06:31     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:07:22     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+10:07:30     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:07:30   poseurs de sols, parqueteurs et menuisiers / 2A : carte illisible (HTTP Error 502: Bad Gateway)
+10:07:30     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:07:39     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:07:47     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:08:24     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+10:08:33     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:08:33   poseurs de sols, parqueteurs et menuisiers / 2B : carte illisible (HTTP Error 502: Bad Gateway)
+10:09:10 Carte : poseurs de sols, parqueteurs et menuisiers — 6 sans site noté et joignables
+10:09:15     note trop basse (< 50) : 2
+10:09:15     écarté : 20 à 49 salariés : 1
+10:09:16     écarté : 20 salariés ou plus : 1
+10:09:16   2 notés 50/100 ou plus
+10:09:17     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:09:25     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:09:34     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:09:52     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:10:00     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:10:09     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:10:18     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+10:10:26     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:10:26   charpentiers, couvreurs et maçons / 19 : carte illisible (HTTP Error 502: Bad Gateway)
+10:12:29 Carte : charpentiers, couvreurs et maçons — 12 sans site noté et joignables
+10:12:33     note trop basse (< 50) : 1
+10:12:33     écarté : entreprise fermée : 1
+10:12:35     note trop basse (< 50) : 2
+10:12:41     écarté : 20 à 49 salariés : 2
+10:12:41     note trop basse (< 50) : 2
+10:12:41     écarté : entreprise fermée : 1
+10:12:41     écarté : 20 salariés ou plus : 1
+10:12:41   2 notés 50/100 ou plus
+10:12:41     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:12:50     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:12:58     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:13:08     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+10:14:01     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:14:09     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:14:18     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:15:52     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:16:01     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:16:09     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:16:19     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+10:16:27     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:16:27   peintres, plaquistes, carreleurs et menuisiers alu / 2B : carte illisible (HTTP Error 502: Bad Gateway)
+10:17:01 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 2 sans site noté et joignables
+10:17:03     note trop basse (< 50) : 2
+10:17:03   0 notés 50/100 ou plus
+10:18:01     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:18:09     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:18:18     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:20:06     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+10:20:15     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:20:23     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+10:21:58 Carte : paysagistes et créateurs de jardins — 2 sans site noté et joignables
+10:22:00     note trop basse (< 50) : 1
+10:22:00     écarté : pas de numéro français joignable : 1
+10:22:00   0 notés 50/100 ou plus
+10:22:00 4 candidats
+10:22:00 Commerce : CHIC & BOIS (?)
+10:22:00       DuckDuckGo : bloqué (202)
+10:22:04       Mojeek : HTTP Error 403: Forbidden
+10:22:05   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+10:22:05     modèles groq : qwen/qwen3.8-27b, meta-llama/llama-prompt-guard-2-86m, whisper-large-v3, canopylabs/orpheus-arabic-saudi, allam-2-7b, openai/gpt-oss-120b, canopylabs/orpheus-v1-english, whisper-large-v3-turbo, openai/gpt-oss-20b, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-safeguard-20b
+10:22:20   photos : 4 (Unsplash)
+10:22:27   prêt : https://oscarcousin-max.github.io/orbe-usine/chic-bois/
+10:22:27 Commerce : Direct Fermeture (?)
+10:22:28   écarté : Site trouvé : https://directfermeture.fr/
+10:22:28 Moteurs de recherche : DuckDuckGo 0 ok / 2 bloqué, Bing 2 ok / 0 bloqué, Mojeek 0 ok / 2 bloqué
+10:22:28 Écartés car déjà un site : 1 · fermés : 0 · non vérifiables : 0
+10:22:28 Terminé : 1 site(s) prêt(s).

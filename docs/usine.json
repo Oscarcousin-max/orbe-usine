@@ -1,6 +1,30 @@
 {
  "items": [
   {
+   "id": "agent-20261214-chic-bois",
+   "nom": "CHIC & BOIS",
+   "type": "poseurs de sols, parqueteurs et menuisiers",
+   "quartier": "",
+   "adresse": "",
+   "canal": "Email",
+   "contact": "contact@chicetbois.com",
+   "telephone": "06 82 07 66 71",
+   "verif": "sans_site",
+   "preuve": "Tél. 06 82 07 66 71 · Vérifié sur Bing : aucun site à son nom.",
+   "preuve_url": "https://www.google.com/search?q=CHIC%20%26%20BOIS",
+   "objet": "Une page pour ne plus perdre d’appels",
+   "message": "Bonjour Guillaume Froment,\nJ’ai remarqué que CHIC & BOIS se consacre à la pose de sols et à la menuiserie, avec des horaires bien définis du lundi au vendredi, ce qui montre votre professionnalisme sur chaque chantier.\nSur le terrain, chaque appel manqué peut rapidement se transformer en opportunité pour un concurrent.\nJ’ai donc créé une page à votre nom, accessible ici : https://oscarcousin-max.github.io/orbe-usine/chic-bois/, qui récupère ces prospects grâce à un bouton d’appel, une demande de devis et un SMS automatique quand vous ne pouvez pas répondre.\nVous pouvez la mettre en ligne immédiatement, y ajouter vos propres photos, ou simplement me dire « non merci » et je ne vous relancerai pas.\nOscar · ORBE, studio digital – societe.orbe@gmail.com · 06 72 61 66 09",
+   "site_url": "https://oscarcousin-max.github.io/orbe-usine/chic-bois/",
+   "par": "modèle v2-atelier/vert_rose/plein · openai/gpt-oss-120b",
+   "cree_le": "2026-12-14T10:22:27Z",
+   "note": 73,
+   "pourquoi": "poseurs de sols · portable du patron · sans salarié · créée en 2021",
+   "gerant": "Guillaume Froment",
+   "siren": "898228010",
+   "creation": "2021-04-01",
+   "departement": "21"
+  },
+  {
    "id": "v3-20261213-o-bordelais",
    "source": "commande-v3",
    "nom": "Ô Bordelais",
@@ -10,8 +34,8 @@
    "canal": "Téléphone",
    "contact": "09 84 05 07 89",
    "telephone": "09 84 05 07 89",
-   "verif": "fiche Google vérifiée : Facebook seulement (facebook.com/OBordelais)",
-   "preuve": "None/5 sur None avis Google · Facebook seulement (facebook.com/OBordelais)",
+   "verif": "sans_site",
+   "preuve": "Tél. 09 84 05 07 89 · Vérifié sur Bing : aucun site à son nom.",
    "preuve_url": "https://www.google.com/search?q=%C3%94%20Bordelais%20Bordeaux",
    "objet": "",
    "message": "",
@@ -9866,43 +9890,7 @@
    "site_url": "https://oscarcousin-max.github.io/orbe-usine/artemisia/",
    "par": "modèle v2-table/cacao/cadre · inclusionai/ling-3.2-flash:free",
    "cree_le": "2026-11-10T13:41:43Z"
-  },
-  {
-   "id": "agent-20261110-oustau-bio",
-   "nom": "OUSTAU'BIO",
-   "type": "pâtissiers, chocolatiers, épiceries fines",
-   "quartier": "Navarrenx",
-   "adresse": "17 Rue Saint-Germain, 64190 Navarrenx",
-   "canal": "Facebook",
-   "contact": "https://www.facebook.com/p/Oustaubio-61581681572368/",
-   "telephone": "05 59 66 29 48",
-   "verif": "sans_site",
-   "preuve": "Tél. 05 59 66 29 48 · Vérifié sur Bing : aucun site à son nom.",
-   "preuve_url": "https://www.google.com/search?q=OUSTAU%27BIO%20Navarrenx",
-   "objet": "",
-   "message": "Bonjour, j’ai remarqué que OUSTAU'BIO ouvre dès 9h du mardi au samedi à Navarrenx.\nJ’ai préparé un site sur mesure pour vous, à découvrir ici : https://oscarcousin-max.github.io/orbe-usine/oustau-bio/\nVous pouvez le mettre en ligne à votre nom, avec vos propres photos, si cela vous convient.\nRépondez simplement « non merci » si vous ne souhaitez pas poursuivre. – Oscar · ORBE, studio digital",
-   "site_url": "https://oscarcousin-max.github.io/orbe-usine/oustau-bio/",
-   "par": "modèle v2-table/brasserie/plein · openai/gpt-oss-120b",
-   "cree_le": "2026-11-10T13:42:27Z"
-  },
-  {
-   "id": "agent-20261109-bijouterie-horlogerie-garbage",
-   "nom": "Bijouterie - Horlogerie Garbage",
-   "type": "bijoutiers, joailliers, horlogers",
-   "quartier": "Mont-de-Marsan",
-   "adresse": "6 Rue Augustin Lesbazeilles, 40000 Mont-de-Marsan",
-   "canal": "Téléphone",
-   "contact": "+33 5 58 75 05 87",
-   "telephone": "05 58 75 05 87",
-   "verif": "sans_site",
-   "preuve": "Tél. 05 58 75 05 87 · Vérifié sur DuckDuckGo et Bing : aucun site à son nom (seulement tourismelandes).",
-   "preuve_url": "https://www.google.com/search?q=Bijouterie%20-%20Horlogerie%20Garbage%20Mont-de-Marsan",
-   "objet": "",
-   "message": "Bonjour, c’est Oscar du studio digital ORBE à Bordeaux.\nJ’ai remarqué votre bijouterie Horlogerie Garbage, située au 6 Rue Augustin Lesbazeilles à Mont‑de‑Marsan, et votre passion pour la joaillerie.\nJ’ai préparé un site sur mesure que vous pouvez consulter ici : https://oscarcousin-max.github.io/orbe-usine/bijouterie-horlogerie-garbage/.\nJe peux le mettre en ligne à votre nom, avec vos propres photos, si cela vous convient.\nVous pouvez simplement répondre « non merci » et je ne vous relancerai pas.\nOscar · ORBE, studio digital",
-   "site_url": "https://oscarcousin-max.github.io/orbe-usine/bijouterie-horlogerie-garbage/",
-   "par": "modèle v2-bijou/nuit_argent/cadre · gemini-3.5-flash",
-   "cree_le": "2026-11-09T20:41:30Z"
   }
  ],
- "maj": "2026-12-13T10:07:34Z"
+ "maj": "2026-12-14T10:22:28Z"
 }
