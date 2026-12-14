@@ -306,6 +306,22 @@ def page_offre(c, m, photos, cle):
             '<div class="gal">%s</div></div></section>') % (e(titre), e(m["offre_intro"]), ims)
 
 
+# 14/12/2026 : finitions communes aux six styles (apparition douce au défilement, boutons qui réagissent au clic,
+# titres mieux composés). Tout reste visible sans JavaScript et rien ne bouge si le visiteur réduit les animations.
+CSS_PLUS = """
+h1,h2,h3,.q{text-wrap:balance}p,figcaption{text-wrap:pretty}
+.btn{transition:transform .16s cubic-bezier(.23,1,.32,1),opacity .16s}.btn:active{transform:scale(.97)}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--acc);outline-offset:3px}
+.gal img{transition:filter .25s ease}@media(hover:hover){.gal img:hover{filter:brightness(1.07)}}
+.av{opacity:0;transform:translateY(18px);transition:opacity .6s ease,transform .6s cubic-bezier(.23,1,.32,1)}.av.vu{opacity:1;transform:none}
+"""
+
+JS_APPARITION = """<script>
+(function(){if(!window.IntersectionObserver||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+var o=new IntersectionObserver(function(l){l.forEach(function(x){if(x.isIntersecting){x.target.classList.add('vu');o.unobserve(x.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('main .sec').forEach(function(s){if(s.getBoundingClientRect().top>innerHeight){s.classList.add('av');o.observe(s)}})})();
+</script>"""
+
 CSS_SHOP = """
 .filtres{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 26px}.filtres button{font:inherit;font-size:14px;padding:9px 16px;border:1px solid currentColor;background:none;color:inherit;border-radius:999px;cursor:pointer}
 .filtres button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
@@ -427,7 +443,7 @@ def page(c, st, pal, m, cle, corps, titre_page, desc, pages, tel, tel_href, maps
         '<iframe class="map" loading="lazy" title="Carte" src="https://maps.google.com/maps?q=%s&output=embed"></iframe></div></section>') % (e(c.get("adresse") or c.get("ville")), tel_href, e(tel), urllib.parse.quote(q))
     pied = '<footer><div class="w" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap"><span>© %s · %s</span><span>Mentions légales à compléter · Maquette préparée par ORBE (orbe33.com) avec les photos et avis publics de la fiche Google</span></div></footer>' % (e(c["nom"]), e(c.get("ville")))
     sticky = '<div class="sticky"><a class="btn p" href="%s">Appeler %s</a></div>' % (tel_href, e(tel))
-    css = (":root{--bg:%s;--ink:%s;--acc:%s;--soft:%s;--t:%s}" % (bg, ink, acc, soft, S["t"])) + CSS_BASE % {"t": S["t"], "b": S["b"]} + CSS_STYLE[st]
+    css = (":root{--bg:%s;--ink:%s;--acc:%s;--soft:%s;--t:%s}" % (bg, ink, acc, soft, S["t"])) + CSS_BASE % {"t": S["t"], "b": S["b"]} + CSS_STYLE[st] + CSS_PLUS
     shop = m.get("ld") == "Store" and any(k == "boutique" for k, _ in pages)
     if shop:
         css += CSS_SHOP
@@ -438,9 +454,9 @@ def page(c, st, pal, m, cle, corps, titre_page, desc, pages, tel, tel_href, maps
             '<title>%s</title><meta name="description" content="%s"><meta name="robots" content="noindex">'
             '<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?%s&display=swap" rel="stylesheet">'
             '<script type="application/ld+json">%s</script><script type="application/ld+json">%s</script><style>%s</style></head>'
-            '<body class="%s">%s<main>%s%s%s</main>%s%s</body></html>') % (
+            '<body class="%s">%s<main>%s%s%s</main>%s%s%s</body></html>') % (
         e(titre_page), e(desc), S["fonts"], json.dumps(ld, ensure_ascii=False), json.dumps(ld_faq, ensure_ascii=False), css,
-        "accueil" if cle == "index" else "page", entete(c, st, pages, cle, tel, tel_href), corps, infos, faq_html, pied, sticky)
+        "accueil" if cle == "index" else "page", entete(c, st, pages, cle, tel, tel_href), corps, infos, faq_html, pied, sticky, JS_APPARITION)
 
 
 def fabriquer(c, rang):
