@@ -1,0 +1,22 @@
+{
+ "clients": [
+  {
+   "nom": "Au bord des Landes",
+   "type": "chambres",
+   "ville": "Cazalis",
+   "adresse": "311 Lautoy, 33113 Cazalis",
+   "telephone": "07 85 36 58 47",
+   "note": "4,6",
+   "avis": 15,
+   "web": "aucun site",
+   "photos": [
+    "ANWiy9QrUECqgZwVRY5rXtVL8NfGeLW6dKTaEvPyPDTvM4gF00fWwmRSQomBgqRGnmkd3GX4RF3khRmQCBHMKt1r7upgAIKEttOgKneliJ0OPlvkT00fuZ5rwREYOwqUtR12EKctz1LEB9kRlDIm",
+    "ANWiy9ScYb54jQEP__ArJU3uaXGjaQ_1zuFHCbD_6iU5jmb3lfeyr5vgLEo_LfArB7vMMaFi34EmimZFeSJbW41abRJHt9JkmqIOfmyvt9-XPpfgWikDaGw_uBIj98O3rI_bStJxtiGDsWkdXXkF",
+    "ANWiy9RwaIE9grvY5R-l4Z5FRORMmB9fak6EzZkNOAVHxyHvkH35QwfIWirnLXj2cwH7Ok-__O6CYS0grlj3ASJZBWDHf3YAWVyC1cTpuc9RQUVhfwIKqYgVYtWq_OJPsDqzoUUkfQRvJ76QcxE",
+    "ANWiy9Q3arLqBXWgy8CLktdVvpIG5mVqSQosRcXmxQyMoHKYRothltfuqK_qJDm06Fpqn-Rir-U1cbvzjC_JzFLz6VaZbxAWA4I1i2_wEafO-_-vvgU7NIdkVQBbdWNEQ232QbYjflBcoVSAWnq8"
+   ],
+   "avis_clients": [],
+   "style": "marche"
+  }
+ ]
+}

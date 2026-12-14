@@ -519,7 +519,10 @@ def main():
                          "preuve_url": "https://www.google.com/search?q=" + urllib.parse.quote(c["nom"] + " " + c.get("ville", "")),
                          "objet": "", "message": "", "site_url": url, "par": "usine v3 · style %s · %d pages" % (st, n), "cree_le": maintenant})
     ids = {x["id"] for x in nouveaux}
-    liste["items"] = (nouveaux + [x for x in liste.get("items", []) if x.get("id") not in ids])[:450]
+    # Un site refait (même lien) garde sa fiche dans le QG : pas de doublon dans la liste d'appels.
+    connus = {x.get("site_url") for x in liste.get("items", [])}
+    ajouts = [x for x in nouveaux if x["site_url"] not in connus]
+    liste["items"] = (ajouts + [x for x in liste.get("items", []) if x.get("id") not in ids])[:450]
     liste_f.write_text(json.dumps(liste, ensure_ascii=False, indent=1), "utf-8")
     (DOCS / "v3" / "index.json").write_text(json.dumps([{"nom": x["nom"], "url": x["site_url"], "par": x["par"]} for x in nouveaux], ensure_ascii=False, indent=1), "utf-8")
     COMMANDE.unlink()
