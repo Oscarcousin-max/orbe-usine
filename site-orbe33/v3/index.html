@@ -75,7 +75,7 @@ em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.0
 .f2 .row{display:flex;gap:8px;margin-top:12px}
 .f2 .row span{flex:1;text-align:center;border:1px solid var(--line);border-radius:10px;padding:7px 0;font-size:13px;font-weight:600}
 .f2 .row span:first-child{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
-@media(max-width:760px){.f1{top:14vh}.f2{top:24vh;right:14px}.scrim{background:linear-gradient(180deg,rgba(20,17,15,.1),rgba(20,17,15,.8) 70%)}}
+@media(max-width:760px){.bg.ph img{object-position:66% 60%}.f1{top:14vh}.f2{top:24vh;right:14px}.scrim{background:linear-gradient(180deg,rgba(20,17,15,.1),rgba(20,17,15,.8) 70%)}}
 
 /* 2. Tension : le texte s'allume mot à mot */
 .tension{position:relative;height:230vh;background:var(--night);color:#fff}
@@ -213,7 +213,7 @@ footer a{color:inherit}
 <!-- 1. Accroche -->
 <section class="hero" id="accueil" aria-label="Accueil">
   <div class="scene">
-    <div class="plan bg ph" data-speed=".18"><img src="assets/01-rue-bordeaux.jpg" alt="Une rue pavée de Bordeaux en fin de journée, devant la vitrine éclairée d'une petite boutique" fetchpriority="high" onerror="this.remove()"></div>
+    <div class="plan bg ph" data-speed=".18"><img src="assets/hero-orbe.jpg" srcset="assets/hero-orbe-m.jpg 960w, assets/hero-orbe.jpg 1920w" sizes="100vw" alt="Une sphère blanche entourée d'un anneau bleu cobalt, posée sur un socle en pierre dans la lumière d'une fenêtre" fetchpriority="high" onerror="this.remove()"></div>
     <div class="plan scrim"></div>
     <div class="float f1" data-speed="-.35"><i></i>fleuriste Chartrons</div>
     <div class="float f2" data-speed="-.18"><b>Atelier des Chartrons</b><small>Fleuriste · Ouvert · Bordeaux</small><div class="row"><span>Itinéraire</span><span>Appeler</span></div></div>
