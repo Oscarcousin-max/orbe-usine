@@ -3,241 +3,73 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Création de site internet et référencement à Bordeaux · ORBE</title>
-<meta name="description" content="ORBE, Bordeaux : site internet dès 149 €, référencement sur Google, Maps et les IA, logiciels sur mesure. Audit de visibilité gratuit sous 48 h.">
+<title>Site internet à partir de 149 € à Bordeaux · ORBE</title>
+<meta name="description" content="ORBE, Bordeaux : un vrai site internet pour votre commerce à partir de 149 €, payé une fois, en ligne en 7 jours. Le nom de domaine reste à vous.">
 <meta name="robots" content="noindex, nofollow">
-<link rel="canonical" href="https://orbe33.com/">
 <meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
-<meta property="og:title" content="Vos clients cherchent. Soyez la réponse. · ORBE">
-<meta property="og:description" content="Site internet dès 149 €, référencement Google, Maps et IA à Bordeaux.">
-<meta property="og:image" content="https://orbe33.com/og-orbe.png">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
-<style>
-:root{
-  --cream:#F4EFE6; --paper:#FBF8F2; --ink:#14110F; --muted:#5B544C; --line:#DDD5C7;
-  --cobalt:#2146D9; --cobalt-d:#16309A; --night:#14110F; --night2:#1E1A17;
-  --display:"Bricolage Grotesque","Arial Black",system-ui,sans-serif;
-  --body:"Instrument Sans","Segoe UI",system-ui,-apple-system,sans-serif;
-  --serif:"Instrument Serif",Georgia,serif;
-  --ease:cubic-bezier(.16,1,.3,1);
-  --wrap:1240px;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--ink);font:17px/1.6 var(--body);-webkit-font-smoothing:antialiased;overflow-x:clip}
-a{color:inherit}
-h1,h2,h3,p{margin:0}
-h1,h2,h3{font-family:var(--display);line-height:1;letter-spacing:-.035em;text-wrap:balance}
-em{font-family:var(--serif);font-style:italic;font-weight:400;letter-spacing:-.01em}
-:focus-visible{outline:3px solid var(--cobalt);outline-offset:3px;border-radius:8px}
-.wrap{max-width:var(--wrap);margin-inline:auto;padding-inline:max(18px,4vw)}
-.btn{display:inline-flex;align-items:center;justify-content:center;min-height:54px;padding:0 26px;border-radius:14px;font:600 16px var(--body);text-decoration:none;border:0;cursor:pointer;background:var(--cobalt);color:#fff;transition:transform .25s var(--ease),background .2s}
-.btn:hover{background:var(--cobalt-d);transform:translateY(-2px)}
-.btn:active{transform:scale(.97)}
-.btn.clair{background:#fff;color:var(--ink)}.btn.clair:hover{background:#fff}
-.small{min-height:44px;padding:0 18px;font-size:15px}
+<meta property="og:title" content="Site internet à partir de 149 € à Bordeaux · ORBE"><meta property="og:description" content="ORBE, Bordeaux : un vrai site internet pour votre commerce à partir de 149 €, payé une fois, en ligne en 7 jours. Le nom de domaine reste à vous.">
+<meta property="og:image" content="https://orbe33.com/og-orbe.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="assets/orbe.css">
 
-/* En-tête */
-.top{position:fixed;inset:0 0 auto;z-index:50;padding-top:env(safe-area-inset-top)}
-.top .wrap{display:flex;align-items:center;justify-content:space-between;min-height:72px}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#fff;font:800 20px var(--display);letter-spacing:.09em;mix-blend-mode:normal}
-.logo svg{width:32px;height:32px}
-.nav{display:flex;align-items:center;gap:26px;color:#fff;font-weight:500;font-size:15px}
-.nav a{text-decoration:none;opacity:.9}.nav a:hover{opacity:1}
-.top.fond{background:rgba(20,17,15,.82);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px)}
-@media(max-width:760px){.nav a:not(.btn){display:none}}
-
-/* 1. Accroche : photo + trois plans */
-.hero{position:relative;height:190vh;background:var(--night)}
-.hero .scene{position:sticky;top:0;height:100svh;overflow:hidden}
-.plan{position:absolute;inset:0}
-.ph{background:#2B2520;overflow:hidden}
-.ph img{width:100%;height:100%;object-fit:cover;display:block}
-.bg{inset:-6% 0 -6% 0;will-change:transform}
-.bg.ph{background:linear-gradient(160deg,#3A322B,#1B1613)}
-.scrim{background:linear-gradient(90deg,rgba(20,17,15,.78) 0%,rgba(20,17,15,.45) 38%,rgba(20,17,15,0) 68%)}
-.hero-txt{position:absolute;left:0;right:0;bottom:clamp(64px,13vh,140px);color:#fff}
-.hero h1{font-size:clamp(3rem,8.6vw,8.2rem);font-weight:800;max-width:9.5em}
-.hero h1 em{display:block;color:#fff;font-size:1.04em;margin-top:.04em}
-.hero p.lead{margin-top:clamp(16px,2.4vh,26px);max-width:30em;font-size:clamp(1.05rem,1.5vw,1.3rem);color:rgba(255,255,255,.88)}
-.hero .actions{margin-top:clamp(20px,3vh,32px);display:flex;flex-wrap:wrap;gap:12px;align-items:center}
-.hero .actions span{color:rgba(255,255,255,.75);font-size:15px}
-.float{position:absolute;background:rgba(251,248,242,.96);color:var(--ink);border-radius:16px;box-shadow:0 18px 50px rgba(0,0,0,.28);font-size:15px;will-change:transform}
-.f1{right:max(18px,6vw);top:19vh;padding:12px 16px;display:flex;gap:10px;align-items:center;font-weight:500}
-.f1 i{width:9px;height:9px;border-radius:50%;background:var(--cobalt)}
-.f2{right:max(18px,10vw);top:34vh;width:min(330px,78vw);padding:16px}
-.f2 b{display:block;font:700 17px var(--display);letter-spacing:-.02em}
-.f2 small{color:var(--muted);font-size:13px}
-.f2 .row{display:flex;gap:8px;margin-top:12px}
-.f2 .row span{flex:1;text-align:center;border:1px solid var(--line);border-radius:10px;padding:7px 0;font-size:13px;font-weight:600}
-.f2 .row span:first-child{background:var(--cobalt);border-color:var(--cobalt);color:#fff}
-@media(max-width:760px){.bg.ph img{object-position:66% 60%}.f1{top:14vh}.f2{top:24vh;right:14px}.scrim{background:linear-gradient(180deg,rgba(20,17,15,.1),rgba(20,17,15,.8) 70%)}}
-
-/* 2. Tension : le texte s'allume mot à mot */
-.tension{position:relative;height:230vh;background:var(--night);color:#fff}
-.tension .stick{position:sticky;top:0;height:100svh;display:grid;align-items:center}
-.tension p{font:700 clamp(2rem,5.2vw,4.6rem)/1.08 var(--display);letter-spacing:-.035em;max-width:17em}
-.tension .w{opacity:.18;transition:opacity .25s linear}
-.tension .w.on{opacity:1}
-.tension em{font-size:1.05em}
-
-/* 3. Le pic : la démonstration */
-.demo{position:relative;height:340vh;background:var(--cream)}
-.demo .stick{position:sticky;top:0;min-height:100svh;display:grid;align-items:center;padding-block:84px 40px}
-.demo .grid{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(24px,5vw,72px);align-items:center}
-.demo h2{font-size:clamp(2.2rem,4.6vw,4.2rem);font-weight:800}
-.demo .sub{margin-top:18px;color:var(--muted);max-width:26em}
-.champs{margin-top:28px;display:grid;gap:12px;max-width:380px}
-.champs label{font-size:13px;font-weight:600;color:var(--muted);display:block;margin-bottom:5px;letter-spacing:.02em}
-.champs input{width:100%;min-height:50px;border:1.5px solid #C9C0B0;border-radius:12px;background:var(--paper);padding:0 14px;font:500 16px var(--body);color:var(--ink)}
-.champs input:focus{outline:3px solid var(--cobalt);outline-offset:1px;border-color:var(--cobalt)}
-.nav-demo{margin-top:14px;font-size:13px;color:var(--muted)}
-.win{background:#fff;border-radius:20px;box-shadow:0 30px 80px rgba(20,17,15,.18);overflow:hidden;border:1px solid var(--line)}
-.win .bar{display:flex;gap:7px;padding:14px 16px;background:#EFEAE0}
-.win .bar i{width:11px;height:11px;border-radius:50%;background:#CFC6B6}
-.q{margin:18px 20px 6px;border:1px solid var(--line);border-radius:999px;min-height:50px;display:flex;align-items:center;padding:0 20px;font-size:17px;gap:2px}
-.q .caret{width:2px;height:22px;background:var(--cobalt);animation:bl 1s steps(2) infinite}
-@keyframes bl{50%{opacity:0}}
-.list{position:relative;margin:10px 20px 22px;height:calc(3*104px)}
-.item{position:absolute;left:0;right:0;height:96px;border:1px solid var(--line);border-radius:16px;padding:14px 16px;display:flex;gap:14px;align-items:center;background:#fff;will-change:transform,opacity}
-.item .pin{flex:none;width:44px;height:44px;border-radius:12px;background:#E9E3D6}
-.item b{display:block;font:700 17px var(--display);letter-spacing:-.02em}
-.item small{color:var(--muted);font-size:13px}
-.item.autre .t{height:14px;width:55%;border-radius:7px;background:#E9E3D6;margin-bottom:9px}
-.item.autre .t2{height:11px;width:35%;border-radius:6px;background:#F0EBE0}
-.item.vous{border-color:var(--cobalt);box-shadow:0 0 0 3px rgba(33,70,217,.14)}
-.item.vous .pin{background:var(--cobalt)}
-.item.vous .tag{display:inline-block;margin-left:8px;font:600 11px var(--body);background:var(--cobalt);color:#fff;padding:3px 8px;border-radius:99px;vertical-align:2px}
-.legende{padding:0 20px 18px;font-size:12.5px;color:var(--muted)}
-@media(max-width:860px){
-  .demo .grid{grid-template-columns:1fr;gap:12px}
-  .demo .grid>div:first-child{display:contents}
-  .demo h2{order:1;font-size:clamp(1.9rem,8vw,2.6rem)}
-  .demo .win{order:2}
-  .demo .champs{order:3;margin-top:4px;grid-template-columns:1fr 1fr;gap:8px;max-width:none}
-  .demo .champs div:last-child{grid-column:1/-1}
-  .demo .champs label{margin-bottom:2px}
-  .demo .champs input{min-height:44px}
-  .demo .sub,.demo .nav-demo,.demo .legende{display:none}
-  .demo .stick{padding-block:76px 20px}
-  .q{margin:12px 14px 4px;min-height:46px}
-  .list{height:calc(3*84px);margin:8px 14px 14px}.item{height:76px;padding:10px 12px}.item .pin{width:38px;height:38px}
-}
-
-/* 4. Ce qu'on fait : défilement latéral */
-.offres{position:relative;background:var(--night);color:#fff}
-.offres .head{padding-block:clamp(60px,9vw,120px) 28px}
-.offres h2{font-size:clamp(2.2rem,5vw,4.4rem);font-weight:800;max-width:12em}
-.rail-h{position:relative}
-.rail-h .stick{position:sticky;top:0;height:100svh;display:flex;align-items:center;overflow:hidden}
-.rail{display:flex;gap:22px;padding-inline:max(18px,4vw);will-change:transform}
-.carte{flex:none;width:min(430px,82vw);min-height:min(520px,66svh);border-radius:26px;padding:30px;display:flex;flex-direction:column;justify-content:space-between}
-.carte.a{background:var(--paper);color:var(--ink)}
-.carte.b{background:var(--cobalt);color:#fff}
-.carte.c{background:#2A2420;color:#fff;border:1px solid #3A322B}
-.carte .n{font:600 13px var(--body);letter-spacing:.14em;text-transform:uppercase;opacity:.7}
-.carte h3{font-size:clamp(1.9rem,3vw,2.6rem);font-weight:800;margin:14px 0 14px}
-.carte p{opacity:.85;max-width:22em}
-.carte ul{margin:18px 0 0;padding-left:1.1em;opacity:.9}.carte li{margin-bottom:.35em}
-.carte .prix{font:800 clamp(2.4rem,4vw,3.4rem) var(--display);letter-spacing:-.04em}
-.carte .prix small{font:500 15px var(--body);opacity:.7;letter-spacing:0;margin-left:8px}
-@media(max-width:760px){.rail-h .stick{position:static;height:auto;overflow:visible}.rail{overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:20px;transform:none!important}.carte{scroll-snap-align:center}.rail-h{height:auto!important}}
-
-/* 5. Pour qui : quatre commerces */
-.pour{padding-block:clamp(64px,9vw,128px)}
-.pour h2{font-size:clamp(2.2rem,5vw,4.4rem);font-weight:800;max-width:11em}
-.pour .lead{margin-top:16px;color:var(--muted);max-width:34em}
-.cartes{margin-top:clamp(28px,4vw,52px);display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-.cartes figure{margin:0;position:relative;border-radius:20px;overflow:hidden;aspect-ratio:4/5;opacity:0;transform:translateY(40px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
-.cartes figure.vu{opacity:1;transform:none}
-.cartes figure:nth-child(2){transition-delay:.08s}.cartes figure:nth-child(3){transition-delay:.16s}.cartes figure:nth-child(4){transition-delay:.24s}
-.cartes figure:nth-child(even){margin-top:34px}
-.cartes .ph{position:absolute;inset:0}
-.cartes figcaption{position:absolute;left:0;right:0;bottom:0;padding:70px 18px 18px;color:#fff;background:linear-gradient(0deg,rgba(20,17,15,.72),rgba(20,17,15,0));font:700 19px var(--display);letter-spacing:-.02em}
-.cartes figcaption small{display:block;font:500 13px var(--body);opacity:.85;letter-spacing:0}
-@media(max-width:900px){.cartes{grid-template-columns:repeat(2,1fr)}}
-
-/* 6. La fin : le calme, puis une seule action */
-.fin{position:relative;background:var(--night);color:#fff;overflow:hidden}
-.fin .bg2{position:absolute;inset:0}
-.fin .bg2.ph{background:linear-gradient(180deg,#2B2520,#14110F)}
-.fin .veil{position:absolute;inset:0;background:linear-gradient(90deg,rgba(20,17,15,.85),rgba(20,17,15,.35) 70%,rgba(20,17,15,.15))}
-.fin .in{position:relative;display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(24px,5vw,70px);align-items:center;min-height:100svh;padding-block:110px 60px}
-.fin h2{font-size:clamp(2.6rem,7vw,6.4rem);font-weight:800}
-.fin h2 em{display:block}
-.fin p.l{margin-top:18px;color:rgba(255,255,255,.85);max-width:28em}
-form{background:var(--paper);color:var(--ink);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:12px}
-form h3{font-size:1.5rem;font-weight:800}
-form label{font-size:13px;font-weight:600;color:var(--muted)}
-form input,form textarea{width:100%;min-height:50px;border:1.5px solid #C9C0B0;border-radius:12px;background:#fff;padding:12px 14px;font:500 16px var(--body);color:var(--ink);margin-top:4px}
-form textarea{min-height:84px;resize:vertical}
-form .ok{display:none;color:#1E7A4C;font-weight:600}
-form small{color:var(--muted)}
-.hp{position:absolute;left:-9999px}
-footer{background:#0E0C0A;color:#B9B0A4;font-size:14px;padding-block:34px}
-footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px 30px}
-footer a{color:inherit}
-@media(max-width:860px){.fin .in{grid-template-columns:1fr}}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .hero,.tension,.demo{height:auto}
-  .hero .scene,.tension .stick,.demo .stick{position:relative}
-  .hero .scene{height:100svh}
-  .tension .stick{min-height:80svh;padding-block:80px}
-  .tension .w{opacity:1}
-  .cartes figure{opacity:1;transform:none}
-  .bg,.float,.rail{transform:none!important}
-  .q .caret{animation:none}
-}
-</style>
 </head>
-<body>
+<body class="home">
+<a class="skip" href="#main" style="position:absolute;left:-9999px">Aller au contenu</a>
 <header class="top" id="top">
   <div class="wrap">
-    <a class="logo" href="#" aria-label="ORBE, accueil">
-      <svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-width="3"></circle><ellipse cx="32" cy="32" rx="29" ry="9" fill="none" stroke="#6F8BFF" stroke-width="2.4" transform="rotate(-22 32 32)"></ellipse><circle cx="39" cy="25" r="6" fill="#6F8BFF"></circle></svg>ORBE
-    </a>
+    <a class="logo" href="index.html" aria-label="ORBE, accueil"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-width="3"></circle><ellipse cx="32" cy="32" rx="29" ry="9" fill="none" stroke="#6F8BFF" stroke-width="2.4" transform="rotate(-22 32 32)"></ellipse><circle cx="39" cy="25" r="6" fill="#6F8BFF"></circle></svg>ORBE</a>
+    <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
     <nav class="nav" aria-label="Navigation principale">
-      <a href="#demo">La démo</a><a href="#offres">Ce qu'on fait</a><a href="#pour-qui">Pour qui</a>
-      <a class="btn small" href="#contact">Audit gratuit</a>
+      <a href="index.html" class="on" aria-current="page">Accueil</a><a href="nos-sites.html">Nos sites</a><a href="tarifs.html">Tarifs</a>
+      <a class="btn small" href="contact.html">Ma maquette gratuite</a>
     </nav>
   </div>
 </header>
 
-<main>
-<!-- 1. Accroche -->
+<main id="main">
 <section class="hero" id="accueil" aria-label="Accueil">
   <div class="scene">
-    <div class="plan bg ph" data-speed=".18"><img src="assets/hero-orbe.jpg" srcset="assets/hero-orbe-m.jpg 960w, assets/hero-orbe.jpg 1920w" sizes="100vw" alt="Une sphère blanche entourée d'un anneau bleu cobalt, posée sur un socle en pierre dans la lumière d'une fenêtre" fetchpriority="high" onerror="this.remove()"></div>
+    <div class="plan bg ph" data-speed=".18"><img src="assets/hero-orbe.jpg" srcset="assets/hero-orbe-m.jpg 960w, assets/hero-orbe.jpg 1920w" sizes="100vw" alt="Une sphère blanche entourée d'un anneau bleu cobalt, posée sur un socle en pierre" fetchpriority="high" onerror="this.remove()"></div>
     <div class="plan scrim"></div>
-    <div class="float f1" data-speed="-.35"><i></i>fleuriste Chartrons</div>
-    <div class="float f2" data-speed="-.18"><b>Atelier des Chartrons</b><small>Fleuriste · Ouvert · Bordeaux</small><div class="row"><span>Itinéraire</span><span>Appeler</span></div></div>
+    <div class="float f1" data-speed="-.35"><i></i>Site complet · 149 €</div>
+    <div class="float f2" data-speed="-.18"><b>Votre site internet</b><small>Payé une fois · en ligne en 7 jours</small><div class="row"><span>Voir un exemple</span><span>Devis</span></div></div>
     <div class="hero-txt"><div class="wrap">
-      <h1>Vos clients cherchent. <em>Soyez la réponse.</em></h1>
-      <p class="lead">Site internet, fiche Google et visibilité dans les réponses des IA, pour les commerces de Bordeaux et de la Gironde.</p>
-      <div class="actions"><a class="btn" href="#contact">Demander mon audit gratuit</a><span>Site dès 149 €</span></div>
+      <h1>Un vrai site internet. <em>À partir de 149 €.</em></h1>
+      <p class="lead">Pour les commerces de Bordeaux et de la Gironde. Un seul paiement, le nom de domaine reste à vous, et vous voyez la maquette avant de payer.</p>
+      <div class="actions"><a class="btn" href="contact.html">Recevoir ma maquette gratuite</a><a class="btn clair" href="nos-sites.html">Voir nos sites</a></div>
     </div></div>
   </div>
 </section>
 
-<!-- 2. Tension -->
 <section class="tension" id="tension" aria-label="Le constat">
   <div class="stick"><div class="wrap">
     <p data-words>Un client cherche. Il regarde les trois premiers noms. Si le vôtre n'y est pas, pour lui, <em>vous n'existez pas.</em></p>
   </div></div>
 </section>
 
-<!-- 3. Le pic : la démonstration -->
+<section class="prixbig" aria-labelledby="t-prix">
+  <div class="wrap in">
+    <div class="nb rv" aria-label="149 euros">149<sup>€</sup></div>
+    <div class="rv d1">
+      <h2 id="t-prix">Le prix d'un site, pas d'une agence.</h2>
+      <ul>
+        <li>Payé une fois, sans abonnement obligatoire</li>
+        <li>Pensé pour le téléphone, plusieurs pages</li>
+        <li>En ligne en 7 jours</li>
+        <li>Le nom de domaine reste à votre nom</li>
+        <li>Maquette gratuite avant de payer</li>
+      </ul>
+      <a class="btn clair" href="tarifs.html">Voir tous les tarifs</a>
+    </div>
+  </div>
+</section>
+
 <section class="demo" id="demo" aria-labelledby="t-demo">
   <div class="stick"><div class="wrap grid">
     <div>
       <h2 id="t-demo">Tapez votre métier. <em>Voyez votre nom.</em></h2>
-      <p class="sub">Voilà ce qu'on change : être parmi les premiers noms que voit un client. Essayez avec votre commerce.</p>
+      <p class="sub">Un site à votre nom, c'est être parmi les premiers noms que voit un client. Essayez avec votre commerce.</p>
       <div class="champs">
         <div><label for="i-metier">Votre activité</label><input id="i-metier" value="fleuriste" autocomplete="off"></div>
         <div><label for="i-quartier">Votre quartier</label><input id="i-quartier" value="Chartrons" autocomplete="off"></div>
@@ -251,61 +83,61 @@ footer a{color:inherit}
       <div class="list" id="list">
         <div class="item autre"><span class="pin"></span><div style="flex:1"><div class="t"></div><div class="t2"></div></div></div>
         <div class="item autre"><span class="pin"></span><div style="flex:1"><div class="t"></div><div class="t2"></div></div></div>
-        <div class="item vous"><span class="pin"></span><div><b><span id="nm">Votre commerce</span><span class="tag">Vous</span></b><small>Fiche complète · Site rapide · Horaires à jour</small></div></div>
+        <div class="item vous"><span class="pin"></span><div><b><span id="nm">Votre commerce</span><span class="tag">Vous</span></b><small>Site rapide · Horaires à jour · Un bouton pour appeler</small></div></div>
       </div>
       <p class="legende">Les deux autres lignes sont des exemples sans nom : nous ne citons aucun commerce.</p>
     </div>
   </div></div>
 </section>
 
-<!-- 4. Ce qu'on fait -->
-<section class="offres" id="offres" aria-labelledby="t-off">
-  <div class="wrap head"><h2 id="t-off">Trois choses. <em>Bien faites.</em></h2></div>
-  <div class="rail-h" id="railh"><div class="stick"><div class="rail" id="rail">
-    <article class="carte a"><div><p class="n">Le site</p><h3>Un site qui donne envie d'appeler.</h3><p>Pensé pour le téléphone, relié à votre fiche Google, prêt pour les IA. Vous voyez la maquette avant de payer.</p></div><div class="prix">149 €<small>une fois, dès</small></div></article>
-    <article class="carte b"><div><p class="n">Le référencement</p><h3>Être sur Google, Maps et dans les IA.</h3><ul><li>Fiche Google complète et juste</li><li>PagesJaunes et annuaires alignés</li><li>Réponses aux questions de vos clients</li></ul></div><div class="prix">95 €<small>une fois</small></div></article>
-    <article class="carte c"><div><p class="n">Le logiciel</p><h3>L'outil qui vous manque, sur mesure.</h3><p>Devis automatiques, suivi des clients, relances : on construit ce qui vous fait gagner du temps.</p></div><div class="prix">Sur devis</div></article>
-  </div></div></div>
-</section>
-
-<!-- 5. Pour qui -->
-<section class="pour" id="pour-qui" aria-labelledby="t-pour">
+<section class="sec" aria-labelledby="t-gal">
   <div class="wrap">
-    <h2 id="t-pour">Pour ceux qu'on trouve <em>au coin de la rue.</em></h2>
-    <p class="lead">Boutiques, hôtels et chambres d'hôtes, bijoutiers, salons de thé : les commerces de Bordeaux et de la Gironde.</p>
-    <div class="cartes">
-      <figure><div class="ph"><img loading="lazy" src="assets/02-boutique-deco.jpg" alt="Intérieur d'une boutique de décoration" onerror="this.remove()"></div><figcaption>Boutiques<small>déco, mode, cadeaux</small></figcaption></figure>
-      <figure><div class="ph"><img loading="lazy" src="assets/03-chambre-hotes.jpg" alt="Chambre d'hôtes lumineuse" onerror="this.remove()"></div><figcaption>Hôtels et chambres d'hôtes<small>réservation directe</small></figcaption></figure>
-      <figure><div class="ph"><img loading="lazy" src="assets/04-bijouterie.jpg" alt="Vitrine d'une bijouterie" onerror="this.remove()"></div><figcaption>Bijouteries et ateliers<small>création, réparation</small></figcaption></figure>
-      <figure><div class="ph"><img loading="lazy" src="assets/05-salon-the.jpg" alt="Comptoir d'un salon de thé" onerror="this.remove()"></div><figcaption>Cafés et salons de thé<small>carte, horaires, itinéraire</small></figcaption></figure>
+    <h2 id="t-gal" class="rv">Trois sites, trois ambiances. <em>Cliquez, ce sont de vrais sites.</em></h2>
+    <p class="lead rv d1">Des exemples complets de plusieurs pages, faits par ORBE pour des commerces imaginaires. Le vôtre aura sa propre identité.</p>
+    <div class="gal" style="margin-top:clamp(28px,4vw,52px)">
+<article class="site rv"><a class="shot" href="demos/hotel/index.html" aria-label="Visiter l'exemple Maison Valérian"><div class="bar"><i></i><i></i><i></i><span>maison-valerian.fr</span></div><div class="mask"><img loading="lazy" src="assets/g-hotel.jpg" alt="Aperçu du site exemple Maison Valérian"></div></a>
+<div><p class="tag">Hôtel & chambres d'hôtes</p><h3>Maison Valérian</h3><p>Un hôtel particulier : ambiance nuit et laiton, réservation en ligne.</p><ul><li>Accueil</li><li>Chambres</li><li>Galerie</li><li>Réserver</li></ul><a class="btn" href="demos/hotel/index.html">Visiter ce site</a></div></article>
+<article class="site rv"><a class="shot" href="demos/deco/index.html" aria-label="Visiter l'exemple Atelier Aubépine"><div class="bar"><i></i><i></i><i></i><span>atelier-aubepine.fr</span></div><div class="mask"><img loading="lazy" src="assets/g-deco.jpg" alt="Aperçu du site exemple Atelier Aubépine"></div></a>
+<div><p class="tag">Boutique de décoration</p><h3>Atelier Aubépine</h3><p>Une boutique en ligne claire, avec panier et filtres.</p><ul><li>Accueil</li><li>La boutique</li><li>L'atelier</li><li>Contact</li></ul><a class="btn" href="demos/deco/index.html">Visiter ce site</a></div></article>
+<article class="site rv"><a class="shot" href="demos/fleur/index.html" aria-label="Visiter l'exemple Pétale &amp; Sauge"><div class="bar"><i></i><i></i><i></i><span>petale-et-sauge.fr</span></div><div class="mask"><img loading="lazy" src="assets/g-fleur.jpg" alt="Aperçu du site exemple Pétale &amp; Sauge"></div></a>
+<div><p class="tag">Fleuriste</p><h3>Pétale &amp; Sauge</h3><p>Un fleuriste coloré, bouquets et abonnement mensuel.</p><ul><li>Accueil</li><li>Bouquets</li><li>Abonnement</li><li>Contact</li></ul><a class="btn" href="demos/fleur/index.html">Visiter ce site</a></div></article>
     </div>
+    <p style="margin-top:36px"><a class="btn" href="nos-sites.html">Voir la galerie</a></p>
   </div>
 </section>
 
-<!-- 6. La fin -->
+<section class="offres" id="offres" aria-labelledby="t-off">
+  <div class="wrap head"><h2 id="t-off">Le site d'abord. <em>Le reste, si vous voulez.</em></h2></div>
+  <div class="rail-h" id="railh"><div class="stick"><div class="rail" id="rail">
+    <article class="carte a"><div><p class="n">Le site</p><h3>Un site qui donne envie d'appeler.</h3><p>Plusieurs pages, pensé pour le téléphone, relié à votre fiche Google. Vous voyez la maquette avant de payer.</p></div><div class="prix">149 €<small>une fois</small></div></article>
+    <article class="carte b"><div><p class="n">En option</p><h3>Être mieux placé sur Google et Maps.</h3><ul><li>Fiche Google complète et juste</li><li>PagesJaunes et annuaires alignés</li><li>Audit offert avant de commencer</li></ul></div><div class="prix">95 €<small>une fois</small></div></article>
+    <article class="carte c"><div><p class="n">Sur mesure</p><h3>L'outil qui vous manque.</h3><p>Prise de rendez-vous, devis, commandes : on construit ce qui vous fait gagner du temps.</p></div><div class="prix">Sur devis</div></article>
+  </div></div></div>
+</section>
+
 <section class="fin" id="contact" aria-labelledby="t-fin">
-  <div class="bg2 ph"><img loading="lazy" src="assets/06-bordeaux-soir.jpg" alt="" onerror="this.remove()"></div><div class="veil"></div>
+  <div class="bg2 ph"><img loading="lazy" src="assets/hero-orbe-m.jpg" alt="" onerror="this.remove()" style="width:100%;height:100%;object-fit:cover"></div><div class="veil"></div>
   <div class="wrap in">
-    <div><h2 id="t-fin">Soyez <em>la réponse.</em></h2><p class="l">Dites-nous qui vous êtes. Sous 48 h, vous recevez un audit gratuit de votre visibilité et une maquette à votre nom.</p></div>
-    <form name="devis" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="devis" novalidate>
+    <div><h2 id="t-fin">Votre site, <em>dès 149 €.</em></h2><p class="l">Dites-nous qui vous êtes. Sous 48 h, vous recevez une maquette à votre nom et un devis écrit, sans engagement.</p></div>
+    <form name="devis" method="POST" data-netlify="true" netlify-honeypot="bot-field" novalidate>
       <input type="hidden" name="form-name" value="devis">
       <p class="hp"><label>Ne pas remplir <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
-      <h3>Demander mon audit gratuit</h3>
+      <h3>Recevoir ma maquette gratuite</h3>
       <div><label for="f-nom">Votre nom</label><input id="f-nom" name="nom" required autocomplete="name"></div>
       <div><label for="f-tel">Téléphone</label><input id="f-tel" name="telephone" type="tel" required autocomplete="tel"></div>
       <div><label for="f-com">Votre commerce et sa ville</label><input id="f-com" name="commerce" required></div>
       <div><label for="f-msg">Un mot sur ce que vous cherchez (facultatif)</label><textarea id="f-msg" name="message"></textarea></div>
-      <button class="btn" type="submit">Demander mon audit gratuit</button>
-      <p class="ok" id="ok" role="status">Merci, on vous répond sous 48 h.</p>
+      <button class="btn" type="submit">Recevoir ma maquette gratuite</button>
+      <p class="ok" role="status"></p>
       <small>Vos informations servent uniquement à vous répondre. <a href="/confidentialite">Confidentialité</a></small>
     </form>
   </div>
 </section>
 </main>
-
-<footer><div class="wrap"><p>ORBE · Bordeaux · <a href="mailto:societe.orbe@gmail.com">societe.orbe@gmail.com</a> · <a href="tel:+33672616609">06 72 61 66 09</a></p><p><a href="/mentions-legales">Mentions légales</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/conditions-generales">CGV</a></p></div></footer>
-
+<footer><div class="wrap"><p>ORBE · Bordeaux · <a href="mailto:societe.orbe@gmail.com">societe.orbe@gmail.com</a> · <a href="tel:+33672616609">06 72 61 66 09</a></p><p><a href="nos-sites.html">Nos sites</a> · <a href="tarifs.html">Tarifs</a> · <a href="/mentions-legales">Mentions légales</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/conditions-generales">CGV</a></p></div></footer>
+<script src="assets/orbe.js"></script>
 <script>
+
 (function(){
   var reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
   var $=function(s,r){return (r||document).querySelector(s)};
@@ -392,24 +224,6 @@ footer a{color:inherit}
   if(document.fonts&&document.fonts.ready)document.fonts.ready.then(function(){setRail();on()});
   setRail();tick();
 
-  /* apparition des cartes */
-  if('IntersectionObserver' in window&&!reduce){
-    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vu');io.unobserve(e.target)}})},{threshold:.2});
-    $$('.cartes figure').forEach(function(f){io.observe(f)});
-  }else{$$('.cartes figure').forEach(function(f){f.classList.add('vu')})}
-
-  /* formulaire : validation simple puis envoi */
-  var f=$('#devis');
-  f.addEventListener('submit',function(e){
-    e.preventDefault();
-    var bad=false;
-    $$('[required]',f).forEach(function(i){var v=i.value.trim();var ok=v&&(i.type!=='tel'||v.replace(/\D/g,'').length>=9);i.setAttribute('aria-invalid',ok?'false':'true');i.style.borderColor=ok?'':'#B3261E';if(!ok)bad=true});
-    if(bad)return;
-    var body=new URLSearchParams(new FormData(f)).toString();
-    fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:body})
-      .then(function(r){if(!r.ok)throw 0;$('#ok').style.display='block';f.reset()})
-      .catch(function(){$('#ok').textContent='Envoi impossible. Appelez-nous au 06 72 61 66 09.';$('#ok').style.display='block';$('#ok').style.color='#B3261E'});
-  });
 })();
 </script>
 </body>
