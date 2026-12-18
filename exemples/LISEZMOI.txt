@@ -1,0 +1,10 @@
+5 sites d'exemple ORBE (10 pages + mentions légales chacun)
+
+1. Ouvrir exemples/index.html : la galerie des 5 sites.
+2. Chaque site est un dossier (maison-lanterne, atelier-pivoine, maison-aurele, salon-bergamote, cave-barrique).
+3. Pour les mettre en ligne : copier le dossier "exemples" dans site-orbe33, à côté de index.html.
+   Les pages sont en noindex (sites fictifs), la galerie ne l'est pas.
+
+Photos d'illustration : celles de l'usine (Unsplash), créditées en bas de chaque page.
+Elles se chargent depuis Internet : ouvrir les fichiers avec une connexion.
+Formulaires : exemples, à relier à une vraie boite mail à la livraison.
