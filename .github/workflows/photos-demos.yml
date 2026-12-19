@@ -1,0 +1,22 @@
+name: Photos sites d'exemple
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["outils/photos_demos.py", ".github/workflows/photos-demos.yml"]
+permissions:
+  contents: write
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - run: python outils/photos_demos.py
+        env:
+          UNSPLASH_ACCESS_KEY: ${{ secrets.UNSPLASH_ACCESS_KEY }}
+      - run: |
+          git config user.name "Usine ORBE"; git config user.email "usine-orbe@users.noreply.github.com"
+          git add docs/demo-photos && git commit -m "Photos Unsplash grande taille pour les sites d'exemple" || exit 0
+          git pull --rebase -X theirs origin main || true
+          git push
