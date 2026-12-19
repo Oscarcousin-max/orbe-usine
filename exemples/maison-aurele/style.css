@@ -46,6 +46,15 @@ p+p{margin-top:1em}
 :focus-visible{outline:2px solid var(--acc);outline-offset:3px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 
+.scr{height:340vh;position:relative}.scr-in{position:sticky;top:0;height:100vh;height:100svh;display:grid;grid-template-columns:1.1fr .9fr;align-items:center;overflow:hidden;padding:0 clamp(18px,5vw,72px);gap:2rem}
+.scr canvas{height:90vh;height:90svh;width:auto;max-width:100%;justify-self:center;-webkit-mask-image:radial-gradient(ellipse at 50% 50%,#000 55%,transparent 78%);mask-image:radial-gradient(ellipse at 50% 50%,#000 55%,transparent 78%)}
+.scr .tx{position:relative;min-height:16rem}.scr .tx>div{position:absolute;left:0;right:0;top:50%;transform:translateY(-40%);opacity:0;transition:opacity .5s,transform .6s}.scr .tx>div.on{opacity:1;transform:translateY(-50%)}
+.scr .tx small{display:block;letter-spacing:.2em;text-transform:uppercase;font-size:.72rem;opacity:.7;margin-bottom:1rem}.scr .tx h2{font-size:clamp(1.9rem,4.2vw,3.4rem);line-height:1.05;margin:0 0 1rem}.scr .tx p{max-width:34ch;font-size:1.08rem;opacity:.85;margin:0}
+.scr .bar{position:absolute;left:clamp(18px,5vw,72px);right:clamp(18px,5vw,72px);bottom:26px;height:2px;background:currentColor;opacity:.18}.scr .bar i{display:block;height:100%;width:0;background:currentColor;opacity:1}
+@media(max-width:800px){.scr-in{grid-template-columns:1fr;grid-template-rows:56% 44%;gap:0;padding-top:64px}.scr canvas{height:100%;max-height:100%}.scr .tx{min-height:0;align-self:start}.scr .tx>div{top:0;transform:translateY(12px)}.scr .tx>div.on{transform:none}}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .8s ease,transform .8s ease}.rv.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.scr{height:auto}.scr-in{position:static;height:auto;padding:40px 18px}.scr .tx{min-height:0}.scr .tx>div{position:static;opacity:1;transform:none;margin-bottom:1.5rem}}
+
 :root{--bg:#121212;--alt:#191918;--ink:#efe8da;--mut:#a59d8d;--acc:#c9a96b;--onacc:#121212;--line:#2f2c27;--card:#1e1d1b;--r:0px;--fh:'Bodoni Moda',Georgia,serif;--fb:'Manrope',system-ui,sans-serif;--fw:400;--ctabg:#c9a96b;--ctafg:#121212}
 h1,h2,h3{letter-spacing:-.01em}h1 em,h2 em{font-style:italic;color:var(--acc)}.eyebrow{color:var(--acc)}
 .btn{text-transform:uppercase;letter-spacing:.14em;font-size:.76rem;padding:1.2em 2em}
