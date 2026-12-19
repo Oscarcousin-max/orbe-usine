@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Testez votre site gratuitement : ce qui manque pour Google · ORBE</title>
+<meta name="description" content="Entrez l&#x27;adresse de votre site et voyez ce qui manque pour être bien placé sur Google : titre, description, mobile, vitesse, fiche locale. Gratuit.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://orbe33.com/audit.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Testez votre site gratuitement : ce qui manque pour Google · ORBE"><meta property="og:description" content="Entrez l&#x27;adresse de votre site et voyez ce qui manque pour être bien placé sur Google : titre, description, mobile, vitesse, fiche locale. Gratuit.">
+<meta property="og:image" content="https://orbe33.com/og-orbe.png"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
+<link rel="stylesheet" href="assets/orbe.css"><link rel="stylesheet" href="assets/pages.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ORBE","url":"https://orbe33.com/","telephone":"+33672616609","email":"societe.orbe@gmail.com","address":{"@type":"PostalAddress","streetAddress":"9 rue Sauvageon","postalCode":"33000","addressLocality":"Bordeaux","addressCountry":"FR"},"areaServed":"Gironde","description":"Création de sites internet pour commerces dès 149 € et référencement Google à Bordeaux"}</script>
+</head>
+<body class="page">
+<a class="skip" href="#main" style="position:absolute;left:-9999px">Aller au contenu</a>
+<header class="top" id="top"><div class="wrap">
+<a class="logo" href="index.html" aria-label="ORBE, accueil"><svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="19" fill="none" stroke="#fff" stroke-width="3"></circle><ellipse cx="32" cy="32" rx="29" ry="9" fill="none" stroke="#6F8BFF" stroke-width="2.4" transform="rotate(-22 32 32)"></ellipse><circle cx="39" cy="25" r="6" fill="#6F8BFF"></circle></svg>ORBE</a>
+<button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
+<nav class="nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="sites-internet.html">Sites internet</a><a href="referencement.html">Référencement</a><a href="nos-sites.html">Nos sites</a><a href="tarifs.html">Tarifs</a><a class="btn small" href="audit.html">Tester mon site</a></nav>
+</div></header>
+<main id="main">
+
+<section class="phead"><div class="wrap"><h1>Testez votre site. <em>Gratuit, en 10 secondes.</em></h1><p>Entrez l'adresse de votre site : nous regardons ce que voit Google et ce qui vous empêche de monter.</p></div></section>
+<section class="sec"><div class="wrap">
+<form class="urlform" id="af" novalidate style="max-width:760px"><input id="au" name="url" placeholder="www.moncommerce.fr" aria-label="Adresse de votre site" inputmode="url" autocomplete="url" required><input id="av" class="v" name="ville" placeholder="Votre ville" aria-label="Votre ville (facultatif)" autocomplete="address-level2"><button class="btn" id="ab" type="submit">Lancer le test</button></form>
+<p class="limite" style="color:var(--muted)">Pas de site ? <a href="contact.html">Recevez une maquette gratuite</a>.</p>
+<p class="err" id="ae" role="alert" style="color:#B3261E"></p>
+<div id="res" aria-live="polite"></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p>ORBE · 9 rue Sauvageon, 33000 Bordeaux · <a href="mailto:societe.orbe@gmail.com">societe.orbe@gmail.com</a> · <a href="tel:+33672616609">06 72 61 66 09</a></p><p><a href="sites-internet.html">Sites internet</a> · <a href="referencement.html">Référencement</a> · <a href="nos-sites.html">Nos sites</a> · <a href="tarifs.html">Tarifs</a> · <a href="audit.html">Tester mon site</a> · <a href="/mentions-legales">Mentions légales</a> · <a href="/confidentialite">Confidentialité</a> · <a href="/conditions-generales">CGV</a></p></div></footer>
+<script src="assets/orbe.js"></script>
+<script src="/orbe-extra.js" defer></script>
+<script>
+(function(){
+var f=document.getElementById('af'),u=document.getElementById('au'),v=document.getElementById('av'),b=document.getElementById('ab'),e=document.getElementById('ae'),r=document.getElementById('res');
+var esc=function(s){return String(s).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})};
+function msg(t){e.textContent=t;e.style.display=t?'block':'none'}
+function couleur(s){return s>=80?'#1E8A4C':s>=50?'#D98A00':'#B3261E'}
+function verdict(s){return s>=80?'Votre site est solide.':s>=50?'Votre site peut mieux faire.':'Votre site vous fait perdre des clients.'}
+function show(d){
+  var g={},ordre=[];d.verdicts.forEach(function(c){if(!g[c.groupe]){g[c.groupe]=[];ordre.push(c.groupe)}g[c.groupe].push(c)});
+  var h='<div class="score"><div class="ring" style="--p:'+d.score+';--c:'+couleur(d.score)+'"><span>'+d.score+'</span></div><div><h2>'+verdict(d.score)+'</h2><p>'+esc(d.site)+' : '+d.manques+' point'+(d.manques>1?'s':'')+' à corriger sur '+d.verdicts.length+' vérifiés.</p></div></div>';
+  ordre.forEach(function(n){h+='<div class="grp"><h3>'+esc(n)+'</h3>'+g[n].map(function(c){return '<div class="chk '+(c.ok?'':'ko')+'"><i aria-hidden="true">'+(c.ok?'✓':'!')+'</i><div><b>'+esc(c.titre)+'</b><span>'+esc(c.detail)+'</span></div></div>'}).join('')+'</div>'});
+  var cible=d.parSolution.referencement>=d.parSolution.site?'referencement.html':'sites-internet.html';
+  var pb=d.manques?'<h2>On corrige tout ça pour vous.</h2><p>'+d.manques+' point'+(d.manques>1?'s':'')+' à régler. Nous refaisons ou complétons votre site dès 149 €, et le référencement pour 95 €.</p>':'<h2>Bravo, vous êtes bien parti.</h2><p>Pour aller plus loin, notre audit complet vérifie votre fiche Google et PagesJaunes.</p>';
+  h+='<div class="sol">'+pb+'<div class="row"><a class="btn" id="solbtn" href="'+cible+'">Voir la solution</a><a class="btn clair" href="contact.html?site='+encodeURIComponent(d.site)+'">Recevoir ma maquette gratuite</a></div></div><p class="limite">'+esc(d.limite)+'</p>';
+  r.innerHTML=h;r.style.display='block';r.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function go(ev){
+  if(ev)ev.preventDefault();msg('');
+  var x=u.value.trim();if(!x){msg('Indiquez l\'adresse de votre site.');u.focus();return}
+  b.disabled=true;b.textContent='Analyse en cours…';r.style.display='none';
+  fetch('/.netlify/functions/audit?url='+encodeURIComponent(x)+'&ville='+encodeURIComponent(v.value.trim())).then(function(a){return a.json().then(function(j){if(!a.ok)throw new Error(j.erreur||'Erreur');return j})}).then(show).catch(function(er){msg(er&&er.message&&er.message!=='Failed to fetch'?er.message:'Le test est momentanément indisponible. Appelez-nous au 06 72 61 66 09.')}).then(function(){b.disabled=false;b.textContent='Lancer le test'});
+}
+f.addEventListener('submit',go);
+var q=new URLSearchParams(location.search);if(q.get('url')){u.value=q.get('url');go()}
+})();
+</script>
+</body>
+</html>
