@@ -76,7 +76,12 @@ export function analyse(html, url, extra = {}) {
   return { score, titre: title, verdicts: cits, manques: manques.length, parSolution: parSol };
 }
 
+const RATE = new Map();
 export default async (req) => {
+  const ip = (req.headers.get("x-nf-client-connection-ip") || req.headers.get("x-forwarded-for") || "?").split(",")[0];
+  const now = Date.now(), l = (RATE.get(ip) || []).filter((t) => now - t < 60000);
+  if (l.length >= 8) return J({ erreur: "Trop de tests à la suite. Réessayez dans une minute." }, 429);
+  l.push(now); RATE.set(ip, l); if (RATE.size > 5000) RATE.clear();
   if (req.method !== "GET") return J({ erreur: "Méthode non autorisée" }, 405);
   const q = new URL(req.url).searchParams;
   let raw = (q.get("url") || "").trim();
