@@ -16,11 +16,14 @@ SITES = {
                   ("eucalyptus greenery", "landscape"), ("flower market", "landscape"), ("tulips vase window", "landscape"), ("dried flowers wreath", "landscape")],
 }
 
+PING = [True]
+
 def get(url, h=None):
     req = urllib.request.Request(url, headers=dict({"User-Agent": UA}, **(h or {})))
     return urllib.request.urlopen(req, timeout=40)
 
 def main():
+    print('départ', flush=True)
     if not CLE:
         raise SystemExit("pas de clé Unsplash")
     H = {"Authorization": "Client-ID " + CLE, "Accept-Version": "v1"}
@@ -29,7 +32,14 @@ def main():
         credits, vus = [], set()
         for q, ori in reqs:
             url = "https://api.unsplash.com/search/photos?per_page=12&content_filter=high&orientation=%s&query=%s" % (ori, urllib.parse.quote(q))
-            res = json.loads(get(url, H).read().decode()).get("results") or []
+            res = None
+            for essai in range(14):  # la clé gratuite est limitée à 50 appels par heure : on attend
+                try:
+                    res = json.loads(get(url, H).read().decode()).get("results") or []
+                    break
+                except Exception as e:
+                    print("recherche refusée, attente 5 min :", q, e, flush=True); time.sleep(300)
+            if res is None: continue
             n = 0
             for p in res:
                 if n >= 3: break
@@ -39,7 +49,9 @@ def main():
                 vus.add(p["id"]); n += 1
                 name = re.sub(r"[^a-z0-9]+", "-", q.lower()).strip("-") + f"-{n}.jpg"
                 try:
-                    get(p["links"]["download_location"], H).read()  # compte le téléchargement (règle Unsplash)
+                    if PING[0]:
+                        try: get(p["links"]["download_location"], H).read()  # compte le téléchargement (règle Unsplash)
+                        except Exception: PING[0] = False  # quota atteint : on continue sans
                     data = get(raw + ("&" if "?" in raw else "?") + "w=2200&q=80&fm=jpg&fit=max").read()
                 except Exception as e:
                     print("échec", name, e); continue
