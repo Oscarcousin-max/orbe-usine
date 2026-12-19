@@ -1,6 +1,6 @@
 """Télécharge des photos Unsplash en grande taille pour 3 sites d'exemple (hôtel de plage, bistrot, fleuriste).
 Sortie : docs/demo-photos/<site>/*.jpg + credits.json. Utilise UNSPLASH_ACCESS_KEY (secret du dépôt)."""
-import json, os, re, time, urllib.parse, urllib.request
+import json, os, re, time, urllib.error, urllib.parse, urllib.request
 
 CLE = os.environ.get("UNSPLASH_ACCESS_KEY", "").strip()
 UA = "OrbeUsine/1.0 (societe.orbe@gmail.com)"
@@ -37,8 +37,12 @@ def main():
                 try:
                     res = json.loads(get(url, H).read().decode()).get("results") or []
                     break
+                except urllib.error.HTTPError as e:
+                    print("recherche refusée :", q, e.code, dict(e.headers).get("X-Ratelimit-Remaining"), e.read()[:200], flush=True)
+                    if essai >= 1: break
+                    time.sleep(60)
                 except Exception as e:
-                    print("recherche refusée, attente 5 min :", q, e, flush=True); time.sleep(300)
+                    print("recherche en erreur :", q, e, flush=True); break
             if res is None: continue
             n = 0
             for p in res:
