@@ -13,7 +13,7 @@
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@1&display=swap">
 <link rel="stylesheet" href="assets/orbe.css"><link rel="stylesheet" href="assets/pages.css">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ORBE","url":"https://orbe33.com/","telephone":"+33672616609","email":"societe.orbe@gmail.com","address":{"@type":"PostalAddress","streetAddress":"9 rue Sauvageon","postalCode":"33000","addressLocality":"Bordeaux","addressCountry":"FR"},"areaServed":"Gironde","description":"Création de sites internet pour commerces dès 149 € et référencement Google à Bordeaux"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfessionalService","name":"ORBE","url":"https://orbe33.com/","telephone":"+33672616609","email":"societe.orbe@gmail.com","address":{"@type":"PostalAddress","streetAddress":"9 rue Sauvageon","postalCode":"33000","addressLocality":"Bordeaux","addressCountry":"FR"},"areaServed":"Gironde","description":"Création de sites internet pour commerces (vitrine dès 149 €, site complet 349 €) et référencement Google à Bordeaux"}</script>
 </head>
 <body class="page">
 <a class="skip" href="#main" style="position:absolute;left:-9999px">Aller au contenu</a>
@@ -47,7 +47,7 @@ function show(d){
   var h='<div class="score"><div class="ring" style="--p:'+d.score+';--c:'+couleur(d.score)+'"><span>'+d.score+'</span></div><div><h2>'+verdict(d.score)+'</h2><p>'+esc(d.site)+' : '+d.manques+' point'+(d.manques>1?'s':'')+' à corriger sur '+d.verdicts.length+' vérifiés.</p></div></div>';
   ordre.forEach(function(n){h+='<div class="grp"><h3>'+esc(n)+'</h3>'+g[n].map(function(c){return '<div class="chk '+(c.ok?'':'ko')+'"><i aria-hidden="true">'+(c.ok?'✓':'!')+'</i><div><b>'+esc(c.titre)+'</b><span>'+esc(c.detail)+'</span></div></div>'}).join('')+'</div>'});
   var cible=d.parSolution.referencement>=d.parSolution.site?'referencement.html':'sites-internet.html';
-  var pb=d.manques?'<h2>On corrige tout ça pour vous.</h2><p>'+d.manques+' point'+(d.manques>1?'s':'')+' à régler. Nous refaisons ou complétons votre site dès 149 €, et le référencement pour 95 €.</p>':'<h2>Bravo, vous êtes bien parti.</h2><p>Pour aller plus loin, notre audit complet vérifie votre fiche Google et PagesJaunes.</p>';
+  var pb=d.manques?'<h2>On corrige tout ça pour vous.</h2><p>'+d.manques+' point'+(d.manques>1?'s':'')+' à régler. Nous refaisons ou complétons votre site (vitrine 149 €, site complet 349 €), et le référencement pour 95 €.</p>':'<h2>Bravo, vous êtes bien parti.</h2><p>Pour aller plus loin, notre audit complet vérifie votre fiche Google et PagesJaunes.</p>';
   h+='<div class="sol">'+pb+'<div class="row"><a class="btn" id="solbtn" href="'+cible+'">Voir la solution</a><a class="btn clair" href="contact.html?site='+encodeURIComponent(d.site)+'">Recevoir ma maquette gratuite</a></div></div><p class="limite">'+esc(d.limite)+'</p>';
   r.innerHTML=h;r.style.display='block';r.scrollIntoView({behavior:'smooth',block:'start'});
 }
@@ -55,7 +55,7 @@ function go(ev){
   if(ev)ev.preventDefault();msg('');
   var x=u.value.trim();if(!x){msg('Indiquez l\'adresse de votre site.');u.focus();return}
   b.disabled=true;b.textContent='Analyse en cours…';r.style.display='none';
-  fetch('/.netlify/functions/audit?url='+encodeURIComponent(x)+'&ville='+encodeURIComponent(v.value.trim())).then(function(a){return a.json().then(function(j){if(!a.ok)throw new Error(j.erreur||'Erreur');return j})}).then(show).catch(function(er){msg(er&&er.message&&er.message!=='Failed to fetch'?er.message:'Le test est momentanément indisponible. Appelez-nous au 06 72 61 66 09.')}).then(function(){b.disabled=false;b.textContent='Lancer le test'});
+  fetch((window.ORBE_AUDIT_API||'/.netlify/functions/audit')+'?url='+encodeURIComponent(x)+'&ville='+encodeURIComponent(v.value.trim())).then(function(a){return a.json().then(function(j){if(!a.ok)throw new Error(j.erreur||'Erreur');return j})}).then(show).catch(function(er){msg(er&&er.message&&er.message!=='Failed to fetch'?er.message:'Le test est momentanément indisponible. Appelez-nous au 06 72 61 66 09.')}).then(function(){b.disabled=false;b.textContent='Lancer le test'});
 }
 f.addEventListener('submit',go);
 var q=new URLSearchParams(location.search);if(q.get('url')){u.value=q.get('url');go()}
