@@ -39,8 +39,8 @@ def main():
                     break
                 except urllib.error.HTTPError as e:
                     print("recherche refusée :", q, e.code, dict(e.headers).get("X-Ratelimit-Remaining"), e.read()[:200], flush=True)
-                    if essai >= 1: break
-                    time.sleep(60)
+                    if e.code in (403, 429): raise SystemExit('quota/clé refusée : arrêt')
+                    break
                 except Exception as e:
                     print("recherche en erreur :", q, e, flush=True); break
             if res is None: continue
