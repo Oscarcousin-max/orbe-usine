@@ -50,24 +50,41 @@ export function analyse(html, url, extra = {}) {
   const ville = (extra.ville || "").toLowerCase();
   const cits = [];
   const ok = (id, groupe, titre, ok, bien, mal, poids, solution) => cits.push({ id, groupe, titre, ok: !!ok, detail: ok ? bien : mal, poids, solution });
+  const lower = html.toLowerCase();
+  const liens = [...html.matchAll(/<a\b[^>]*href=["']([^"'#]+)/gi)].map((m) => m[1]);
+  const internes = new Set(liens.filter((h) => !/^(https?:)?\/\//i.test(h) ? !/^(mailto:|tel:|javascript:)/i.test(h) : h.includes(url.hostname))).size;
+  const vides = imgs.filter((i) => /\balt=["']\s*["']/i.test(i)).length;
+  const sansAttr = imgs.filter((i) => !/\balt=/i.test(i)).length;
+  const imgMal = sansAttr + Math.max(0, vides - 2);
+  const modernes = imgs.filter((i) => /\.(webp|avif)\b/i.test(i) || /loading=["']lazy/i.test(i)).length;
 
   ok("https", "Base", "Site sécurisé (https)", url.protocol === "https:", "Le site est en https.", "Le site n'est pas sécurisé : les navigateurs affichent « Non sécurisé » et Google le place moins bien.", 8, "site");
   ok("indexable", "Base", "Visible par Google", !noindex && extra.status < 400, "Rien n'empêche Google de l'afficher.", noindex ? "Le site demande à Google de ne PAS l'afficher (balise noindex). Il est invisible." : "La page répond avec une erreur : Google ne peut pas la lire.", 15, "referencement");
   ok("mobile", "Base", "Adapté au téléphone", /<meta[^>]+name=["']viewport["']/i.test(html), "Le site s'adapte à l'écran du téléphone.", "Le site n'est pas prévu pour le téléphone, or la majorité des clients cherchent depuis leur mobile.", 10, "site");
-  ok("vitesse", "Base", "Chargement rapide", extra.ms < 2500 && extra.taille < 1_200_000, `Page lue en ${(extra.ms / 1000).toFixed(1)} s.`, `Page lente à répondre (${(extra.ms / 1000).toFixed(1)} s, ${(extra.taille / 1e6).toFixed(1)} Mo) : les clients partent avant d'avoir vu le site.`, 6, "site");
-  ok("title", "Ce que Google affiche", "Titre de la page", title.length >= 25 && title.length <= 65, `Titre correct : « ${title} ».`, !title ? "Aucun titre : Google invente le sien." : title.length < 25 ? `Titre trop court (« ${title} »). Il doit dire votre activité et votre ville.` : `Titre trop long (${title.length} caractères) : Google le coupe.`, 12, "referencement");
+  ok("vitesse", "Base", "Chargement rapide", extra.ms < 1500 && extra.taille < 600_000, `Page lue en ${(extra.ms / 1000).toFixed(1)} s.`, `Page lourde ou lente (${(extra.ms / 1000).toFixed(1)} s, ${(extra.taille / 1e6).toFixed(1)} Mo) : les clients partent avant d'avoir vu le site.`, 6, "site");
+  ok("lang", "Base", "Langue déclarée", /<html[^>]+lang=["']fr/i.test(html), "La page est déclarée en français.", "La langue de la page n'est pas déclarée en français : Google peut la classer pour le mauvais public.", 3, "site");
+  ok("title", "Ce que Google affiche", "Titre de la page", title.length >= 30 && title.length <= 60, `Titre correct : « ${title} ».`, !title ? "Aucun titre : Google invente le sien." : title.length < 30 ? `Titre trop court (« ${title} »). Il doit dire votre activité et votre ville.` : `Titre trop long (${title.length} caractères) : Google le coupe.`, 12, "referencement");
   ok("ville", "Ce que Google affiche", "Activité et ville dans le titre", ville ? (title + " " + h1s.join(" ")).toLowerCase().includes(ville) : /bordeaux|gironde|m[ée]rignac|pessac|talence|arcachon|libourne|b[èe]gles|cenon|villenave/i.test(title + " " + h1s.join(" ")), "La ville apparaît dans le titre ou le titre principal.", "La ville n'apparaît ni dans le titre ni dans le titre principal : Google ne sait pas où vous êtes.", 10, "referencement");
-  ok("desc", "Ce que Google affiche", "Description sous le titre", desc.length >= 70 && desc.length <= 170, "Description présente et bien dimensionnée.", !desc ? "Pas de description : Google affiche un morceau de texte au hasard." : desc.length < 70 ? "Description trop courte pour donner envie de cliquer." : "Description trop longue, elle sera coupée.", 8, "referencement");
+  ok("desc", "Ce que Google affiche", "Description sous le titre", desc.length >= 110 && desc.length <= 158, "Description présente et bien dimensionnée.", !desc ? "Pas de description : Google affiche un morceau de texte au hasard." : desc.length < 110 ? "Description trop courte pour donner envie de cliquer." : "Description trop longue, elle sera coupée.", 8, "referencement");
+  ok("social", "Ce que Google affiche", "Aperçu lors d'un partage", /property=["']og:title["']/i.test(html) && /property=["']og:image["']/i.test(html), "Un aperçu s'affiche quand on partage le lien.", "Pas d'aperçu quand on partage le lien (WhatsApp, Facebook) : moins de clics.", 3, "site");
   ok("h1", "Contenu", "Un seul titre principal", h1s.length === 1 && h1s[0].length > 5, `Titre principal : « ${h1s[0]} ».`, h1s.length === 0 ? "Aucun titre principal (H1) : Google ne comprend pas le sujet de la page." : h1s.length > 1 ? `${h1s.length} titres principaux : la page n'a pas de sujet clair.` : "Le titre principal est vide ou trop court.", 8, "referencement");
-  ok("contenu", "Contenu", "Assez de texte", mots >= 250, `${mots} mots : de quoi répondre aux questions des clients.`, `Seulement ${mots} mots sur l'accueil : trop peu pour que Google comprenne ce que vous faites.`, 8, "referencement");
-  ok("structure", "Contenu", "Parties bien titrées", h2n >= 3, `${h2n} sous-titres : le contenu est organisé.`, `${h2n} sous-titre(s) seulement : la page est un bloc, difficile à lire et à classer.`, 4, "referencement");
-  ok("alt", "Contenu", "Images décrites", imgs.length === 0 ? false : sansAlt === 0, `${imgs.length} images, toutes décrites.`, imgs.length === 0 ? "Aucune image trouvée : un site de commerce sans photo convainc peu." : `${sansAlt} image(s) sur ${imgs.length} sans description : Google ne les comprend pas.`, 5, "site");
+  ok("contenu", "Contenu", "Assez de texte", mots >= 400, `${mots} mots : de quoi répondre aux questions des clients.`, `Seulement ${mots} mots sur l'accueil : trop peu pour que Google comprenne ce que vous faites (visez 400 et plus).`, 8, "referencement");
+  ok("structure", "Contenu", "Parties bien titrées", h2n >= 4, `${h2n} sous-titres : le contenu est organisé.`, `${h2n} sous-titre(s) seulement : la page est un bloc, difficile à lire et à classer.`, 4, "referencement");
+  ok("faq", "Contenu", "Réponses aux questions des clients", /FAQPage/i.test(ld), "Une foire aux questions est déclarée à Google : vous pouvez apparaître dans les réponses directes.", "Aucune foire aux questions : vous passez à côté des recherches en phrases entières, de plus en plus fréquentes.", 6, "referencement");
+  ok("maillage", "Contenu", "Plusieurs pages reliées", internes >= 6, `${internes} liens vers d'autres pages du site.`, `Seulement ${internes} lien(s) vers d'autres pages : un site d'une seule page se classe sur très peu de recherches.`, 5, "site");
+  ok("alt", "Contenu", "Images décrites", imgs.length > 0 && imgMal === 0, `${imgs.length} images, correctement décrites.`, imgs.length === 0 ? "Aucune image trouvée : un site de commerce sans photo convainc peu." : `${imgMal} image(s) sans description : Google ne les comprend pas.`, 5, "site");
+  ok("imglegeres", "Contenu", "Images légères", imgs.length > 0 && modernes / imgs.length >= 0.5, "Les images sont dans un format moderne ou chargées au fil de la lecture.", "Images dans un format ancien et chargées d'un coup : la page est plus lente, surtout sur mobile.", 3, "site");
   ok("local", "Visibilité locale", "Fiche « commerce local » pour Google", local, "Les informations du commerce sont déclarées à Google (données structurées).", "Rien ne déclare votre commerce à Google (nom, adresse, horaires, téléphone) : vous passez à côté des résultats locaux et de Maps.", 12, "referencement");
+  ok("horaires", "Visibilité locale", "Horaires déclarés", /openingHours/i.test(ld) || /horaires?\b/i.test(texte), "Vos horaires sont indiqués.", "Aucun horaire repéré : le client ne sait pas si vous êtes ouvert.", 5, "site");
   ok("tel", "Visibilité locale", "Téléphone cliquable", tel, "Un client peut vous appeler d'un seul toucher.", "Aucun numéro cliquable : sur mobile, le client doit recopier votre numéro.", 6, "site");
   ok("adresse", "Visibilité locale", "Adresse visible", adresse, "Une adresse est affichée.", "Aucune adresse repérée sur l'accueil : Google et les clients ne savent pas où vous trouver.", 6, "referencement");
+  ok("maps", "Visibilité locale", "Lien vers votre fiche Google / Maps", /google\.[a-z.]+\/maps|maps\.app\.goo\.gl|g\.page|goo\.gl\/maps|g\.co\/kgs/i.test(lower), "Le site renvoie vers votre fiche Google.", "Le site n'est pas relié à votre fiche Google : Google a plus de mal à confirmer que le site et la fiche sont la même entreprise.", 5, "referencement");
+  ok("avis", "Visibilité locale", "Avis clients visibles", /AggregateRating|"Review"/i.test(ld) || /\bavis\b|témoignage/i.test(texte), "Des avis clients sont visibles.", "Aucun avis client sur le site : c'est pourtant ce qui rassure avant d'appeler.", 5, "site");
+  ok("reseaux", "Visibilité locale", "Réseaux sociaux reliés", /facebook\.com|instagram\.com|linkedin\.com|tiktok\.com/i.test(lower), "Vos réseaux sociaux sont reliés au site.", "Aucun lien vers vos réseaux sociaux : moins de signaux de confiance pour Google.", 3, "referencement");
+  ok("contact", "Visibilité locale", "Moyen de contact clair", /<form\b/i.test(html) && /<input|<textarea/i.test(html), "Un formulaire permet de vous contacter.", "Aucun formulaire de contact : vous perdez les clients qui n'osent pas appeler.", 5, "site");
   ok("sitemap", "Pour les moteurs de recherche", "Plan du site", extra.sitemap, "Un plan du site est présent.", "Pas de plan du site (sitemap.xml) : Google découvre vos pages plus lentement.", 4, "referencement");
+  ok("robots", "Pour les moteurs de recherche", "Fichier robots.txt", extra.robots, "Le fichier robots.txt est présent.", "Pas de fichier robots.txt : vous ne guidez pas les moteurs de recherche.", 2, "referencement");
   ok("canonical", "Pour les moteurs de recherche", "Adresse officielle de la page", /<link[^>]+rel=["']canonical["']/i.test(html), "Adresse officielle déclarée.", "Adresse officielle non déclarée : risque de pages en double.", 3, "referencement");
-  ok("social", "Pour les moteurs de recherche", "Aperçu lors d'un partage", /property=["']og:title["']/i.test(html) && /property=["']og:image["']/i.test(html), "Un aperçu s'affiche quand on partage le lien.", "Pas d'aperçu quand on partage le lien (WhatsApp, Facebook) : moins de clics.", 3, "site");
 
   const total = cits.reduce((s, c) => s + c.poids, 0), gagne = cits.reduce((s, c) => s + (c.ok ? c.poids : 0), 0);
   const score = Math.round((100 * gagne) / total);
@@ -93,7 +110,9 @@ async function core(req) {
   try { page = await lire(u.href); } catch { return J({ erreur: "Impossible d'ouvrir ce site. Vérifiez l'adresse, ou le site est peut-être hors ligne." }, 502); }
   let sitemap = false;
   try { const s = await lire(new URL("/sitemap.xml", page.url).href, 4000); sitemap = s.status === 200 && /<urlset|<sitemapindex/i.test(s.html); } catch {}
-  const res = analyse(page.html, page.url, { status: page.status, ms: page.ms, taille: page.taille, sitemap, ville: (q.get("ville") || "").slice(0, 60) });
+  let robots = false;
+  try { const r2 = await lire(new URL("/robots.txt", page.url).href, 4000); robots = r2.status === 200 && /user-agent/i.test(r2.html); } catch {}
+  const res = analyse(page.html, page.url, { status: page.status, ms: page.ms, taille: page.taille, sitemap, robots, ville: (q.get("ville") || "").slice(0, 60) });
   return J({ site: page.url.origin, ...res, limite: "Cet audit lit la page d'accueil. Il ne mesure pas votre position exacte sur Google : elle dépend de la recherche, du lieu et de la concurrence. Notre audit complet la vérifie à la main." });
 }
 
