@@ -40,7 +40,7 @@ html = f'''<!DOCTYPE html>
 <a class="logo" href="/" aria-label="ORBE, accueil">{logo}ORBE</a>
 <button class="burger" type="button" aria-label="Menu" aria-expanded="false"><span></span></button>
 <nav class="nav" aria-label="Navigation principale">
-<a href="sites-internet.html">Sites internet</a><a href="referencement.html">Référencement</a><a href="nos-sites.html">Nos sites</a><a href="tarifs.html">Tarifs</a><a href="contact.html">Contact</a>
+<a href="sites-internet.html">Sites internet</a><a href="referencement.html">Référencement</a><a href="tarifs.html">Tarifs</a><a href="contact.html">Contact</a>
 <a class="btn" href="#contact">Recevoir ma maquette</a>
 </nav>
 </div></header>
@@ -51,7 +51,7 @@ html = f'''<!DOCTYPE html>
 <p class="eyebrow">Création de sites internet · Bordeaux et Gironde</p>
 <h1>Un vrai site pour votre commerce. <em>Dès 149 €.</em></h1>
 <p class="lead">Un site à votre nom, clair sur téléphone et lisible par Google, en une page ou en plusieurs. Un seul paiement, parmi les prix les plus bas du marché.</p>
-<div class="actions"><a class="btn" href="#contact">Recevoir ma maquette gratuite</a><a class="btn ghost" href="#sites">Voir nos sites</a></div>
+<div class="actions"><a class="btn" href="#contact">Recevoir ma maquette gratuite</a><a class="btn ghost" href="#formules">Voir les tarifs</a></div>
 <ul class="facts"><li><b>Maquette</b> à votre nom sous 48 h</li><li><b>En ligne</b> en 7 jours</li><li><b>Domaine</b> à votre nom</li></ul>
 </div>
 <div class="duo">
@@ -65,7 +65,7 @@ html = f'''<!DOCTYPE html>
 <div class="plans">
 <article class="plan"><p class="n">Site vitrine</p><p class="pr">149 €<small>une fois</small></p><p class="d">Une page, claire, à votre nom : qui vous êtes, ce que vous faites, comment vous joindre.</p>
 <ul><li>Pensée pour le téléphone</li><li>Textes écrits pour Google</li><li>En ligne en 7 jours</li></ul><a class="btn ghost" href="sites-internet.html">Voir le site vitrine</a></article>
-<article class="plan fort"><p class="n">Site complet</p><p class="pr">349 €<small>une fois</small></p><p class="d">Plusieurs pages, comme nos exemples : accueil, prestations, galerie, contact.</p>
+<article class="plan fort"><p class="n">Site complet</p><p class="pr">349 €<small>une fois</small></p><p class="d">Plusieurs pages, comme un vrai site de commerce : accueil, prestations, galerie, contact.</p>
 <ul><li>Environ dix pages</li><li>Votre identité, vos photos</li><li>Maquette gratuite avant de payer</li></ul><a class="btn" href="sites-internet.html">Voir le site complet</a></article>
 <article class="plan"><p class="n">Référencement</p><p class="pr">95 €<small>une fois</small></p><p class="d">Pour monter dans Google et sur Maps.</p>
 <ul><li>Fiche Google et PagesJaunes à jour</li><li>Annuaires alignés</li><li>Audit de départ offert</li></ul><a class="btn ghost" href="referencement.html">Voir le référencement</a></article>
@@ -74,18 +74,6 @@ html = f'''<!DOCTYPE html>
 <div class="extra"><h3>En option : réservation en ligne, devis automatique</h3><p>Vos clients réservent ou demandent un devis sans vous appeler. Sur devis.</p></div>
 <div class="extra"><h3>Logiciel : l'outil qui vous manque</h3><p>Prise de rendez-vous, devis, commandes : nous construisons ce qui vous fait gagner du temps. Sur devis.</p></div>
 </div>
-</div></section>
-
-<section class="sec" id="sites" aria-labelledby="t-sites"><div class="wrap">
-<div class="head"><h2 id="t-sites">Voilà à quoi ressemble <em>un site ORBE.</em></h2>
-<p class="intro">Des sites complets de plusieurs pages, faits par ORBE pour des commerces imaginaires. Cliquez, ce sont de vrais sites. Le vôtre aura sa propre identité.</p></div>
-<div class="sites">
-{site("deco","Atelier Aubépine","Boutique de décoration","atelier-aubepine.fr")}
-{site("fleur","Pétale &amp; Sauge","Fleuriste","petale-et-sauge.fr")}
-{site("hotel","Maison Valérian","Hôtel particulier","maison-valerian.fr")}
-{site("lanterne","Maison Lanterne","Chambres d'hôtes","maison-lanterne.fr")}
-</div>
-<p class="more"><a class="lnk" href="nos-sites.html">Voir toute la galerie →</a></p>
 </div></section>
 
 <section class="sec alt" aria-labelledby="t-etapes"><div class="wrap">
@@ -130,7 +118,7 @@ html = f'''<!DOCTYPE html>
 </main>
 <footer class="foot"><div class="wrap">
 <div class="row"><div><a class="logo" href="/" aria-label="ORBE, accueil">{logo}ORBE</a><p style="margin-top:14px">Sites internet pour commerces · Bordeaux et Gironde<br><a href="mailto:{EMAIL}">{EMAIL}</a> · <a href="tel:+33672616609">06 72 61 66 09</a></p></div>
-<nav aria-label="Pied de page"><a href="sites-internet.html">Sites internet</a><a href="referencement.html">Référencement</a><a href="nos-sites.html">Nos sites</a><a href="tarifs.html">Tarifs</a><a href="audit.html">Tester mon site</a></nav></div>
+<nav aria-label="Pied de page"><a href="sites-internet.html">Sites internet</a><a href="referencement.html">Référencement</a><a href="tarifs.html">Tarifs</a><a href="audit.html">Tester mon site</a></nav></div>
 <div class="legal"><span>© 2026 ORBE</span><nav aria-label="Informations légales" style="display:flex;gap:24px;flex-wrap:wrap"><a href="/mentions-legales">Mentions légales</a><a href="/confidentialite">Confidentialité</a><a href="/conditions-generales">CGV</a></nav></div>
 </div></footer>
 <script src="assets/orbe.js"></script>
