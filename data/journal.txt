@@ -1,190 +1,145 @@
-23:38:33 Demande : 0 site(s)
-23:38:33 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-23:38:33 Commande client : Les Fleurs de Capeyron — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:38:33     modèles groq : meta-llama/llama-prompt-guard-2-22m, meta-llama/llama-prompt-guard-2-86m, canopylabs/orpheus-arabic-saudi, allam-2-7b, openai/gpt-oss-120b, whisper-large-v3-turbo, whisper-large-v3, openai/gpt-oss-safeguard-20b, openai/gpt-oss-20b, canopylabs/orpheus-v1-english, qwen/qwen3.8-27b
-23:38:47   photos : 4 (Unsplash)
-23:38:47   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:38:47   page de choix : https://oscarcousin-max.github.io/orbe-usine/les-fleurs-de-capeyron/
-23:38:47 Commande client : Les Caves du Cap — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:38:57   textes de l'IA indisponibles (pas de JSON) : textes de secours
-23:38:57   photos : 4 (Unsplash)
-23:38:57   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:38:57   page de choix : https://oscarcousin-max.github.io/orbe-usine/les-caves-du-cap/
-23:38:57 Commande client : Au Jardin Catalan — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:08   textes de l'IA indisponibles (pas de JSON) : textes de secours
-23:39:08   photos : 4 (Unsplash)
-23:39:08   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:39:08   page de choix : https://oscarcousin-max.github.io/orbe-usine/au-jardin-catalan/
-23:39:08 Commande client : Bijouterie Azzopardi Les 3 ors — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:16   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_d
-23:39:16   photos : 4 (Unsplash)
-23:39:16   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:39:16   page de choix : https://oscarcousin-max.github.io/orbe-usine/bijouterie-azzopardi-les-3-ors/
-23:39:16 Commande client : Media Photo Bordeaux — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:16     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:39:23   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
-23:39:23   photos : 4 (Unsplash)
-23:39:23   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:39:23   page de choix : https://oscarcousin-max.github.io/orbe-usine/media-photo-bordeaux/
-23:39:23 Commande client : Mathilde Bianchi Pilates — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:23     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:39:30   photos : 4 (Unsplash)
-23:39:30   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:39:30   page de choix : https://oscarcousin-max.github.io/orbe-usine/mathilde-bianchi-pilates/
-23:39:30 Commande client : A Dog Is Star — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:38   photos : 4 (Unsplash)
-23:39:38   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:39:38   page de choix : https://oscarcousin-max.github.io/orbe-usine/a-dog-is-star/
-23:39:38 Commande client : Cordonnerie Clés Shoes'Service — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:38     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:39:45   photos : 4 (Unsplash)
-23:39:45   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:39:45   page de choix : https://oscarcousin-max.github.io/orbe-usine/cordonnerie-cles-shoes-service/
-23:39:45 Commande client : Scoubi Douch — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:39:45     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:39:45     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-23:39:48     groq/openai/gpt-oss-20b : réponse vide
-23:39:48     modèles gemini : gemini-2.5-flash-preview-tts, gemini-2.5-pro-preview-tts, gemma-4-26b-a4b-it, gemma-4-31b-it, gemini-flash-latest, gemini-flash-lite-latest, gemini-pro-latest, gemini-2.5-pro, gemini-2.5-flash, gemini-2.5-flash-lite, gemini-2.5-flash-image, gemini-3-flash-preview, gemini-3.1-pro-preview, gemini-3.1-pro-preview-customtools, gemini-3.1-flash-lite-preview, gemini-3.1-flash-lite, gemini-3-pro-image-preview, gemini-3-pro-image, nano-banana-pro-preview, gemini-3.1-flash-image-preview, gemini-3.1-flash-image, gemini-3.1-flash-lite-image, gemini-nano-banana-2.1, gemini-nano-banana-3, gemini-3.5-flash, gemini-3.5-flash-lite, gemini-omni-flash-preview, gemini-omni-1.1-flash, gemini-omni-1.2-flash, gemini-3.5-transcribe, gemini-3.6-flash, gemini-3.7-flash, gemini-3.8-flash, gemini-4-argon, gemini-4-carbon, gemini-4-hydrogen, gemini-4-neon, gemini-helium, gemini-4-helium, lyria-3-clip-preview
-23:41:07   photos : 4 (Unsplash)
-23:41:07   maquette 1 prête (modèle v2-atelier/encre/cadre · gemini-3.8-flash)
-23:41:07   page de choix : https://oscarcousin-max.github.io/orbe-usine/scoubi-douch/
-23:41:07 Commande client : E.X.T — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:16   photos : 4 (Unsplash)
-23:41:16   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:41:16   page de choix : https://oscarcousin-max.github.io/orbe-usine/e-x-t/
-23:41:16 Commande client : La Boulang'e — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:24   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_1
-23:41:24   photos : 4 (Unsplash)
-23:41:24   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:41:24   page de choix : https://oscarcousin-max.github.io/orbe-usine/la-boulang-e/
-23:41:24 Commande client : Maison MJ — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:33   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_t
-23:41:33   photos : 4 (Unsplash)
-23:41:33   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:41:33   page de choix : https://oscarcousin-max.github.io/orbe-usine/maison-mj/
-23:41:33 Commande client : Institut LC ByAna — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:33     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:41:40   2 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d, e2_t
-23:41:40   photos : 4 (Unsplash)
-23:41:40   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:41:40   page de choix : https://oscarcousin-max.github.io/orbe-usine/institut-lc-byana/
-23:41:40 Commande client : Cybelle Les Mains Divines — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:50   photos : 4 (Unsplash)
-23:41:50   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:41:50   page de choix : https://oscarcousin-max.github.io/orbe-usine/cybelle-les-mains-divines/
-23:41:50 Commande client : Emaë Nails and Piercing — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:50     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:41:57   photos : 4 (Unsplash)
-23:41:57   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:41:57   page de choix : https://oscarcousin-max.github.io/orbe-usine/emae-nails-and-piercing/
-23:41:57 Commande client : Coup' Ongles & Hasnae Beauty — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:41:57     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:42:04   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d
-23:42:04   photos : 4 (Unsplash)
-23:42:04   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:42:04   page de choix : https://oscarcousin-max.github.io/orbe-usine/coup-ongles-hasnae-beauty/
-23:42:04 Commande client : Vnailsinfini — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:42:04     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:42:04     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-23:42:07     groq/openai/gpt-oss-20b : réponse vide
-23:43:47   photos : 4 (Unsplash)
-23:43:47   maquette 1 prête (modèle v2-atelier/encre/cadre · gemini-3.8-flash)
-23:43:47   page de choix : https://oscarcousin-max.github.io/orbe-usine/vnailsinfini/
-23:43:47 Commande client : Barbara Beauty — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:43:55   photos : 4 (Unsplash)
-23:43:55   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:43:55   page de choix : https://oscarcousin-max.github.io/orbe-usine/barbara-beauty/
-23:43:55 Commande client : Mademoiselle Sahra esthéticienne — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:05   2 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_1, e1_d
-23:44:05   photos : 4 (Unsplash)
-23:44:05   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:44:05   page de choix : https://oscarcousin-max.github.io/orbe-usine/mademoiselle-sahra-estheticienne/
-23:44:05 Commande client : Mailys de New Nails — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:14   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_2
-23:44:14   photos : 4 (Unsplash)
-23:44:14   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:44:14   page de choix : https://oscarcousin-max.github.io/orbe-usine/mailys-de-new-nails/
-23:44:14 Commande client : Boucherie Les 3 Boeufs — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:14     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:44:21   photos : 4 (Unsplash)
-23:44:21   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:44:21   page de choix : https://oscarcousin-max.github.io/orbe-usine/boucherie-les-3-boeufs/
-23:44:21 Commande client : Cordonnerie Garcia — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:29   photos : 4 (Unsplash)
-23:44:29   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:44:29   page de choix : https://oscarcousin-max.github.io/orbe-usine/cordonnerie-garcia/
-23:44:29 Commande client : Expressing — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:39   photos : 4 (Unsplash)
-23:44:39   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:44:39   page de choix : https://oscarcousin-max.github.io/orbe-usine/expressing/
-23:44:39 Commande client : Meca Elka — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:39     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:44:46   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_t
-23:44:46   photos : 4 (Unsplash)
-23:44:46   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:44:46   page de choix : https://oscarcousin-max.github.io/orbe-usine/meca-elka/
-23:44:46 Commande client : Le Comptoir de St Aug — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:50     groq/openai/gpt-oss-120b : réponse vide
-23:44:58   photos : 4 (Unsplash)
-23:44:58   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:44:58   page de choix : https://oscarcousin-max.github.io/orbe-usine/le-comptoir-de-st-aug/
-23:44:58 Commande client : Kenza Couture — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:44:58     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:44:58     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-23:45:00     groq/openai/gpt-oss-20b : réponse vide
-23:45:03     gemini/gemini-3.8-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-23:45:04     gemini/gemini-3.7-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-23:45:20     gemini/gemini-3.6-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-23:45:21     gemini/gemini-3.5-flash : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-23:45:21     gemini/gemini-2.5-flash : 404 { "error": { "code": 404, "message": "This model models/gemini-2.5-flash is no longer 
-23:45:25     gemini/gemini-flash-latest : 503 { "error": { "code": 503, "message": "This model is currently experiencing high demand
-23:45:25     gemini/gemini-omni-1.1-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-23:45:25     gemini/gemini-omni-1.2-flash : 429 { "error": { "code": 429, "message": "You exceeded your current quota, please check yo
-23:45:25     modèles or : prime-intellect/intellect-4:free, scaledown/toolcall-fast:free, ~recursive/flint-latest:free, recursive/flint-v1.1:free, scaledown/toolcall:free, liquid/lfm-3-1.7b:free, nvidia/nemotron-3.5-super-vl:free, ~z-ai/glm-latest:free, z-ai/glm-5.3:free, nvidia/nemotron-3.5-lightning:free, nvidia/nemotron-3-ultra-550b-a55b:free, nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free, google/gemma-4-26b-a4b-it:free, google/gemma-4-31b-it:free
-23:46:38   photos : 4 (Unsplash)
-23:46:38   maquette 1 prête (modèle v2-atelier/encre/cadre · prime-intellect/intellect-4:free)
-23:46:38   page de choix : https://oscarcousin-max.github.io/orbe-usine/kenza-couture/
-23:46:38 Commande client : La Cordonnerie d'Arlac — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:46:48   textes de l'IA indisponibles (pas de JSON) : textes de secours
-23:46:48   photos : 4 (Unsplash)
-23:46:48   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:46:48   page de choix : https://oscarcousin-max.github.io/orbe-usine/la-cordonnerie-d-arlac/
-23:46:48 Commande client : High Tech Service — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:46:52     groq/openai/gpt-oss-120b : réponse vide
-23:46:59   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_2
-23:46:59   photos : 4 (Unsplash)
-23:46:59   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:46:59   page de choix : https://oscarcousin-max.github.io/orbe-usine/high-tech-service-2/
-23:46:59 Commande client : Clamouse Matthieu — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:47:09   photos : 4 (Unsplash)
-23:47:09   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:47:09   page de choix : https://oscarcousin-max.github.io/orbe-usine/clamouse-matthieu/
-23:47:09 Commande client : Maroquinerie Mat Wiec — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:47:09     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:47:16   photos : 4 (Unsplash)
-23:47:16   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:47:16   page de choix : https://oscarcousin-max.github.io/orbe-usine/maroquinerie-mat-wiec/
-23:47:16 Commande client : Dan Tattoo — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:47:16     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:47:23   photos : 4 (Unsplash)
-23:47:23   maquette 1 prête (modèle v2-atelier/encre/cadre · qwen/qwen3.8-27b)
-23:47:23   page de choix : https://oscarcousin-max.github.io/orbe-usine/dan-tattoo/
-23:47:23 Commande client : Épicerie Gabriel Péri — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:47:23     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:47:23     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Rate limit reached for model `qwen/qwen3.8-27b` in organization `
-23:47:31   photos : 4 (Unsplash)
-23:47:31   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-20b)
-23:47:31   page de choix : https://oscarcousin-max.github.io/orbe-usine/epicerie-gabriel-peri/
-23:47:31 Commande client : Supermarché Asiatique — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:47:40   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_1
-23:47:40   photos : 4 (Unsplash)
-23:47:40   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
-23:47:40   page de choix : https://oscarcousin-max.github.io/orbe-usine/supermarche-asiatique/
-23:47:40 Commande client : Au Mil Poil — 1 maquettes (plombiers, électriciens et artisans du bâtiment)
-23:47:40     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-23:47:40     groq/qwen/qwen3.8-27b : 429 {"error":{"message":"Request too large for model `qwen/qwen3.8-27b` in organization `o
-23:47:42     groq/openai/gpt-oss-20b : réponse vide
-23:48:31   photos : 4 (Unsplash)
-23:48:31   maquette 1 prête (modèle v2-atelier/encre/cadre · gemini-3.8-flash)
-23:48:31   page de choix : https://oscarcousin-max.github.io/orbe-usine/au-mil-poil/
-23:48:31 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
+01:18:04 Demande : 20 site(s)
+01:18:04 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+01:18:04 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
+01:18:04 Départements : 33, 50, 51, 52, 53
+01:18:05     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:18:14     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:18:23     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:20:18     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:20:26     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:20:53     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:21:01     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:21:10     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:21:31 Carte : cuisinistes et salles de bain — 3 sans site noté et joignables
+01:21:32     note trop basse (< 50) : 1
+01:21:33     note trop basse (< 50) : 1
+01:21:33     écarté : 20 à 49 salariés : 1
+01:21:33   0 notés 50/100 ou plus
+01:21:34     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:21:42     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:21:51     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:23:52     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:24:00     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:24:09     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:24:46     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:24:54     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:25:02     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:25:12     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+01:26:10 Carte : poseurs de sols, parqueteurs et menuisiers — 17 sans site noté et joignables
+01:26:12     écarté : 20 salariés ou plus : 1
+01:26:15     note trop basse (< 50) : 4
+01:26:15     écarté : entreprise fermée : 1
+01:26:21     note trop basse (< 50) : 3
+01:26:21     écarté : entreprise fermée : 2
+01:26:22     note trop basse (< 50) : 1
+01:26:24     note trop basse (< 50) : 2
+01:26:24     écarté : entreprise fermée : 1
+01:26:24   2 notés 50/100 ou plus
+01:28:02     carte overpass-api.de : HTTP Error 504: Gateway Timeout  (nouvel essai)
+01:28:10     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:28:19     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:29:07     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+01:29:50     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:29:59     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:30:07     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:30:16     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
+01:30:59     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:31:08     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:31:16     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:31:41     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:31:52 Carte : charpentiers, couvreurs et maçons — 22 sans site noté et joignables
+01:31:57     note trop basse (< 50) : 2
+01:31:57     écarté : 20 à 49 salariés : 2
+01:31:57     écarté : 20 salariés ou plus : 1
+01:31:57     écarté : entreprise fermée : 1
+01:32:01     note trop basse (< 50) : 4
+01:32:01     écarté : pas de numéro français joignable : 1
+01:32:01     écarté : 20 salariés ou plus : 1
+01:32:06     note trop basse (< 50) : 2
+01:32:06     écarté : entreprise fermée : 2
+01:32:07     note trop basse (< 50) : 1
+01:32:08     note trop basse (< 50) : 1
+01:32:08     écarté : entreprise fermée : 1
+01:32:08   3 notés 50/100 ou plus
+01:33:13     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:34:08     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:34:17     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:34:25     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:35:15     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+01:35:24     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:35:24   plombiers, électriciens et chauffagistes / 52 : carte illisible (HTTP Error 502: Bad Gateway)
+01:35:24     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:35:33     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:36:25 Carte : plombiers, électriciens et chauffagistes — 20 sans site noté et joignables
+01:36:26     note trop basse (< 50) : 1
+01:36:33     note trop basse (< 50) : 3
+01:36:33     écarté : entreprise fermée : 2
+01:36:33     écarté : 20 à 49 salariés : 2
+01:36:39     note trop basse (< 50) : 5
+01:36:39     écarté : pas de numéro français joignable : 1
+01:36:40     note trop basse (< 50) : 1
+01:36:40   5 notés 50/100 ou plus
+01:39:23     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:39:31     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:39:39     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:40:29     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+01:40:38     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:40:38   piscinistes et pergolas / 51 : carte illisible (HTTP Error 502: Bad Gateway)
+01:41:31     carte overpass-api.de : HTTP Error 504: Gateway Timeout  (nouvel essai)
+01:41:39     carte overpass.kumi.systems : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:41:48     carte overpass.private.coffee : Expecting value: line 1 column 1 (char 0) (nouvel essai)
+01:42:26     carte maps.mail.ru : HTTP Error 504: Gateway Timeout  (nouvel essai)
+01:42:34     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:42:34   piscinistes et pergolas / 52 : carte illisible (HTTP Error 502: Bad Gateway)
+01:42:35     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
+01:43:51 Carte : piscinistes et pergolas — 3 sans site noté et joignables
+01:43:53     note trop basse (< 50) : 3
+01:43:53   0 notés 50/100 ou plus
+01:43:53 10 candidats
+01:43:53 Commerce : Hauton Jonathy (?)
+01:43:53       DuckDuckGo : bloqué (202)
+01:43:57       Mojeek : HTTP Error 403: Forbidden
+01:43:58   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:43:59     modèles groq : meta-llama/llama-prompt-guard-2-22m, qwen/qwen3.8-27b, openai/gpt-oss-120b, openai/gpt-oss-20b, allam-2-7b, meta-llama/llama-prompt-guard-2-86m, openai/gpt-oss-safeguard-20b, canopylabs/orpheus-arabic-saudi, whisper-large-v3, canopylabs/orpheus-v1-english, whisper-large-v3-turbo
+01:44:12   photos : 4 (Unsplash)
+01:44:19   prêt : https://oscarcousin-max.github.io/orbe-usine/hauton-jonathy/
+01:44:19 Commerce : Victor Astier (Saint-Brice-Courcelles)
+01:44:19       DuckDuckGo : bloqué (202)
+01:44:23       Mojeek : HTTP Error 403: Forbidden
+01:44:25   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:44:40   photos : 4 (Unsplash)
+01:44:47   prêt : https://oscarcousin-max.github.io/orbe-usine/victor-astier/
+01:44:47 Commerce : Arkéa (?)
+01:44:50   écarté : Site trouvé : https://www.cm-arkea.com/arkea/banque/assurances/j_6/fr/accueil
+01:44:50 Commerce : Helleu (?)
+01:45:07       DuckDuckGo : bloqué (202)
+01:45:11       Mojeek : HTTP Error 403: Forbidden
+01:45:12   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:45:22   photos : 4 (Unsplash)
+01:45:29   prêt : https://oscarcousin-max.github.io/orbe-usine/helleu/
+01:45:29 Commerce : Campi (?)
+01:45:31   écarté : Site trouvé : https://www.campi-numis.org/
+01:45:31 Commerce : Quénot (?)
+01:45:35   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:45:54   photos : 4 (Unsplash)
+01:46:01   prêt : https://oscarcousin-max.github.io/orbe-usine/quenot/
+01:46:01 Commerce : Fismes Plomberie Chauffage (Fismes)
+01:46:16   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:46:25   photos : 4 (Unsplash)
+01:46:32   prêt : https://oscarcousin-max.github.io/orbe-usine/fismes-plomberie-chauffage/
+01:46:32 Commerce : Arden Echafaudage (?)
+01:46:34   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:46:42   photos : 4 (Unsplash)
+01:46:49   prêt : https://oscarcousin-max.github.io/orbe-usine/arden-echafaudage/
+01:46:49 Commerce : Reims Champagne Électricité (Fresne-lès-Reims)
+01:47:18   vérifié : Vérifié sur Bing : aucun site à son nom (seulement reims-tourisme, wikipedia). — fabrication du site…
+01:47:27   photos : 4 (Unsplash)
+01:47:34   prêt : https://oscarcousin-max.github.io/orbe-usine/reims-champagne-electricite/
+01:47:34 Commerce : AP2I (?)
+01:47:36   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+01:47:43   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : sous_titre
+01:47:43   photos : 4 (Unsplash)
+01:47:50   prêt : https://oscarcousin-max.github.io/orbe-usine/ap2i/
+01:47:50 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 8 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
+01:47:50 Écartés car déjà un site : 2 · fermés : 0 · non vérifiables : 0
+01:47:50 Terminé : 8 site(s) prêt(s).
