@@ -1,6 +1,54 @@
 {
  "items": [
   {
+   "id": "agent-20261224-jyc-tp",
+   "nom": "Jyc TP",
+   "type": "charpentiers, couvreurs et maçons",
+   "quartier": "",
+   "adresse": "5 Rue Mangefer",
+   "canal": "SMS",
+   "contact": "+33 6 15 64 76 12",
+   "telephone": "06 15 64 76 12",
+   "verif": "sans_site",
+   "preuve": "Tél. 06 15 64 76 12 · Vérifié sur Bing : aucun site à son nom.",
+   "preuve_url": "https://www.google.com/search?q=Jyc%20TP",
+   "objet": "",
+   "message": "Bonjour Jean-Yves Moine,\nJ’ai créé une page dédiée à Jyc TP (adresse 5 Rue Mangefer) qui capte chaque appel manqué et propose devis en un clic.\nVous pouvez la mettre en ligne avec vos photos ici : https://oscarcousin-max.github.io/orbe-usine/jyc-tp/\nRépondez « non merci » si ça ne vous convient – Oscar · ORBE, studio digital",
+   "site_url": "https://oscarcousin-max.github.io/orbe-usine/jyc-tp/",
+   "par": "modèle v2-atelier/encre/cadre · openai/gpt-oss-120b",
+   "cree_le": "2026-12-24T02:54:16Z",
+   "note": 77,
+   "pourquoi": "charpentiers · portable du patron · 1 ou 2 salariés · installée depuis 2005",
+   "gerant": "Jean-Yves Moine",
+   "siren": "481257830",
+   "creation": "2005-04-01",
+   "departement": "11"
+  },
+  {
+   "id": "agent-20261224-breviandes-isolation-menuiserie",
+   "nom": "Bréviandes Isolation Menuiserie",
+   "type": "peintres, plaquistes, carreleurs et menuisiers alu",
+   "quartier": "",
+   "adresse": "",
+   "canal": "SMS",
+   "contact": "+33 6 88 35 01 50",
+   "telephone": "06 88 35 01 50",
+   "verif": "sans_site",
+   "preuve": "Tél. 06 88 35 01 50 · Vérifié sur Bing : aucun site à son nom.",
+   "preuve_url": "https://www.google.com/search?q=Br%C3%A9viandes%20Isolation%20Menuiserie",
+   "objet": "",
+   "message": "Bonjour Jean-Mael Ben-Itah,\nJ’ai créé une page à votre nom pour capter les appels manqués – chaque appel perdu peut être un chantier qui part.\nVous pouvez la voir ici : https://oscarcousin-max.github.io/orbe-usine/breviandes-isolation-menuiserie/ et y ajouter vos propres photos ; un simple « non merci » suffit si ce n’est pas pour vous.\nOscar · ORBE, studio digital",
+   "site_url": "https://oscarcousin-max.github.io/orbe-usine/breviandes-isolation-menuiserie/",
+   "par": "modèle v2-atelier/vert_rose/plein · qwen/qwen3.8-27b",
+   "cree_le": "2026-12-24T02:54:44Z",
+   "note": 77,
+   "pourquoi": "peintres · portable du patron · 3 à 5 salariés · créée en 2017",
+   "gerant": "Jean-Mael Ben-Itah (Ben-Itah)",
+   "siren": "828873299",
+   "creation": "2017-03-21",
+   "departement": "10"
+  },
+  {
    "id": "agent-20261223-fenetres-baristores",
    "nom": "Fenêtres Baristores",
    "type": "poseurs de sols, parqueteurs et menuisiers",
@@ -10358,67 +10406,7 @@
    "note": null,
    "pourquoi": "Tournée Bordeaux du 18/11 · 4,8 ★ (34 avis), aucun site",
    "gerant": ""
-  },
-  {
-   "id": "agent-20261117-tricolore-energies",
-   "source": "commande",
-   "nom": "Tricolore Energies",
-   "type": "plombiers, électriciens et chauffagistes",
-   "quartier": "Talence",
-   "adresse": "",
-   "canal": "SMS",
-   "contact": "06 63 09 22 97",
-   "telephone": "06 63 09 22 97",
-   "verif": "commande",
-   "preuve": "Tél. 06 63 09 22 97 · Prospect du QG (Bordeaux et agglomération), choisi pour la tournée du 18 novembre",
-   "preuve_url": "https://www.google.com/search?q=Tricolore%20Energies%20Talence",
-   "objet": "",
-   "message": "Bonjour,\n\nJe suis Oscar, du studio ORBE à Bordeaux. J'ai pris l'initiative de préparer 1 propositions de site pour Tricolore Energies, à voir ici : https://oscarcousin-max.github.io/orbe-usine/tricolore-energies/\nSi l'une vous plaît, je la mets en ligne à votre nom, avec vos propres photos. Sinon, un simple « non merci » suffit, je ne vous relancerai pas.\n\nOscar · ORBE, studio digital",
-   "site_url": "https://oscarcousin-max.github.io/orbe-usine/tricolore-energies/",
-   "maquettes": [
-    {
-     "url": "https://oscarcousin-max.github.io/orbe-usine/tricolore-energies/1/",
-     "theme": "encre",
-     "mise": "cadre",
-     "par": "modèle v2-atelier/encre/cadre · openai/gpt-oss-120b"
-    }
-   ],
-   "par": "commande client · 1 maquettes",
-   "cree_le": "2026-11-17T19:40:02Z",
-   "note": null,
-   "pourquoi": "Tournée Bordeaux du 18/11 · 5 ★ (28 avis), aucun site",
-   "gerant": ""
-  },
-  {
-   "id": "agent-20261117-l-c-plomberie-33",
-   "source": "commande",
-   "nom": "L.C Plomberie 33",
-   "type": "plombiers, électriciens et chauffagistes",
-   "quartier": "Bordeaux Bastide",
-   "adresse": "",
-   "canal": "SMS",
-   "contact": "06 86 45 75 92",
-   "telephone": "06 86 45 75 92",
-   "verif": "commande",
-   "preuve": "Tél. 06 86 45 75 92 · Prospect du QG (Bordeaux et agglomération), choisi pour la tournée du 18 novembre",
-   "preuve_url": "https://www.google.com/search?q=L.C%20Plomberie%2033%20Bordeaux%20Bastide",
-   "objet": "",
-   "message": "Bonjour,\n\nJe suis Oscar, du studio ORBE à Bordeaux. J'ai pris l'initiative de préparer 1 propositions de site pour L.C Plomberie 33, à voir ici : https://oscarcousin-max.github.io/orbe-usine/l-c-plomberie-33/\nSi l'une vous plaît, je la mets en ligne à votre nom, avec vos propres photos. Sinon, un simple « non merci » suffit, je ne vous relancerai pas.\n\nOscar · ORBE, studio digital",
-   "site_url": "https://oscarcousin-max.github.io/orbe-usine/l-c-plomberie-33/",
-   "maquettes": [
-    {
-     "url": "https://oscarcousin-max.github.io/orbe-usine/l-c-plomberie-33/1/",
-     "theme": "encre",
-     "mise": "cadre",
-     "par": "modèle v2-atelier/encre/cadre · openai/gpt-oss-120b"
-    }
-   ],
-   "par": "commande client · 1 maquettes",
-   "cree_le": "2026-11-17T19:40:13Z",
-   "note": null,
-   "pourquoi": "Tournée Bordeaux du 18/11 · 5 ★ (28 avis), aucun site",
-   "gerant": ""
   }
  ],
- "maj": "2026-12-23T02:49:13Z"
+ "maj": "2026-12-24T02:54:44Z"
 }
