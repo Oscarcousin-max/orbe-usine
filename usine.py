@@ -615,6 +615,9 @@ def secteur_de(c):
     return None
 
 
+RANG_STYLE = {}
+
+
 def fabriquer_client(c, noms):
     """Commande d'Oscar : plusieurs maquettes DIFFÉRENTES pour un commerce qu'il a choisi lui-même (pas de vérification)."""
     nom = str(c["nom"]).strip()
@@ -635,9 +638,12 @@ def fabriquer_client(c, noms):
     maquettes = []
     # 25 déc. 2026 : une commande d'une seule maquette prenait toujours le 1er style et la 1re mise en page, d'où des sites
     # tous pareils. On tourne maintenant sur les 9 combinaisons, d'un commerce au suivant.
-    depart = len(noms) if n == 1 else 0
+    depart = 0
+    if n == 1:  # chaque famille a son propre tour : deux fleuristes du même passage n'ont jamais le même style
+        RANG_STYLE[fam] = RANG_STYLE.get(fam, len(noms) + int(time.time() // 86400)) + 1
+        depart = RANG_STYLE[fam]
     for i in range(n):
-        th, mi = themes[(depart + i) % len(themes)], mises[(depart // 3 + i) % len(mises)]
+        th, mi = themes[(depart + i) % len(themes)], mises[(depart + depart // 3 + i) % len(mises)]
         try:
             html, modele = fabriquer_site({"secteur": secteur}, faits, theme=th, mise=mi,
                                           recherches=c.get("photos"), cle_photos="%s-%d" % (nom, i + 1))
