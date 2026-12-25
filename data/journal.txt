@@ -1,38 +1,41 @@
-22:13:50 Demande : 0 site(s)
-22:13:50 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-22:13:50 Commande client : L'Orchidée — 1 maquettes (fleuristes créateurs)
-22:13:50     modèles groq : meta-llama/llama-prompt-guard-2-22m, canopylabs/orpheus-arabic-saudi, qwen/qwen3.8-27b, openai/gpt-oss-safeguard-20b, whisper-large-v3-turbo, openai/gpt-oss-20b, openai/gpt-oss-120b, whisper-large-v3, allam-2-7b, canopylabs/orpheus-v1-english, meta-llama/llama-prompt-guard-2-86m
-22:14:04   photos : 4 (Unsplash)
-22:14:04   maquette 1 prête (modèle v2-fleur/poudre/cadre · openai/gpt-oss-120b)
-22:14:04   page de choix : https://oscarcousin-max.github.io/orbe-usine/l-orchidee-2/
-22:14:04 Commande client : Geekon — 1 maquettes (librairies, boutiques cadeaux, créateurs)
-22:14:12   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : o1_d
-22:14:18   photos : 4 (Unsplash)
-22:14:18   maquette 1 prête (modèle v2-atelier/terracotta/cadre · openai/gpt-oss-120b)
-22:14:18   page de choix : https://oscarcousin-max.github.io/orbe-usine/geekon-2/
-22:14:18 Commande client : Merci Pompon — 1 maquettes (fleuristes créateurs)
-22:14:26   photos : 4 (Unsplash)
-22:14:26   maquette 1 prête (modèle v2-fleur/poudre/cadre · openai/gpt-oss-120b)
-22:14:26   page de choix : https://oscarcousin-max.github.io/orbe-usine/merci-pompon-2/
-22:14:26 Commande client : L'Univers Essentiel — 1 maquettes (librairies, boutiques cadeaux, créateurs)
-22:14:40   photos : 4 (Unsplash)
-22:14:40   maquette 1 prête (modèle v2-atelier/terracotta/cadre · openai/gpt-oss-120b)
-22:14:40   page de choix : https://oscarcousin-max.github.io/orbe-usine/l-univers-essentiel-2/
-22:14:40 Commande client : OG Surfshop — 1 maquettes (boutiques de mode et maroquinerie)
-22:14:54   photos : 4 (Unsplash)
-22:14:54   maquette 1 prête (modèle v2-bijou/nuit_argent/cadre · openai/gpt-oss-120b)
-22:14:54   page de choix : https://oscarcousin-max.github.io/orbe-usine/og-surfshop-2/
-22:14:54 Commande client : Fleurs De Bastide — 1 maquettes (fleuristes créateurs)
-22:15:04   photos : 4 (Unsplash)
-22:15:04   maquette 1 prête (modèle v2-fleur/poudre/cadre · openai/gpt-oss-120b)
-22:15:04   page de choix : https://oscarcousin-max.github.io/orbe-usine/fleurs-de-bastide-2/
-22:15:04 Commande client : Autres Châteaux — 1 maquettes (caves à vin et bars à vin)
-22:15:18   photos : 4 (Unsplash)
-22:15:18   maquette 1 prête (modèle v2-domaine/cuivre/cadre · openai/gpt-oss-120b)
-22:15:18   page de choix : https://oscarcousin-max.github.io/orbe-usine/autres-chateaux-2/
-22:15:18 Commande client : Les Fleurs de Capeyron — 1 maquettes (fleuristes créateurs)
-22:15:18     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
-22:15:25   photos : 4 (Unsplash)
-22:15:25   maquette 1 prête (modèle v2-fleur/poudre/cadre · qwen/qwen3.8-27b)
-22:15:25   page de choix : https://oscarcousin-max.github.io/orbe-usine/les-fleurs-de-capeyron-3/
-22:15:25 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
+22:19:48 Demande : 0 site(s)
+22:19:48 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+22:19:48 Commande client : L'Orchidée — 1 maquettes (fleuristes créateurs)
+22:19:48     modèles groq : qwen/qwen3.8-27b, whisper-large-v3, canopylabs/orpheus-arabic-saudi, canopylabs/orpheus-v1-english, openai/gpt-oss-20b, openai/gpt-oss-safeguard-20b, openai/gpt-oss-120b, meta-llama/llama-prompt-guard-2-22m, meta-llama/llama-prompt-guard-2-86m, whisper-large-v3-turbo, allam-2-7b
+22:19:57   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : citation
+22:20:02   photos : 4 (Unsplash)
+22:20:02   maquette 1 prête (modèle v2-fleur/botanique/plein · openai/gpt-oss-120b)
+22:20:02   page de choix : https://oscarcousin-max.github.io/orbe-usine/l-orchidee-3/
+22:20:02 Commande client : Geekon — 1 maquettes (librairies, boutiques cadeaux, créateurs)
+22:20:11   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : o1_d
+22:20:16   photos : 4 (Unsplash)
+22:20:16   maquette 1 prête (modèle v2-atelier/encre/plein · openai/gpt-oss-120b)
+22:20:16   page de choix : https://oscarcousin-max.github.io/orbe-usine/geekon-3/
+22:20:16 Commande client : Merci Pompon — 1 maquettes (fleuristes créateurs)
+22:20:24   photos : 4 (Unsplash)
+22:20:24   maquette 1 prête (modèle v2-fleur/poudre/cadre · openai/gpt-oss-120b)
+22:20:24   page de choix : https://oscarcousin-max.github.io/orbe-usine/merci-pompon-3/
+22:20:24 Commande client : L'Univers Essentiel — 1 maquettes (librairies, boutiques cadeaux, créateurs)
+22:20:38   photos : 4 (Unsplash)
+22:20:38   maquette 1 prête (modèle v2-atelier/terracotta/cadre · openai/gpt-oss-120b)
+22:20:38   page de choix : https://oscarcousin-max.github.io/orbe-usine/l-univers-essentiel-3/
+22:20:38 Commande client : OG Surfshop — 1 maquettes (boutiques de mode et maroquinerie)
+22:20:42     groq/openai/gpt-oss-120b : réponse vide
+22:20:54   photos : 4 (Unsplash)
+22:20:54   maquette 1 prête (modèle v2-bijou/noir_or/plein · qwen/qwen3.8-27b)
+22:20:54   page de choix : https://oscarcousin-max.github.io/orbe-usine/og-surfshop-3/
+22:20:54 Commande client : Fleurs De Bastide — 1 maquettes (fleuristes créateurs)
+22:20:54     groq/openai/gpt-oss-120b : 429 {"error":{"message":"Rate limit reached for model `openai/gpt-oss-120b` in organizatio
+22:21:02   photos : 4 (Unsplash)
+22:21:02   maquette 1 prête (modèle v2-fleur/vif/split · qwen/qwen3.8-27b)
+22:21:02   page de choix : https://oscarcousin-max.github.io/orbe-usine/fleurs-de-bastide-3/
+22:21:02 Commande client : Autres Châteaux — 1 maquettes (caves à vin et bars à vin)
+22:21:11   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_d
+22:21:19   photos : 4 (Unsplash, Wikimedia Commons)
+22:21:19   maquette 1 prête (modèle v2-domaine/bordeaux/plein · openai/gpt-oss-120b)
+22:21:19   page de choix : https://oscarcousin-max.github.io/orbe-usine/autres-chateaux-3/
+22:21:19 Commande client : Les Fleurs de Capeyron — 1 maquettes (fleuristes créateurs)
+22:21:27   photos : 4 (Unsplash)
+22:21:27   maquette 1 prête (modèle v2-fleur/botanique/cadre · openai/gpt-oss-120b)
+22:21:27   page de choix : https://oscarcousin-max.github.io/orbe-usine/les-fleurs-de-capeyron-4/
+22:21:27 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
