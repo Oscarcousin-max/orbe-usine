@@ -1020,6 +1020,8 @@ def donnees(secteur, faits, textes, photos):
     txt.update({k: v for k, v in (textes or {}).items() if k in LIMITES})
     nav = dict(var.get("nav") or FAMILLES[fam]["nav"])
     adresse = str(faits.get("adresse") or "").strip()
+    if adresse and ville and norm(ville) not in norm(adresse):
+        adresse += ", " + ville
     maps = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(adresse or (nom + " " + ville).strip())
     tel = str(faits.get("telephone") or "").strip()
     num = re.sub(r"[^\d+]", "", tel)

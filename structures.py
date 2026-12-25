@@ -88,7 +88,7 @@ def _corps_nom(D, large, mini, maxi):
 def affiche(D):
     css = """.w{padding:0 4vw}header{display:flex;flex-wrap:wrap;gap:6px 28px;padding:20px 4vw;font-weight:600}header a{text-decoration:none}header a:hover,header a[aria-current]{text-decoration:underline;text-underline-offset:5px;text-decoration-thickness:2px}header .t{margin-left:auto}
 h1,h2,.geant{font-stretch:125%;font-weight:800;letter-spacing:-.035em;line-height:.88;text-transform:uppercase}
-h1{font-size:{NOM};padding:2vh 4vw 0;overflow-wrap:anywhere}.grande{height:72vh;margin-top:-.06em}
+h1{font-size:{NOM};padding:2vh 4vw 0;overflow-wrap:anywhere;line-height:1.02}.page h1,.liste h2,.deux h2{line-height:1}.grande{height:72vh;margin-top:-.06em}
 .dit{font-size:clamp(28px,4.6vw,76px);line-height:1.04;letter-spacing:-.03em;font-weight:600;padding:11vh 4vw;max-width:20ch;max-width:min(92vw,24ch)}
 .liste{border-top:3px solid var(--encre)}.liste li{display:grid;grid-template-columns:1.2fr 1fr;gap:20px 5vw;padding:32px 4vw;border-bottom:3px solid var(--encre);align-items:end}.liste h2{font-size:clamp(30px,5.4vw,92px)}
 .deux{display:grid;grid-template-columns:5fr 7fr;min-height:70vh}.deux>div:first-child{background:var(--bloc);color:var(--surbloc);padding:8vh 4vw;display:flex;flex-direction:column;justify-content:space-between;gap:40px;font-size:20px}
