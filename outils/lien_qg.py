@@ -68,6 +68,16 @@ def joli(s):
     return "".join(out).strip()
 
 
+def metier_clair(p):
+    """Le métier Sirene regroupe plusieurs commerces (« fleuriste et animalerie ») : on garde celui que dit le nom."""
+    n = simple(p["nom"])
+    if "fleuriste" in simple(p["secteur"]):
+        return "animalerie" if re.search(r"anim|chien|chat|aqua", n) else "fleuriste, bouquets et plantes"
+    if "surf" in n:
+        return "boutique de surf"
+    return p["secteur"]
+
+
 def simple(s):
     s = unicodedata.normalize("NFD", html.unescape(str(s or "")).lower().replace("œ", "oe"))
     return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if unicodedata.category(c) != "Mn")).strip()
@@ -108,7 +118,7 @@ def commandes(n, refaire=False):
             continue
         cherche = simple(p["secteur"] + " " + p["nom"])
         clients.append({"nom": p["nom"], "ville": joli(p.get("ville")), "adresse": joli(p.get("adresse")), "photos": next((l for m, l in PHOTOS if re.search(m, cherche)), None), "telephone": p.get("telephone") or "",
-                        "secteur": s, "specialites": p["secteur"], "maquettes": 1, "note": "Contact du QG"})
+                        "secteur": s, "specialites": metier_clair(p), "maquettes": 1, "note": "Contact du QG"})
         suivi.append({"id": p["id"], "nom": p["nom"], "telephone": p.get("telephone") or "", "secteur": s})
     fichier.write_text(json.dumps({"nombre": 0, "clients": clients}, ensure_ascii=False), "utf-8")
     SUIVI.write_text(json.dumps(suivi, ensure_ascii=False), "utf-8")
@@ -131,6 +141,10 @@ def controler(page, p):
         d.append("presque pas de photos")
     if re.search(r"lorem ipsum|undefined|\{\{|\bNone\b", re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S | re.I)):
         d.append("texte cassé")
+    if "fleur" in p["secteur"] and re.search(r"\banima|compagnons", visible):
+        d.append("parle d'animaux chez un fleuriste")
+    if re.search(r"producteurs locaux|fait maison|labellis|depuis (19|20)\d\d|\d+ ans d experience", visible):
+        d.append("fait inventé")
     return d
 
 
@@ -143,18 +157,20 @@ def livrer():
     for x in liste:  # les plus récentes sont en tête
         if x.get("source") == "commande":
             par_nom.setdefault(simple(x.get("nom")), x.get("site_url", ""))
-    envoi, pretes = [], 0
+    envoi, rejets = [], {}
     for p in json.loads(SUIVI.read_text("utf-8")):
         url = par_nom.get(simple(p["nom"]), "")
         page = DOCS / url.replace(BASE_SITE, "").strip("/") / "index.html" if url else None
         if not page or not page.exists():
             continue
         d = controler(page, p)
-        pretes += not d
-        envoi.append({"id": p["id"], "url": url, "note": "À refaire : " + ", ".join(d) if d else "Prête"})
+        if d:  # pas livrée : le contact reste sans maquette et l'usine réessaie au passage suivant
+            rejets[", ".join(d)] = rejets.get(", ".join(d), 0) + 1
+            continue
+        envoi.append({"id": p["id"], "url": url, "note": "Prête"})
     if envoi:
         appeler("maquettes", envoi)
-    print("Maquettes livrées au QG : %d, dont %d prêtes" % (len(envoi), pretes))
+    print("Maquettes livrées au QG : %d prêtes, %d refusées %s" % (len(envoi), sum(rejets.values()), rejets or ""))
 
 
 def contacts(n):
