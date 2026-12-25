@@ -78,7 +78,7 @@ def commandes(n):
         clients.append({"nom": p["nom"], "ville": p.get("ville") or "", "adresse": p.get("adresse") or "", "telephone": p.get("telephone") or "",
                         "secteur": s, "specialites": p["secteur"], "maquettes": 1, "note": "Contact du QG"})
         suivi.append({"id": p["id"], "nom": p["nom"], "telephone": p.get("telephone") or "", "secteur": s})
-    fichier.write_text(json.dumps({"nombre": 4, "clients": clients}, ensure_ascii=False), "utf-8")
+    fichier.write_text(json.dumps({"nombre": 0, "clients": clients}, ensure_ascii=False), "utf-8")
     SUIVI.write_text(json.dumps(suivi, ensure_ascii=False), "utf-8")
     print("Commandes du QG : %d maquettes" % len(clients))
 
