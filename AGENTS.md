@@ -24,3 +24,8 @@ ORBE crée des sites pour des commerces. L'usine cherche des commerces sans site
 - `docs/usine.json` et `docs/chasseur.json` ne sont plus dans le dépôt : ces listes vivent dans la base privée Supabase (table `usine_listes`). Les workflows les lisent et les renvoient avec `outils/liste_privee.py`.
 - Modifier `usine.py`, `rendu.py`, `photos.py`, `verif.py`, `icones3d.py` ou `templates/` relance l'usine et refait les sites récents. Mettre `[skip ci]` dans le message du commit pour l'éviter.
 - `docs/` contient les sites en ligne : ne pas renommer ni supprimer un dossier, les liens déjà envoyés cesseraient de marcher.
+
+## Lien avec le QG (25/12/2026)
+- Le QG est l'appli https://qg-orbe.vercel.app (comptes d'Oscar et Marin). Les contacts restent dans Supabase, jamais ici.
+- `outils/lien_qg.py` : la nuit, l'usine prend les contacts les mieux notés du QG, fabrique leur maquette, la contrôle, puis la livre au QG. Une maquette refusée est refaite au passage suivant.
+- `.github/workflows/contacts.yml` : chaque nuit, écarte les nouvelles entreprises qui ont déjà un site. Sans IA payante.

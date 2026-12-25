@@ -100,5 +100,5 @@ jobs:
         run: |
           N=$(grep -c "prêt :" data/journal.txt 2>/dev/null || echo 0)
           [ "$N" -gt 0 ] || exit 0
-          curl -s -H "Title: Usine ORBE" -H "Tags: factory" -H "Click: https://claude.ai/artifact/D1EneUSahN9ogJ4byk5v7v" \
+          curl -s -H "Title: Usine ORBE" -H "Tags: factory" -H "Click: https://qg-orbe.vercel.app/#maquettes" \
             -d "$N nouvelle(s) maquette(s) prête(s) dans le QG." https://ntfy.sh/orbe-qg-eaf6c83c20eb || true
