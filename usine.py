@@ -633,8 +633,11 @@ def fabriquer_client(c, noms):
     base = slug_libre(nom)
     (DOCS / base).mkdir(parents=True, exist_ok=True)
     maquettes = []
+    # 25 déc. 2026 : une commande d'une seule maquette prenait toujours le 1er style et la 1re mise en page, d'où des sites
+    # tous pareils. On tourne maintenant sur les 9 combinaisons, d'un commerce au suivant.
+    depart = len(noms) if n == 1 else 0
     for i in range(n):
-        th, mi = themes[i % len(themes)], mises[i % len(mises)]
+        th, mi = themes[(depart + i) % len(themes)], mises[(depart // 3 + i) % len(mises)]
         try:
             html, modele = fabriquer_site({"secteur": secteur}, faits, theme=th, mise=mi,
                                           recherches=c.get("photos"), cle_photos="%s-%d" % (nom, i + 1))

@@ -16,6 +16,9 @@ on:
       - ".github/workflows/usine.yml"
   workflow_dispatch:
     inputs:
+      refaire_qg:
+        description: "1 = refaire les maquettes du QG pas encore présentées"
+        default: "0"
       nombre:
         description: "Combien de sites ?"
         default: "20"
@@ -52,7 +55,7 @@ jobs:
         continue-on-error: true
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
-        run: python3 outils/lien_qg.py commandes 8
+        run: python3 outils/lien_qg.py commandes 8 ${{ github.event.inputs.refaire_qg == '1' && 'refaire' || '' }}
       - name: Fabriquer les sites
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}

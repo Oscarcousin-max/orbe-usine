@@ -36,6 +36,37 @@ SECTEURS = {
     "spa et bien-être": "spas, massages et bien-être", "céramiste": "artisans d'art",
 }
 
+# Photos : des gestes et des produits, jamais des devantures (on y lit l'enseigne d'un autre commerce).
+PHOTOS = [
+    (r"fleur", ["flower bouquet", "florist arranging flowers", "fresh flowers", "peonies bouquet", "wedding flowers"]),
+    (r"jeu|jouet", ["board game table", "playing cards hands", "miniature figurines", "wooden toys", "dice game"]),
+    (r"parfum|beaute|institut|esthe", ["perfume bottle", "skincare products", "facial treatment", "cosmetics flat lay", "soap bars"]),
+    (r"ongle", ["manicure hands", "nail polish", "nail salon hands", "nail art"]),
+    (r"surf|sport", ["surfboard beach", "surfer wave", "surf wax board", "ocean waves"]),
+    (r"mode|friperie|couture|maroquin", ["clothes rack", "folded sweaters", "leather bag", "fabric texture", "fashion details"]),
+    (r"bijou", ["gold ring", "necklace detail", "jewelry hands", "earrings"]),
+    (r"cavis|vin", ["wine bottles", "wine tasting glass", "red wine pouring", "wine cork"]),
+    (r"boulang", ["bakery bread", "croissants", "sourdough", "baker hands dough"]),
+    (r"boucher", ["raw steak board", "butcher hands", "charcuterie board"]),
+    (r"cordonn", ["shoemaker hands", "leather shoes repair", "shoe polish brush", "leather craft tools"]),
+    (r"toilett", ["dog grooming", "groomed dog", "dog bath grooming salon"]),
+    (r"auto ecole", ["driving steering wheel", "car road trip", "car keys hand", "city driving"]),
+    (r"primeur", ["fresh vegetables", "fruits market", "tomatoes crate"]),
+    (r"epicerie|bouche", ["olive oil bottle", "cheese board", "spices jars", "jam jars"]),
+    (r"pressing", ["ironing shirt", "clean shirts hangers", "folded laundry"]),
+]
+
+
+def joli(s):
+    """« 5 RUE EDMOND FAULAT » → « 5 rue Edmond Faulat », « Ambares-Et-Lagrave » → « Ambares-et-Lagrave »."""
+    petits = {"rue", "avenue", "cours", "place", "allee", "allée", "boulevard", "route", "chemin", "quai", "impasse", "de", "du", "des", "la", "le", "les", "et", "sur", "en", "l", "d"}
+    s = str(s or "")
+    if s.isupper():
+        s = s.lower()
+    mots = re.split(r"([\s\-'’]+)", s)
+    out = [m.lower() if i and m.lower() in petits else m[:1].upper() + m[1:] for i, m in enumerate(mots)]
+    return "".join(out).strip()
+
 
 def simple(s):
     s = unicodedata.normalize("NFD", html.unescape(str(s or "")).lower().replace("œ", "oe"))
@@ -60,12 +91,12 @@ def appeler(quoi, corps=None, n=None):
         time.sleep(5 * (essai + 1))
 
 
-def commandes(n):
+def commandes(n, refaire=False):
     fichier = DATA / "commande.json"
     if fichier.exists():
         print("Une commande attend déjà : le QG passe son tour.")
         return
-    voulus = appeler("maquettes", n=n)
+    voulus = appeler("refaire" if refaire else "maquettes", n=n)
     if not voulus:
         print("Tous les bons contacts du QG ont déjà leur maquette.")
         return
@@ -75,7 +106,8 @@ def commandes(n):
         s = SECTEURS.get(str(p["secteur"]).lower()) or usine.secteur_de({"secteur": p["secteur"], "nom": p["nom"]})
         if not s:
             continue
-        clients.append({"nom": p["nom"], "ville": p.get("ville") or "", "adresse": p.get("adresse") or "", "telephone": p.get("telephone") or "",
+        cherche = simple(p["secteur"] + " " + p["nom"])
+        clients.append({"nom": p["nom"], "ville": joli(p.get("ville")), "adresse": joli(p.get("adresse")), "photos": next((l for m, l in PHOTOS if re.search(m, cherche)), None), "telephone": p.get("telephone") or "",
                         "secteur": s, "specialites": p["secteur"], "maquettes": 1, "note": "Contact du QG"})
         suivi.append({"id": p["id"], "nom": p["nom"], "telephone": p.get("telephone") or "", "secteur": s})
     fichier.write_text(json.dumps({"nombre": 0, "clients": clients}, ensure_ascii=False), "utf-8")
@@ -156,4 +188,4 @@ def contacts(n):
 
 if __name__ == "__main__":
     a = sys.argv[1:]
-    {"commandes": lambda: commandes(int(a[1])), "livrer": livrer, "contacts": lambda: contacts(int(a[1]))}[a[0]]()
+    {"commandes": lambda: commandes(int(a[1]), "refaire" in a), "livrer": livrer, "contacts": lambda: contacts(int(a[1]))}[a[0]]()

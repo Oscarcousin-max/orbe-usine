@@ -248,7 +248,8 @@ def photos_pour(secteur, cle, n=4, journal=None, recherches=None):
         reserve = _reserve(req)
         if not reserve:
             continue
-        pioche = reserve[:]
+        # Wikimedia montre souvent la vitrine d'une vraie boutique, avec son enseigne : seulement s'il n'y a rien d'autre.
+        pioche = [p for p in reserve if not p["source"].startswith("Wikimedia")] or reserve[:]
         hasard.shuffle(pioche)
         for p in pioche:
             if p["src"] in vues:
