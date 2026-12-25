@@ -1,0 +1,25 @@
+# Règles de l'usine ORBE (pour Claude Code, Codex et toute autre IA)
+
+ORBE crée des sites pour des commerces. L'usine cherche des commerces sans site, fabrique une maquette et prépare un message.
+
+## Qui fait quoi
+- **Claude Code** construit et modifie le code et les modèles de sites.
+- **Codex (ChatGPT)** relit les changements de Claude Code et propose des corrections, sans réécrire tout le projet.
+- **Qwen (IA locale, LM Studio)** relit les textes : `python3 outils/relecture_qwen.py`. Son rapport est un avis, à vérifier avant toute correction.
+- **Oscar** décide. Rien n'est envoyé, publié ou poussé sur GitHub sans son accord.
+
+## Qui on vise
+- Hôtels, chambres d'hôtes, déco, mode, bijoux, fleuristes, opticiens, domaines, studios, garages. Toujours varier. Liste : `cible.py`.
+- Jamais : artisans du bâtiment, coiffeurs, restaurants.
+- Vérifier que le commerce est ouvert et n'a pas de site avant de dire qu'il n'en a pas.
+
+## Les maquettes
+- Chaque site est très différent des autres : mise en page, police et couleurs. Deux maquettes qui se ressemblent sont invendables.
+- On reconnaît le commerce tout de suite : photos, grande image à l'arrivée, plusieurs pages (`site_v3.py`).
+- Style sobre et classe. Pas de dégradés lumineux, de globes ni de néon.
+- Rien d'inventé : ni date, ni chiffre, ni avis, ni prix.
+
+## Attention
+- **Ce dépôt est public** : ne jamais y ajouter de clé, de mot de passe, ni de nouvelle liste de prospects (mails, téléphones).
+- Modifier `usine.py`, `rendu.py`, `photos.py`, `verif.py`, `icones3d.py` ou `templates/` relance l'usine et refait les sites récents. Mettre `[skip ci]` dans le message du commit pour l'éviter.
+- `docs/` contient les sites en ligne : ne pas renommer ni supprimer un dossier, les liens déjà envoyés cesseraient de marcher.

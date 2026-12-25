@@ -1,20 +1,16 @@
-"""Le profil du BON client ORBE (recentrage du 15 novembre 2026).
+"""Le profil du BON client ORBE (recentrage du 25 décembre 2026).
 
-Constat : sur 100 appels, personne d'intéressé. La carte OpenStreetMap donne des commerces
-« sans site », mais beaucoup n'en ont simplement pas besoin (fermes, gîtes, médecins, mairies…)
-ou ne peuvent pas payer. On garde donc la carte pour trouver les numéros, puis on vérifie chaque
-entreprise dans l'annuaire officiel gratuit (recherche-entreprises.api.gouv.fr) et on lui donne
-une NOTE sur 100. Seules les meilleures deviennent des maquettes.
+Les artisans du bâtiment décrochent peu : ils ne sont plus recherchés. On vise des métiers variés,
+où l'on répond au téléphone et où un site sert vraiment (réservation, visite, vitrine).
+La carte OpenStreetMap donne les commerces « sans site », l'annuaire officiel gratuit
+(recherche-entreprises.api.gouv.fr) vérifie chaque entreprise et on lui donne une NOTE sur 100.
+Seules les meilleures deviennent des maquettes.
 
-Qui on appelle :
-  - un artisan à GROS CHANTIERS (un client lui rapporte de 1 000 à 30 000 €) ;
-  - qui a de 1 à 19 salariés (il a du travail, de quoi payer, et c'est le patron qui décide),
-    ou qui vient de se lancer (créé il y a moins de 3 ans : il a besoin d'être trouvé) ;
-  - joignable sur un PORTABLE (c'est le patron qui décroche, souvent sur le chantier :
-    il rate des appels, c'est exactement ce que nos automatisations rattrapent) ;
-  - partout en France métropolitaine.
-Qui on n'appelle plus : associations, collectivités, sociétés civiles, professions de santé,
-entreprises fermées ou de 20 salariés et plus, numéros étrangers ou surtaxés.
+Qui on appelle : hôtels, chambres d'hôtes, déco, mode, bijoux, fleuristes, opticiens, domaines, studios,
+garages… de 0 à 19 salariés, ou qui viennent de se lancer, partout en France métropolitaine.
+Qui on n'appelle pas : bâtiment (menuisiers, charpentiers, plombiers, paysagistes…), coiffeurs, restaurants,
+associations, collectivités, sociétés civiles, santé, grandes enseignes, entreprises fermées
+ou de 20 salariés et plus, numéros étrangers ou surtaxés.
 """
 import json
 import re
@@ -27,26 +23,30 @@ from datetime import date
 API = "https://recherche-entreprises.api.gouv.fr/search"
 SEUIL = 50  # note minimale pour fabriquer une maquette
 
-# Métiers, du plus rentable au moins rentable. Le nom (1re colonne) doit exister dans rendu.SECTEURS
-# ou rendu.ALIAS_SECTEURS : c'est lui qui choisit le modèle de site.
-# 3e colonne : points « valeur du chantier » (sur 30).
+# Métiers visés. Le nom (1re colonne) doit exister dans rendu.SECTEURS ou rendu.ALIAS_SECTEURS :
+# c'est lui qui choisit le modèle de site. Les 3 premiers sont cherchés à chaque passage, les autres tournent.
+# 3e colonne : points « intérêt du métier » (sur 30).
 METIERS = [
-    ("cuisinistes et salles de bain", '["shop"~"^(kitchen|bathroom_furnishing)$"]', 30),
-    ("poseurs de sols, parqueteurs et menuisiers", '["craft"~"^(floorer|parquet_layer|carpenter|joiner|window_construction)$"]|["shop"~"^(flooring|doors|windows)$"]', 28),
-    ("charpentiers, couvreurs et maçons", '["craft"~"^(carpenter|roofer|builder|stonemason|scaffolder)$"]', 28),
-    ("plombiers, électriciens et chauffagistes", '["craft"~"^(plumber|electrician|hvac|heating_engineer)$"]', 26),
-    ("piscinistes et pergolas", '["shop"="swimming_pool"]|["craft"="swimming_pool_construction"]', 26),
-    ("peintres, plaquistes, carreleurs et menuisiers alu", '["craft"~"^(painter|plasterer|tiler|insulation|window_construction|glaziery)$"]', 22),
-    ("paysagistes et créateurs de jardins", '["craft"~"^(gardener|landscaper)$"]|["office"="landscape_architect"]', 22),
-    ("ébénistes et artisans du bois", '["craft"~"^(cabinet_maker|upholsterer|sawmill|blacksmith|metal_construction)$"]', 20),
-    ("serruriers et vitriers", '["craft"~"^(locksmith|key_cutter)$"]|["shop"="locksmith"]', 18),
-    ("garages et carrosseries indépendants", '["shop"~"^(car_repair|tyres)$"]|["craft"="car_repair"]', 14),
-    ("réparateurs de téléphone et informatique", '["shop"~"^(mobile_phone|computer)$"]|["craft"="electronics_repair"]', 10),
+    ("hôtels de charme", '["tourism"="hotel"]', 30),
+    ("chambres d'hôtes et gîtes de charme", '["tourism"~"^(guest_house|chalet)$"]', 28),
+    ("décorateurs, antiquaires, galeries", '["shop"~"^(interior_decoration|antiques|art|furniture|frame)$"]', 28),
+    ("boutiques de mode et maroquinerie", '["shop"~"^(boutique|clothes|bag|shoes|leather)$"]', 24),
+    ("domaines viticoles et châteaux familiaux", '["craft"="winery"]', 26),
+    ("bijoutiers, joailliers, horlogers", '["shop"~"^(jewelry|watches)$"]', 24),
+    ("architectes, paysagistes, designers", '["office"~"^(architect|interior_designer|designer)$"]', 26),
+    ("fleuristes créateurs", '["shop"="florist"]', 22),
+    ("studios de yoga, pilates et coachs sportifs", '["leisure"~"^(fitness_centre|dance)$"]|["sport"~"^(yoga|pilates|dance)$"]', 24),
+    ("librairies, boutiques cadeaux, créateurs", '["shop"~"^(books|gift|stationery|craft|art_supplies|music|toys)$"]', 22),
+    ("opticiens et créateurs de lunettes", '["shop"="optician"]', 22),
+    ("garages et carrosseries indépendants", '["shop"~"^(car_repair|tyres)$"]|["craft"="car_repair"]', 20),
+    ("réparateurs de téléphone et informatique", '["shop"~"^(mobile_phone|computer)$"]|["craft"="electronics_repair"]', 16),
 ]
 POINTS_METIER = {m: p for m, _, p in METIERS}
 
-# Codes NAF (activité officielle) qui confirment un métier du bâtiment / de l'artisanat visé.
-NAF_BONS = ("41.20", "43.", "16.23", "31.0", "33.12", "71.11", "81.30", "95.1", "45.20", "47.52", "47.59", "47.42", "25.1", "02.40")
+# Codes NAF (activité officielle) qui confirment un métier visé.
+NAF_BONS = ("55.", "47.", "11.02", "01.21", "45.20", "71.11", "74.10", "85.51", "93.1", "95.")
+# Activités du bâtiment : jamais retenues, même si la carte les range dans un autre métier.
+NAF_EXCLUS = ("41.", "43.", "16.23", "81.30", "96.02", "56.1")
 # Natures juridiques à écarter : associations (92xx), collectivités et public (7xxx), SCI et sociétés civiles (65xx).
 NATURE_EXCLUE = ("92", "7", "65", "84")
 # Mots qui trahissent un prospect à ne pas appeler.
@@ -55,7 +55,9 @@ MOTS_EXCLUS = re.compile(
     r"docteur|dr|cabinet medical|kine|kinesitherapie|kinesitherapeute|osteo|osteopathe|infirmier|infirmiere|pharmacie|clinique|hopital|ehpad|"
     r"eglise|paroisse|syndicat|chambre des metiers|pole emploi|france travail|leroy merlin|castorama|"
     r"brico|point p|cedeo|gedimat|weldom|mr bricolage|lapeyre|schmidt|mobalpa|cuisinella|ixina|"
-    r"darty|boulanger|orange|sfr|bouygues|free|norauto|speedy|midas|feu vert|euromaster|point s)\b")
+    r"darty|boulanger|orange|sfr|bouygues|free|norauto|speedy|midas|feu vert|euromaster|point s|ibis|novotel|mercure|kyriad|campanile|premiere classe|b b hotel|formule 1|"
+    r"optic 2000|krys|afflelou|grandoptical|atol|basic fit|fitness park|l orange bleue|keepcool|"
+    r"kiabi|zara|celio|jules|gemo|chaussea|gifi|maisons du monde|cultura|fnac|histoire d or|interflora)\b")
 
 # Tranches d'effectif de l'annuaire → (points sur 25, texte lisible). None = à écarter.
 TRANCHES = {
@@ -191,6 +193,8 @@ def noter(fiche, annuaire, aujourd_hui=None):
         note += pts
         raisons.append(txt)
         naf = str(annuaire.get("activite_principale") or "")
+        if naf.startswith(NAF_EXCLUS):
+            return 0, ["écarté : bâtiment, coiffure ou restaurant"]
         if naf.startswith(NAF_BONS):
             note += 5
         try:

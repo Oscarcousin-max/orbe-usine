@@ -138,7 +138,7 @@ RANG_CANAL = {"Email": 0, "Instagram": 1, "SMS": 2, "Facebook": 3, "Téléphone"
 # Overpass refuse les faux navigateurs : il veut qu'un outil se présente comme tel.
 UA_OSM = "OrbeUsine/1.0 (https://github.com/%s; societe.orbe@gmail.com)" % DEPOT
 
-CONSIGNE_MSG = """Tu écris pour Oscar, du studio digital ORBE à Bordeaux, le message à un artisan pour qui il a préparé une page. Vouvoiement, chaleureux, pas vendeur. Si la fiche donne un « gerant », commence par « Bonjour » suivi de son prénom et nom. Email : 5 à 8 lignes ; SMS, Instagram ou Facebook : 4 lignes maximum. Angle (15 nov. 2026) : un artisan sur un chantier rate des appels, et chaque appel raté est un chantier qui part chez un autre ; Oscar lui a préparé une page à son nom qui rattrape ces clients (bouton d'appel, demande de devis, et un SMS automatique quand il ne peut pas décrocher). Contenu : un détail VRAI tiré de la fiche qui montre qu'Oscar connaît l'entreprise ; la page est à voir ici : {LIEN} (écris exactement {LIEN}) ; il peut le mettre en ligne à son nom, avec ses propres photos, s'il lui plaît ; il peut simplement répondre « non merci » et ne sera pas relancé. Signature : « Oscar · ORBE, studio digital » (pour un email, ajoute « societe.orbe@gmail.com · 06 72 61 66 09 »). Pas de prix. Réponds uniquement en JSON : {"objet": "objet court et personnel pour un email, sinon vide", "message": "le message"}"""
+CONSIGNE_MSG = """Tu écris pour Oscar, du studio digital ORBE à Bordeaux, le message à un commerçant ou un dirigeant pour qui il a préparé une page. Vouvoiement, chaleureux, pas vendeur. Si la fiche donne un « gerant », commence par « Bonjour » suivi de son prénom et nom. Email : 5 à 8 lignes ; SMS, Instagram ou Facebook : 4 lignes maximum. Angle (25 déc. 2026) : on ne trouve pas de site au nom de l'entreprise sur internet, alors que ses clients la cherchent là avant d'appeler ou de venir ; Oscar lui a préparé une page à son nom pour qu'il voie ce que ça donnerait. Adapte la phrase au métier (réservation pour un hôtel, visite pour une boutique, rendez-vous pour un studio ou un garage), sans inventer de chiffre ni parler de chantier. Contenu : un détail VRAI tiré de la fiche qui montre qu'Oscar connaît l'entreprise ; la page est à voir ici : {LIEN} (écris exactement {LIEN}) ; il peut le mettre en ligne à son nom, avec ses propres photos, s'il lui plaît ; il peut simplement répondre « non merci » et ne sera pas relancé. Signature : « Oscar · ORBE, studio digital » (pour un email, ajoute « contact@orbe33.com · 06 72 61 66 09 »). Pas de prix. Réponds uniquement en JSON : {"objet": "objet court et personnel pour un email, sinon vide", "message": "le message"}"""
 
 
 class ErreurIA(Exception):
@@ -647,7 +647,7 @@ def fabriquer_client(c, noms):
 
 import cible  # 15 nov. 2026 : le profil du bon client et la note sur 100
 
-# 15 nov. 2026 : on remplace les secteurs par les métiers à gros chantiers de cible.py, dans toute la France.
+# On remplace les secteurs par les métiers visés dans cible.py (25 déc. 2026 : plus d'artisans du bâtiment), dans toute la France.
 SECTEURS = [(m, f) for m, f, _ in cible.METIERS]
 NICHES_TEST = []
 
