@@ -1,4 +1,4 @@
-name: Nouvelles entreprises (Gironde)
+name: Nouvelles entreprises (Nouvelle-Aquitaine)
 # 25/12/2026 : chaque mois, lit le fichier officiel Sirene et range les entreprises qui viennent de se créer
 # dans la base privée. Les coordonnées sont ensuite cherchées par la tâche planifiée de Claude.
 on:
@@ -8,7 +8,7 @@ on:
     inputs:
       jours:
         description: "Créées depuis combien de jours ?"
-        default: "45"
+        default: "60"
 permissions:
   contents: read
   id-token: write
@@ -29,5 +29,5 @@ jobs:
           ls -la *.parquet
       - name: Trier et ranger
         env:
-          JOURS: ${{ github.event.inputs.jours || '45' }}
+          JOURS: ${{ github.event.inputs.jours || '60' }}
         run: python outils/nouvelles_entreprises.py
