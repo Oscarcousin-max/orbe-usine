@@ -12,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write   # signature GitHub pour la base privée (outils/liste_privee.py)
 
 concurrency:
   group: usine
@@ -26,6 +27,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Reprendre la liste privée
+        id: liste
+        run: python3 outils/liste_privee.py lire usine
       - name: Fabriquer les sites v3
         env:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
@@ -34,6 +38,9 @@ jobs:
           mkdir -p data
           set -o pipefail
           python site_v3.py 2>&1 | tee data/journal-v3.txt
+      - name: Ranger la liste dans la base privée
+        if: always() && steps.liste.outcome == 'success'
+        run: python3 outils/liste_privee.py ecrire usine
       - name: Mettre en ligne
         if: always()
         run: |

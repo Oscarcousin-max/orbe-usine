@@ -68,7 +68,7 @@ Toute modification des modèles (`templates/`, `rendu.py`, `usine.py`) relance a
 ## Où sont les sites ?
 
 Chaque site est en ligne à l'adresse `https://oscarcousin-max.github.io/orbe-usine/nom-du-commerce/`.
-La liste complète est dans `docs/usine.json`, et le journal du dernier passage dans `data/journal.txt`.
+La liste complète est dans la base privée Supabase (table `usine_listes`), et le journal du dernier passage dans `data/journal.txt`.
 
 ## Régler le rythme et la zone
 
@@ -118,7 +118,7 @@ Une deuxième chaîne, dans le même dépôt, avec les mêmes IA gratuites. Chaq
 Chaque prospect a une note sur 100 ; on garde les 20 meilleurs au-dessus de 40.
 
 **Où regarder le matin :** `data/prospection/rapport_prospection.md` (le rapport lisible, avec tous les messages),
-`data/prospection/prospects_du_jour.xlsx` (le tableau), et `docs/chasseur.json` (la liste pour le QG).
+`data/prospection/prospects_du_jour.xlsx` (le tableau), et la base privée Supabase (la liste pour le QG).
 L'envoi n'est pas fait ici : la tâche planifiée « Envoyeur ORBE » envoie 20 e-mails par jour (10 vers 9 h, 10 vers 14 h),
 espacés de quelques minutes, puis une seule relance 3 jours plus tard.
 

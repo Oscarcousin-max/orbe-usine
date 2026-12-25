@@ -24,6 +24,7 @@ on:
 
 permissions:
   contents: write
+  id-token: write   # signature GitHub pour la base privée (outils/liste_privee.py)
 
 concurrency:
   group: chasseur
@@ -40,6 +41,9 @@ jobs:
           python-version: "3.12"
       - name: Bibliothèque Excel
         run: pip install openpyxl==3.1.5
+      - name: Reprendre la liste privée
+        id: liste
+        run: python3 outils/liste_privee.py lire chasseur
       - name: Chercher, trier, auditer, écrire
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -57,6 +61,9 @@ jobs:
           mkdir -p data
           set -o pipefail
           python chasseur.py 2>&1 | tee data/journal-chasseur.txt
+      - name: Ranger la liste dans la base privée
+        if: always() && steps.liste.outcome == 'success'
+        run: python3 outils/liste_privee.py ecrire chasseur
       - name: Mettre en ligne
         if: always()
         run: |
@@ -64,7 +71,7 @@ jobs:
           git config user.email "chasseur-orbe@users.noreply.github.com"
           # Chaque chemin est ajouté seul : avant, un seul dossier absent (ex. docs/audits)
           # faisait échouer tout le « git add » et rien n'était enregistré.
-          for p in docs/audits docs/chasseur.json data/prospection data/prospects_historique.csv data/annonces-manuelles.txt data/journal-chasseur.txt; do
+          for p in docs/audits data/prospection data/prospects_historique.csv data/annonces-manuelles.txt data/journal-chasseur.txt; do
             if [ -e "$p" ]; then git add -A "$p"; fi
           done
           git commit -m "Chasseur : prospects du $(date +%F)" || exit 0

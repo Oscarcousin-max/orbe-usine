@@ -1,4 +1,7 @@
 __pycache__/
+# Listes de prospects : base privée Supabase, jamais dans ce dépôt public.
+docs/usine.json
+docs/chasseur.json
 graphify-out/*
 !graphify-out/graph.json
 !graphify-out/GRAPH_REPORT.md

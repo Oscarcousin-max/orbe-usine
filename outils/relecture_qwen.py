@@ -108,6 +108,8 @@ def main():
     lignes = ["# Relecture des maquettes du %s" % date.today().strftime("%d/%m/%Y"),
               "", "Faite par %s. À vérifier avant de corriger : une petite IA se trompe parfois." % nom_modele, ""]
     faites = 0
+    if not (DOCS / "usine.json").exists():
+        sys.exit("La liste des prospects est maintenant privée (base Supabase). La relecture reprendra avec le nouveau QG.")
     for f in json.loads((DOCS / "usine.json").read_text("utf-8")).get("items", []):
         if faites >= nombre:
             break

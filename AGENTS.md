@@ -21,5 +21,6 @@ ORBE crée des sites pour des commerces. L'usine cherche des commerces sans site
 
 ## Attention
 - **Ce dépôt est public** : ne jamais y ajouter de clé, de mot de passe, ni de nouvelle liste de prospects (mails, téléphones). Les anciens fichiers de prospects sont dans le dépôt privé `orbe-prospects`.
+- `docs/usine.json` et `docs/chasseur.json` ne sont plus dans le dépôt : ces listes vivent dans la base privée Supabase (table `usine_listes`). Les workflows les lisent et les renvoient avec `outils/liste_privee.py`.
 - Modifier `usine.py`, `rendu.py`, `photos.py`, `verif.py`, `icones3d.py` ou `templates/` relance l'usine et refait les sites récents. Mettre `[skip ci]` dans le message du commit pour l'éviter.
 - `docs/` contient les sites en ligne : ne pas renommer ni supprimer un dossier, les liens déjà envoyés cesseraient de marcher.
