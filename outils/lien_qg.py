@@ -101,19 +101,43 @@ def appeler(quoi, corps=None, n=None):
         time.sleep(5 * (essai + 1))
 
 
+def secteur(p):
+    import usine
+    return SECTEURS.get(str(p["secteur"]).lower()) or usine.secteur_de({"secteur": p["secteur"], "nom": p["nom"]})
+
+
+def dernieres():
+    """La maquette commandée la plus récente de chaque commerce (les plus récentes sont en tête de la liste)."""
+    d = {}
+    for x in json.loads((DOCS / "usine.json").read_text("utf-8")).get("items", []):
+        if x.get("source") == "commande":
+            d.setdefault(simple(x.get("nom")), x.get("site_url", ""))
+    return d
+
+
+def page_de(url):
+    return DOCS / url.replace(BASE_SITE, "").strip("/") / "index.html" if url else None
+
+
+def ratee(p):
+    page = page_de(dernieres().get(simple(p["nom"]), ""))
+    return bool(page and page.exists() and controler(page, dict(p, secteur=secteur(p) or "", telephone=p.get("telephone") or "")))
+
+
 def commandes(n, refaire=False):
     fichier = DATA / "commande.json"
     if fichier.exists():
         print("Une commande attend déjà : le QG passe son tour.")
         return
     voulus = appeler("refaire" if refaire else "maquettes", n=n)
+    if not refaire and len(voulus) < n:  # la place restante sert à réparer : dernière maquette refusée au contrôle
+        voulus += [p for p in appeler("refaire", n=60) if ratee(p)][:n - len(voulus)]
     if not voulus:
         print("Tous les bons contacts du QG ont déjà leur maquette.")
         return
-    import usine
     clients, suivi = [], []
     for p in voulus:
-        s = SECTEURS.get(str(p["secteur"]).lower()) or usine.secteur_de({"secteur": p["secteur"], "nom": p["nom"]})
+        s = secteur(p)
         if not s:
             continue
         cherche = simple(p["secteur"] + " " + p["nom"])
@@ -152,15 +176,11 @@ def livrer():
     if not SUIVI.exists():
         print("Pas de commande du QG à livrer.")
         return
-    liste = json.loads((DOCS / "usine.json").read_text("utf-8")).get("items", [])
-    par_nom = {}
-    for x in liste:  # les plus récentes sont en tête
-        if x.get("source") == "commande":
-            par_nom.setdefault(simple(x.get("nom")), x.get("site_url", ""))
+    par_nom = dernieres()
     envoi, rejets = [], {}
     for p in json.loads(SUIVI.read_text("utf-8")):
         url = par_nom.get(simple(p["nom"]), "")
-        page = DOCS / url.replace(BASE_SITE, "").strip("/") / "index.html" if url else None
+        page = page_de(url)
         if not page or not page.exists():
             continue
         d = controler(page, p)
