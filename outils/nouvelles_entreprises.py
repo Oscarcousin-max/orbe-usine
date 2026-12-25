@@ -1,0 +1,104 @@
+"""Trouve les entreprises qui viennent de se créer (Gironde) et les range dans la base privée d'ORBE.
+
+Source : fichiers officiels Sirene de l'INSEE (data.gouv.fr, Licence Ouverte), publiés le 1er de chaque mois.
+- Les entreprises en « diffusion partielle » sont retirées : la loi interdit de s'en servir pour prospecter.
+- L'adresse d'un entrepreneur individuel n'est pas gardée (c'est souvent son domicile).
+- Ce dépôt est public, ses journaux aussi : ce script n'affiche que des nombres, jamais un nom.
+"""
+import json
+import os
+import sys
+import time
+import urllib.error
+import urllib.request
+from collections import Counter
+
+import duckdb
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from liste_privee import jeton
+
+ADRESSE = "https://lzdtmdpyizcmgbvckexy.supabase.co/functions/v1/nouvelles-entreprises"
+DEPT = os.environ.get("DEPT", "33")
+JOURS = int(os.environ.get("JOURS", "45"))
+
+# Codes NAF 2008 visés : (début du code, métier, priorité). Jamais : bâtiment, coiffure, restaurants.
+METIERS = [
+    ("55.10", "hôtel", 3), ("55.20", "chambres d'hôtes et gîtes", 3),
+    ("47.71", "boutique de mode", 3), ("47.72", "chaussures et maroquinerie", 3), ("47.77", "bijouterie", 3),
+    ("47.76", "fleuriste et animalerie", 3), ("47.59", "déco et maison", 3), ("47.78", "boutique spécialisée", 3),
+    ("47.75", "parfumerie et beauté", 3), ("47.61", "librairie", 3), ("47.65", "jeux et jouets", 3), ("47.64", "sport", 3),
+    ("47.79", "friperie et occasion", 3), ("47.2", "commerce de bouche", 2), ("47.4", "téléphonie et informatique", 2),
+    ("45.20", "garage", 2), ("45.11", "vente de voitures", 2), ("93.13", "salle de sport", 3), ("96.04", "spa et bien-être", 3),
+    ("85.51", "coach sportif, yoga, pilates", 3), ("85.53", "auto-école", 3), ("85.52", "école de musique ou d'art", 2),
+    ("74.20", "photographe", 2), ("74.10", "designer et décorateur", 2), ("71.11", "architecte", 2),
+    ("75.00", "vétérinaire", 2), ("68.31", "agence immobilière", 2), ("79.1", "agence de voyage", 2),
+    ("93.29", "loisirs", 2), ("95.2", "réparation", 2), ("77.", "location", 1), ("88.91", "crèche", 2),
+    ("32.12", "bijoutier créateur", 3), ("23.41", "céramiste", 3), ("13.", "créateur textile", 2), ("14.", "créateur de vêtements", 2),
+]
+
+
+def metier(naf):
+    return next(((m, p) for d, m, p in METIERS if naf.startswith(d)), None)
+
+
+def envoyer(lot):
+    for essai in range(4):
+        try:
+            req = urllib.request.Request(ADRESSE, data=json.dumps(lot, ensure_ascii=False).encode(), method="PUT",
+                                         headers={"Authorization": "Bearer " + jeton(), "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or essai == 3:
+                sys.exit("Base privée : refus %s" % e.code)
+        except (urllib.error.URLError, OSError) as e:
+            if essai == 3:
+                sys.exit("Base privée injoignable : %s" % e)
+        time.sleep(5 * (essai + 1))
+
+
+def main():
+    db = duckdb.connect()
+    etab, ul = "read_parquet('etablissements.parquet')", "read_parquet('unites.parquet')"
+    colonnes = {r[0] for r in db.execute("describe select * from " + etab).fetchall()}
+    nomen = db.execute("select nomenclatureActivitePrincipaleEtablissement n, count(*) c from %s where dateCreationEtablissement > '2026-01-01' group by 1 order by 2 desc limit 1" % etab).fetchone()[0]
+    print("Nomenclature :", nomen, "· colonnes NAF 2025 :", any("NAF25" in c for c in colonnes))
+    if nomen != "NAFRev2":
+        sys.exit("Les codes sont passés en NAF 2025 : mettre à jour la liste METIERS avant de continuer.")
+    fin = db.execute("select max(try_cast(dateCreationEtablissement as date)) from %s where try_cast(dateCreationEtablissement as date) <= current_date" % etab).fetchone()[0]
+    print("Dernière création du fichier :", fin)
+    base = """from {e} e join {u} u using (siren)
+      where e.codeCommuneEtablissement like '{d}%' and e.etablissementSiege and e.etatAdministratifEtablissement = 'A'
+        and try_cast(u.dateCreationUniteLegale as date) > date '{fin}' - {j} and try_cast(u.dateCreationUniteLegale as date) <= date '{fin}'""".format(e=etab, u=ul, d=DEPT, fin=fin, j=JOURS)
+    total, partielles = db.execute("select count(*), count(*) filter (where e.statutDiffusionEtablissement <> 'O' or u.statutDiffusionUniteLegale <> 'O') " + base).fetchone()
+    print("Créations en %d jours : %d, soit %.0f par jour ; %d refusent la prospection" % (JOURS, total, total / JOURS, partielles))
+    lignes = db.execute("""select e.siret, e.activitePrincipaleEtablissement, cast(u.categorieJuridiqueUniteLegale as varchar),
+        coalesce(nullif(e.enseigne1Etablissement,''), nullif(e.denominationUsuelleEtablissement,''), nullif(u.denominationUsuelle1UniteLegale,''), nullif(u.denominationUniteLegale,''),
+                 trim(concat_ws(' ', u.prenomUsuelUniteLegale, coalesce(u.nomUsageUniteLegale, u.nomUniteLegale)))),
+        (coalesce(e.enseigne1Etablissement, e.denominationUsuelleEtablissement, u.denominationUsuelle1UniteLegale, u.denominationUniteLegale) is not null),
+        e.libelleCommuneEtablissement, cast(e.codePostalEtablissement as varchar),
+        trim(concat_ws(' ', e.numeroVoieEtablissement, e.typeVoieEtablissement, e.libelleVoieEtablissement)),
+        cast(try_cast(u.dateCreationUniteLegale as date) as varchar) """ + base +
+        " and e.statutDiffusionEtablissement = 'O' and u.statutDiffusionUniteLegale = 'O'").fetchall()
+    garde, compte = [], Counter()
+    for siret, naf, cj, nom, enseigne, commune, cp, adresse, cree in lignes:
+        m = metier(naf or "")
+        if not m or not nom or (cj or "")[:2] in ("92", "65") or (cj or "")[:1] in ("7", "8"):
+            continue
+        ei = cj == "1000"
+        # Un vrai nom commercial se retrouve sur internet ; un simple nom de personne beaucoup moins.
+        prio = m[1] + (1 if enseigne else 0)
+        garde.append({"siret": siret, "nom": nom.strip(), "forme": "entreprise individuelle" if ei else "société", "naf": naf, "metier": m[0],
+                      "priorite": prio, "commune": commune, "cp": cp, "adresse": None if ei else adresse, "date_creation": cree})
+        compte[m[0]] += 1
+    print("Dans nos métiers : %d (dont %d avec un nom commercial)" % (len(garde), sum(1 for g in garde if g["priorite"] > (metier(g["naf"])[1]))))
+    print(", ".join("%s %d" % c for c in compte.most_common()))
+    nouvelles = 0
+    for i in range(0, len(garde), 500):
+        nouvelles += envoyer(garde[i:i + 500])["nouvelles"]
+    print("Ajoutées dans la base privée : %d" % nouvelles)
+
+
+if __name__ == "__main__":
+    main()
