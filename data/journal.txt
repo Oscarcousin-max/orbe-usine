@@ -1,107 +1,164 @@
-02:37:44 Demande : 20 site(s)
-02:37:44 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-02:37:44 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
-02:37:44 Départements : 33, 56, 57, 58, 59
-02:38:35 Carte : cuisinistes et salles de bain — 6 sans site noté et joignables
-02:38:35     note trop basse (< 50) : 1
-02:38:37     note trop basse (< 50) : 2
-02:38:38     note trop basse (< 50) : 1
-02:38:38     écarté : 20 salariés ou plus : 1
-02:38:39     note trop basse (< 50) : 1
-02:38:39   0 notés 50/100 ou plus
-02:38:39     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-02:39:28     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:39:36     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:39:45     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-02:41:36 Carte : poseurs de sols, parqueteurs et menuisiers — 21 sans site noté et joignables
-02:41:37     écarté : 20 salariés ou plus : 1
-02:41:42     note trop basse (< 50) : 3
-02:41:42     écarté : entreprise fermée : 2
-02:41:42     écarté : 20 à 49 salariés : 1
-02:41:42     note trop basse (< 50) : 1
-02:41:43     note trop basse (< 50) : 1
-02:41:49     note trop basse (< 50) : 4
-02:41:49     écarté : entreprise fermée : 2
-02:41:49     écarté : 20 à 49 salariés : 1
-02:41:49     écarté : pas de numéro français joignable : 1
-02:41:49   4 notés 50/100 ou plus
-02:42:33 Carte : charpentiers, couvreurs et maçons — 31 sans site noté et joignables
-02:42:37     note trop basse (< 50) : 2
-02:42:37     écarté : 20 à 49 salariés : 2
-02:42:37     écarté : entreprise fermée : 1
-02:42:37     écarté : 20 salariés ou plus : 1
-02:42:44     note trop basse (< 50) : 4
-02:42:44     écarté : entreprise fermée : 3
-02:42:44     écarté : 20 à 49 salariés : 1
-02:42:44     écarté : association, organisme public ou société civile : 1
-02:42:46     écarté : entreprise fermée : 2
-02:42:46     note trop basse (< 50) : 2
-02:42:51     note trop basse (< 50) : 3
-02:42:51     écarté : entreprise fermée : 2
-02:42:51     écarté : pas de numéro français joignable : 1
-02:42:51   6 notés 50/100 ou plus
-02:43:33     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-02:43:41     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:43:49     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:43:58     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-02:44:07 Carte : peintres, plaquistes, carreleurs et menuisiers alu — 13 sans site noté et joignables
-02:44:10     note trop basse (< 50) : 2
-02:44:10     écarté : 20 à 49 salariés : 1
-02:44:10     écarté : entreprise fermée : 1
-02:44:11     note trop basse (< 50) : 1
-02:44:14     note trop basse (< 50) : 4
-02:44:14     écarté : entreprise fermée : 1
-02:44:15     note trop basse (< 50) : 2
-02:44:15   1 notés 50/100 ou plus
-02:44:16     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-02:44:24     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:46:38     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-02:46:47     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:47:28     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:47:37     carte maps.mail.ru : HTTP Error 504: Gateway Time-out  (nouvel essai)
-02:47:46     carte overpass-api.de : HTTP Error 502: Bad Gateway  (nouvel essai)
-02:48:04     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:48:17     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
-02:48:53 Carte : paysagistes et créateurs de jardins — 5 sans site noté et joignables
-02:48:54     note trop basse (< 50) : 1
-02:48:55     note trop basse (< 50) : 1
-02:48:57     note trop basse (< 50) : 1
-02:48:57   2 notés 50/100 ou plus
-02:48:57 13 candidats
-02:48:57 Commerce : Maison Eurêka (?)
-02:48:57   écarté : Site trouvé : https://eureka.fr/
-02:48:57 Commerce : Fenêtres des Pro's (?)
-02:49:01   écarté : Site trouvé : https://www.fenetrespro.com/
-02:49:01 Commerce : RICO Paysage (?)
-02:49:03       DuckDuckGo : bloqué (202)
-02:49:06       Mojeek : HTTP Error 403: Forbidden
-02:49:07   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-02:49:08     modèles groq : meta-llama/llama-prompt-guard-2-86m, canopylabs/orpheus-arabic-saudi, openai/gpt-oss-20b, whisper-large-v3-turbo, allam-2-7b, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-safeguard-20b, whisper-large-v3, canopylabs/orpheus-v1-english, qwen/qwen3.8-27b, openai/gpt-oss-120b
-02:49:22   photos : 4 (Unsplash)
-02:49:29   prêt : https://oscarcousin-max.github.io/orbe-usine/rico-paysage/
-02:49:29 Commerce : Alfonso Bujan Associés (Varennes-Vauzelles)
-02:49:29       DuckDuckGo : bloqué (202)
-02:49:32       Mojeek : HTTP Error 403: Forbidden
-02:49:34   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-02:49:49   photos : 4 (Unsplash)
-02:49:56   prêt : https://oscarcousin-max.github.io/orbe-usine/alfonso-bujan-associes/
-02:49:56 Commerce : Idéal Menuiserie (?)
-02:49:58   écarté : Site trouvé : https://www.ideal.fr/
-02:49:58 Commerce : Bouchard Patrick (Bazuel)
-02:49:59       DuckDuckGo : bloqué (202)
-02:50:02       Mojeek : HTTP Error 403: Forbidden
-02:50:04   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-02:50:12   photos : 4 (Unsplash)
-02:50:19   prêt : https://oscarcousin-max.github.io/orbe-usine/bouchard-patrick/
-02:50:19 Commerce : VLP Menuiserie (?)
-02:50:25   écarté : Site trouvé : https://www.vlp-menuiserie.fr/
-02:50:25 Commerce : Menuiserie Maillard (?)
-02:50:26   écarté : Site trouvé : https://www.maillard.fr/
-02:50:26 Commerce : Conquer & Fils (Riantec)
-02:50:28   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-02:50:38   textes de l'IA indisponibles (pas de JSON) : textes de secours
-02:50:44   photos : 4 (Unsplash)
-02:50:50   prêt : https://oscarcousin-max.github.io/orbe-usine/conquer-fils/
-02:50:50 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 4 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
-02:50:50 Écartés car déjà un site : 5 · fermés : 0 · non vérifiables : 0
-02:50:50 Terminé : 4 site(s) prêt(s).
+21:57:04 Demande : 4 site(s)
+21:57:04 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+21:57:04 Commande client : L'Orchidée — 1 maquettes (fleuristes créateurs)
+21:57:04     modèles groq : canopylabs/orpheus-v1-english, openai/gpt-oss-120b, meta-llama/llama-prompt-guard-2-22m, whisper-large-v3, whisper-large-v3-turbo, allam-2-7b, meta-llama/llama-prompt-guard-2-86m, qwen/qwen3.8-27b, canopylabs/orpheus-arabic-saudi, openai/gpt-oss-safeguard-20b, openai/gpt-oss-20b
+21:57:19   photos : 4 (Unsplash)
+21:57:19   maquette 1 prête (modèle v2-fleur/botanique/cadre · openai/gpt-oss-120b)
+21:57:19   page de choix : https://oscarcousin-max.github.io/orbe-usine/l-orchidee/
+21:57:19 Commande client : Geekon — 1 maquettes (librairies, boutiques cadeaux, créateurs)
+21:57:43   photos : 4 (Unsplash, Wikimedia Commons)
+21:57:43   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+21:57:43   page de choix : https://oscarcousin-max.github.io/orbe-usine/geekon/
+21:57:43 Commande client : Merci Pompon — 1 maquettes (fleuristes créateurs)
+21:57:51   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : esprit_1
+21:57:51   photos : 4 (Unsplash)
+21:57:51   maquette 1 prête (modèle v2-fleur/botanique/cadre · openai/gpt-oss-120b)
+21:57:51   page de choix : https://oscarcousin-max.github.io/orbe-usine/merci-pompon/
+21:57:51 Commande client : L'Univers Essentiel — 1 maquettes (librairies, boutiques cadeaux, créateurs)
+21:58:00   photos : 4 (Unsplash)
+21:58:00   maquette 1 prête (modèle v2-atelier/encre/cadre · openai/gpt-oss-120b)
+21:58:00   page de choix : https://oscarcousin-max.github.io/orbe-usine/l-univers-essentiel/
+21:58:00 Commande client : OG Surfshop — 1 maquettes (boutiques de mode et maroquinerie)
+21:58:13   photos : 4 (Unsplash)
+21:58:13   maquette 1 prête (modèle v2-bijou/noir_or/cadre · openai/gpt-oss-120b)
+21:58:13   page de choix : https://oscarcousin-max.github.io/orbe-usine/og-surfshop/
+21:58:13 Commande client : Fleurs De Bastide — 1 maquettes (fleuristes créateurs)
+21:58:22   photos : 4 (Unsplash)
+21:58:22   maquette 1 prête (modèle v2-fleur/botanique/cadre · openai/gpt-oss-120b)
+21:58:22   page de choix : https://oscarcousin-max.github.io/orbe-usine/fleurs-de-bastide/
+21:58:22 Commande client : Autres Châteaux — 1 maquettes (caves à vin et bars à vin)
+21:58:36   photos : 4 (Unsplash)
+21:58:36   maquette 1 prête (modèle v2-domaine/bordeaux/cadre · openai/gpt-oss-120b)
+21:58:36   page de choix : https://oscarcousin-max.github.io/orbe-usine/autres-chateaux/
+21:58:36 Commande client : Les Fleurs de Capeyron — 1 maquettes (fleuristes créateurs)
+21:58:45   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : citation
+21:58:45   photos : 4 (Unsplash)
+21:58:45   maquette 1 prête (modèle v2-fleur/botanique/cadre · openai/gpt-oss-120b)
+21:58:45   page de choix : https://oscarcousin-max.github.io/orbe-usine/les-fleurs-de-capeyron-2/
+21:58:45 Départements : 33, 92, 93, 94, 95
+21:58:47 Carte : hôtels de charme — 36 sans site noté et joignables
+21:58:56     écarté : bâtiment, coiffure ou restaurant : 3
+21:58:56     note trop basse (< 50) : 3
+21:58:56     écarté : nom d'organisme, de santé ou d'enseigne : 2
+21:58:56     écarté : 20 salariés ou plus : 1
+21:59:03     note trop basse (< 50) : 2
+21:59:03     écarté : nom d'organisme, de santé ou d'enseigne : 1
+21:59:07     écarté : 20 salariés ou plus : 1
+21:59:07     note trop basse (< 50) : 1
+21:59:14     note trop basse (< 50) : 3
+21:59:14     écarté : entreprise fermée : 1
+21:59:14     écarté : bâtiment, coiffure ou restaurant : 1
+21:59:14     écarté : 20 salariés ou plus : 1
+21:59:16     note trop basse (< 50) : 1
+21:59:16   15 notés 50/100 ou plus
+21:59:18 Carte : chambres d'hôtes et gîtes de charme — 9 sans site noté et joignables
+21:59:21     note trop basse (< 50) : 3
+21:59:21     écarté : pas de numéro français joignable : 2
+21:59:22     note trop basse (< 50) : 1
+21:59:23     note trop basse (< 50) : 1
+21:59:23     écarté : association, organisme public ou société civile : 1
+21:59:23   1 notés 50/100 ou plus
+21:59:25     carte overpass-api.de : HTTP Error 429: Too Many Requests  (nouvel essai)
+21:59:41 Carte : décorateurs, antiquaires, galeries — 62 sans site noté et joignables
+21:59:45     écarté : pas de numéro français joignable : 2
+21:59:45     écarté : nom d'organisme, de santé ou d'enseigne : 1
+21:59:45     écarté : entreprise fermée : 1
+22:00:04     note trop basse (< 50) : 8
+22:00:04     écarté : entreprise fermée : 2
+22:00:04     écarté : pas de numéro français joignable : 1
+22:00:04     écarté : 20 salariés ou plus : 1
+22:00:04     écarté : nom d'organisme, de santé ou d'enseigne : 1
+22:00:10     note trop basse (< 50) : 3
+22:00:10     écarté : 20 à 49 salariés : 1
+22:00:10     écarté : entreprise fermée : 1
+22:00:18     note trop basse (< 50) : 3
+22:00:18     écarté : bâtiment, coiffure ou restaurant : 1
+22:00:18     écarté : entreprise fermée : 1
+22:00:18     écarté : association, organisme public ou société civile : 1
+22:00:26     note trop basse (< 50) : 7
+22:00:26     écarté : 20 à 49 salariés : 1
+22:00:26   26 notés 50/100 ou plus
+22:00:28     carte overpass-api.de : HTTP Error 429: Too Many Requests  (nouvel essai)
+22:00:37     carte overpass.kumi.systems : HTTP Error 504: Gateway Timeout  (nouvel essai)
+22:00:45     carte overpass.private.coffee : HTTP Error 504: Gateway Timeout  (nouvel essai)
+22:01:31 Carte : garages et carrosseries indépendants — 146 sans site noté et joignables
+22:01:47     note trop basse (< 50) : 9
+22:01:47     écarté : 20 salariés ou plus : 2
+22:01:47     écarté : entreprise fermée : 1
+22:02:21     note trop basse (< 50) : 22
+22:02:21     écarté : entreprise fermée : 2
+22:02:21     écarté : association, organisme public ou société civile : 1
+22:02:37     note trop basse (< 50) : 14
+22:02:37     écarté : entreprise fermée : 2
+22:02:37     écarté : pas de numéro français joignable : 1
+22:03:03     note trop basse (< 50) : 9
+22:03:03     écarté : entreprise fermée : 4
+22:03:03     écarté : association, organisme public ou société civile : 2
+22:03:27     note trop basse (< 50) : 12
+22:03:27     écarté : entreprise fermée : 4
+22:03:27     écarté : 20 salariés ou plus : 1
+22:03:27     écarté : 20 à 49 salariés : 1
+22:03:27   59 notés 50/100 ou plus
+22:05:42 Carte : réparateurs de téléphone et informatique — 50 sans site noté et joignables
+22:05:47     note trop basse (< 50) : 3
+22:05:47     écarté : nom d'organisme, de santé ou d'enseigne : 2
+22:05:47     écarté : entreprise fermée : 1
+22:05:47     écarté : pas de numéro français joignable : 1
+22:06:03     note trop basse (< 50) : 10
+22:06:03     écarté : entreprise fermée : 4
+22:06:03     écarté : pas de numéro français joignable : 1
+22:06:03     écarté : nom d'organisme, de santé ou d'enseigne : 1
+22:06:08     note trop basse (< 50) : 1
+22:06:12     note trop basse (< 50) : 1
+22:06:17     note trop basse (< 50) : 3
+22:06:17     écarté : pas de numéro français joignable : 1
+22:06:17     écarté : entreprise fermée : 1
+22:06:17     écarté : 20 salariés ou plus : 1
+22:06:17   19 notés 50/100 ou plus
+22:06:17 120 candidats
+22:06:17 Commerce : Noumie Galerie (?)
+22:06:30   écarté : Site trouvé : https://noumiegalerie.com/
+22:06:30 Commerce : Service Auto Rapide (Champigny-sur-Marne)
+22:06:33   écarté : Site trouvé : https://www.serviceautorapide.fr/
+22:06:33 Commerce : Le Petit Relais (?)
+22:06:35   écarté : Site trouvé : https://petitrelais.fr/
+22:06:35 Commerce : Gagny Informatique (?)
+22:06:35       DuckDuckGo : bloqué (202)
+22:06:39       Mojeek : HTTP Error 403: Forbidden
+22:06:40   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+22:06:51   textes de l'IA indisponibles (pas de JSON) : textes de secours
+22:06:59   photos : 4 (Unsplash, Wikimedia Commons)
+22:07:06   prêt : https://oscarcousin-max.github.io/orbe-usine/gagny-informatique/
+22:07:06 Commerce : L'Avant Garde (?)
+22:07:07   écarté : Site trouvé : https://avantgarde.com/
+22:07:07 Commerce : Méduse Toujours (Auvers-sur-Oise)
+22:07:09   écarté : Site trouvé : https://medusetoujours.fr/
+22:07:09 Commerce : CARROSSERIE M.L.C (Montigny-lès-Cormeilles)
+22:07:10   écarté : Site trouvé : https://carrosserie.fr/
+22:07:10 Commerce : Lemon Hotel (?)
+22:07:11   écarté : Site trouvé : https://lemon.fr/
+22:07:11 Commerce : Phone 92 (?)
+22:07:37       DuckDuckGo : bloqué (202)
+22:07:41       Mojeek : HTTP Error 403: Forbidden
+22:07:42   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+22:07:51   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : sous_titre
+22:07:51   photos : 4 (Unsplash)
+22:07:58   prêt : https://oscarcousin-max.github.io/orbe-usine/phone-92/
+22:07:58 Commerce : NewUsed Collection (?)
+22:07:58       DuckDuckGo : bloqué (202)
+22:08:02       Mojeek : HTTP Error 403: Forbidden
+22:08:03   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+22:08:13   textes de l'IA indisponibles (pas de JSON) : textes de secours
+22:08:23   photos : 4 (Unsplash)
+22:08:30   prêt : https://oscarcousin-max.github.io/orbe-usine/newused-collection/
+22:08:30 Commerce : Garage de la Gare (?)
+22:08:32   écarté : Site trouvé : https://garagedelagare.fr/
+22:08:32 Commerce : Grand Hôtel (?)
+22:08:35   écarté : Site trouvé : https://grandhotel.fr/
+22:08:35 Commerce : DPHONE (Aubervilliers)
+22:08:37   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+22:08:50   photos : 4 (Unsplash, Wikimedia Commons)
+22:08:57   prêt : https://oscarcousin-max.github.io/orbe-usine/dphone/
+22:08:57 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 4 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
+22:08:57 Écartés car déjà un site : 9 · fermés : 0 · non vérifiables : 0
+22:08:57 Terminé : 4 site(s) prêt(s).
