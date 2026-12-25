@@ -1,0 +1,159 @@
+"""Relie l'usine au QG, sans aucune IA payante.
+
+  python outils/lien_qg.py commandes 6    → les meilleurs contacts du QG sans maquette deviennent la commande de l'usine
+  python outils/lien_qg.py livrer         → contrôle chaque maquette, puis la range dans le QG (prête, ou à refaire et pourquoi)
+  python outils/lien_qg.py contacts 40    → cherche si les nouvelles entreprises ont un site et un numéro public
+
+À lancer dans GitHub Actions (« id-token: write »). Les journaux sont publics : on n'y écrit que des nombres.
+"""
+import html
+import json
+import re
+import sys
+import time
+import unicodedata
+import urllib.error
+import urllib.request
+from pathlib import Path
+
+ICI = Path(__file__).resolve().parent
+sys.path[:0] = [str(ICI), str(ICI.parent)]
+from liste_privee import jeton
+
+ADRESSE = "https://lzdtmdpyizcmgbvckexy.supabase.co/functions/v1/nouvelles-entreprises"
+DOCS, DATA = ICI.parent / "docs", ICI.parent / "data"
+SUIVI = Path("/tmp/commandes_qg.json")
+BASE_SITE = "https://oscarcousin-max.github.io/orbe-usine/"
+
+# Métier du QG → métier exact de rendu.SECTEURS (les autres passent par usine.secteur_de).
+SECTEURS = {
+    "parfumerie et beauté": "librairies, boutiques cadeaux, créateurs", "fleuriste et animalerie": "fleuristes créateurs",
+    "jeux et jouets": "librairies, boutiques cadeaux, créateurs", "sport": "boutiques de mode et maroquinerie",
+    "salle de sport": "studios de yoga, pilates et coachs sportifs", "auto-école": "services à domicile sur devis",
+    "boutique spécialisée": "librairies, boutiques cadeaux, créateurs", "boutique": "librairies, boutiques cadeaux, créateurs",
+    "commerce de bouche": "pâtissiers, chocolatiers, épiceries fines", "friperie et occasion": "boutiques de mode et maroquinerie",
+    "photographe": "traiteurs et photographes", "réparation": "réparateurs de téléphone et informatique",
+    "spa et bien-être": "spas, massages et bien-être", "céramiste": "artisans d'art",
+}
+
+
+def simple(s):
+    s = unicodedata.normalize("NFD", html.unescape(str(s or "")).lower().replace("œ", "oe"))
+    return re.sub(r"[^a-z0-9]+", " ", "".join(c for c in s if unicodedata.category(c) != "Mn")).strip()
+
+
+def appeler(quoi, corps=None, n=None):
+    url = ADRESSE + "?quoi=" + quoi + ("&n=%d" % n if n else "")
+    data = json.dumps(corps, ensure_ascii=False).encode() if corps is not None else None
+    for essai in range(4):
+        try:
+            req = urllib.request.Request(url, data=data, method="PUT" if data else "GET",
+                                         headers={"Authorization": "Bearer " + jeton(), "Content-Type": "application/json"})
+            with urllib.request.urlopen(req, timeout=90) as r:
+                return json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code < 500 or essai == 3:
+                sys.exit("QG : refus %s" % e.code)
+        except (urllib.error.URLError, OSError) as e:
+            if essai == 3:
+                sys.exit("QG injoignable : %s" % e)
+        time.sleep(5 * (essai + 1))
+
+
+def commandes(n):
+    fichier = DATA / "commande.json"
+    if fichier.exists():
+        print("Une commande attend déjà : le QG passe son tour.")
+        return
+    voulus = appeler("maquettes", n=n)
+    if not voulus:
+        print("Tous les bons contacts du QG ont déjà leur maquette.")
+        return
+    import usine
+    clients, suivi = [], []
+    for p in voulus:
+        s = SECTEURS.get(str(p["secteur"]).lower()) or usine.secteur_de({"secteur": p["secteur"], "nom": p["nom"]})
+        if not s:
+            continue
+        clients.append({"nom": p["nom"], "ville": p.get("ville") or "", "adresse": p.get("adresse") or "", "telephone": p.get("telephone") or "",
+                        "secteur": s, "specialites": p["secteur"], "maquettes": 1, "note": "Contact du QG"})
+        suivi.append({"id": p["id"], "nom": p["nom"], "telephone": p.get("telephone") or "", "secteur": s})
+    fichier.write_text(json.dumps({"nombre": 4, "clients": clients}, ensure_ascii=False), "utf-8")
+    SUIVI.write_text(json.dumps(suivi, ensure_ascii=False), "utf-8")
+    print("Commandes du QG : %d maquettes" % len(clients))
+
+
+def controler(page, p):
+    """Les défauts qui rendent une maquette invendable. Liste vide = prête à présenter."""
+    t = page.read_text("utf-8", "ignore")
+    visible = simple(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S | re.I)))
+    d = []
+    if simple(p["nom"]) not in visible:
+        d.append("nom absent")
+    if "batiment" not in p["secteur"] and re.search(r"plomberie|artisan du batiment|chauffage|electricite et de renovation", visible):
+        d.append("textes de plombier")
+    chiffres = re.sub(r"\D", "", p["telephone"])
+    if chiffres and chiffres not in re.sub(r"\D", "", t):
+        d.append("téléphone absent")
+    if len(re.findall(r"<img\b", t, re.I)) + len(re.findall(r"background(?:-image)?:\s*url", t, re.I)) < 2:
+        d.append("presque pas de photos")
+    if re.search(r"lorem ipsum|undefined|\{\{|\bNone\b", re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S | re.I)):
+        d.append("texte cassé")
+    return d
+
+
+def livrer():
+    if not SUIVI.exists():
+        print("Pas de commande du QG à livrer.")
+        return
+    liste = json.loads((DOCS / "usine.json").read_text("utf-8")).get("items", [])
+    par_nom = {}
+    for x in liste:  # les plus récentes sont en tête
+        if x.get("source") == "commande":
+            par_nom.setdefault(simple(x.get("nom")), x.get("site_url", ""))
+    envoi, pretes = [], 0
+    for p in json.loads(SUIVI.read_text("utf-8")):
+        url = par_nom.get(simple(p["nom"]), "")
+        page = DOCS / url.replace(BASE_SITE, "").strip("/") / "index.html" if url else None
+        if not page or not page.exists():
+            continue
+        d = controler(page, p)
+        pretes += not d
+        envoi.append({"id": p["id"], "url": url, "note": "À refaire : " + ", ".join(d) if d else "Prête"})
+    if envoi:
+        appeler("maquettes", envoi)
+    print("Maquettes livrées au QG : %d, dont %d prêtes" % (len(envoi), pretes))
+
+
+def contacts(n):
+    import verif
+    voulus, envoi, compte = appeler("chercher", n=n), [], {}
+    debut = time.time()
+    for e in voulus:
+        if time.time() - debut > 40 * 60:
+            break
+        try:
+            r = verif.verifier({"nom": e["nom"], "ville": (e.get("commune") or "").title(), "adresse": "%s %s" % (e.get("adresse") or "", e.get("cp") or "")})
+        except Exception:
+            continue
+        if r["statut"] == "inconnu":
+            continue  # les moteurs n'ont pas répondu : on réessaiera demain
+        if r["statut"] == "a_un_site":
+            l = {"statut": "ecarte", "site": r["site"], "constat": "A déjà un site"}
+        elif r["statut"] == "ferme":
+            l = {"statut": "ecarte", "constat": "Fermé"}
+        elif r["telephone"]:
+            l = {"statut": "a_verifier", "telephone": r["telephone"], "constat": "Aucun site trouvé. Numéro vu dans les résultats de recherche, à confirmer."}
+        else:
+            l = {"statut": "introuvable", "constat": "Aucun site ni numéro trouvé"}
+        compte[l["statut"]] = compte.get(l["statut"], 0) + 1
+        envoi.append(dict(l, siret=e["siret"]))
+        time.sleep(4)
+    if envoi:
+        appeler("trouve", envoi)
+    print("Cherchées : %d · %s" % (len(envoi), ", ".join("%s %d" % c for c in compte.items()) or "aucun résultat"))
+
+
+if __name__ == "__main__":
+    a = sys.argv[1:]
+    {"commandes": lambda: commandes(int(a[1])), "livrer": livrer, "contacts": lambda: contacts(int(a[1]))}[a[0]]()

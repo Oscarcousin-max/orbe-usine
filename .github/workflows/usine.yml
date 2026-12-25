@@ -46,6 +46,13 @@ jobs:
       - name: Reprendre la liste privée
         id: liste
         run: python3 outils/liste_privee.py lire usine
+      # 25 déc. 2026 : les meilleurs contacts du QG passent en premier (seulement la nuit ou à la main).
+      - name: Commandes du QG
+        if: github.event_name != 'push'
+        continue-on-error: true
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python3 outils/lien_qg.py commandes 8
       - name: Fabriquer les sites
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -62,6 +69,10 @@ jobs:
           mkdir -p data
           set -o pipefail
           python usine.py 2>&1 | tee data/journal.txt
+      - name: Contrôler et livrer au QG
+        if: always() && steps.liste.outcome == 'success'
+        continue-on-error: true
+        run: python3 outils/lien_qg.py livrer
       - name: Ranger la liste dans la base privée
         if: always() && steps.liste.outcome == 'success'
         run: python3 outils/liste_privee.py ecrire usine

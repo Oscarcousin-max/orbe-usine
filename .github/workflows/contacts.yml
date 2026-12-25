@@ -1,0 +1,25 @@
+name: Contacts des nouvelles entreprises
+# 25/12/2026 : chaque jour, cherche si les nouvelles entreprises ont déjà un site et un numéro public. Gratuit, sans Claude.
+on:
+  schedule:
+    - cron: "40 3 * * *"
+  workflow_dispatch:
+    inputs:
+      nombre:
+        description: "Combien d'entreprises ?"
+        default: "40"
+permissions:
+  contents: read
+  id-token: write
+concurrency:
+  group: contacts
+jobs:
+  contacts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python outils/lien_qg.py contacts ${{ github.event.inputs.nombre || '40' }}
