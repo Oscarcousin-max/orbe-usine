@@ -584,10 +584,44 @@ a:focus-visible{outline:2px solid var(--encre);outline-offset:4px}
 </body></html>""" % {"nom": rendu.esc(nom), "ville": (" à " + rendu.esc(ville)) if ville else "", "n": len(maquettes), "cartes": cartes}
 
 
+# Mots qui permettent de retrouver le métier quand la commande ne reprend pas le nom exact de rendu.SECTEURS.
+MOTS_SECTEURS = [
+    (r"fleur", "fleuristes créateurs"), (r"bijou|joaill|horlog", "bijoutiers, joailliers, horlogers"),
+    (r"pilates|yoga|coach|fitness|sport|danse", "studios de yoga, pilates et coachs sportifs"),
+    (r"chambres? d.hote|gite", "chambres d'hôtes et gîtes de charme"), (r"hotel", "hôtels de charme"),
+    (r"toilettage|toiletteur|chien|\bdog\b", "toiletteurs pour chiens"), (r"optic|lunett", "opticiens et créateurs de lunettes"),
+    (r"boulang", "boulangeries et artisans du pain"), (r"patiss|chocolat|epicerie", "pâtissiers, chocolatiers, épiceries fines"),
+    (r"\bcaves?\b|caviste", "caves à vin et bars à vin"), (r"spa\b|massage|bien.etre", "spas, massages et bien-être"),
+    (r"institut|beaute|beauty|esthetic|ongle|nail", "instituts de beauté et coiffeurs"), (r"tatou|tattoo|barbier|piercing", "tatoueurs et barbiers"),
+    (r"photo", "traiteurs et photographes"), (r"cordonn|ceram|artisan d.art", "artisans d'art"),
+    (r"librair|cadeau|jouet|concept", "librairies, boutiques cadeaux, créateurs"), (r"deco|antiqu|galerie|meuble", "décorateurs, antiquaires, galeries"),
+    (r"boucher|poissonn|fromag", "boucheries, poissonneries, produits du terroir"),
+    (r"mode|couture|vetement|friperie|vintage|maroquin|chauss", "boutiques de mode et maroquinerie"), (r"garage|carross", "garages et carrosseries indépendants"),
+    (r"architect|design", "architectes, paysagistes, designers"), (r"telephone|informati", "réparateurs de téléphone et informatique"),
+    (r"plomb|electric|chauffag|batiment", "plombiers, électriciens et artisans du bâtiment"),
+]
+
+
+def secteur_de(c):
+    """Le métier exact de rendu.SECTEURS, sinon le plus proche d'après le métier demandé puis le nom, sinon None."""
+    if c.get("secteur") in rendu.SECTEURS:
+        return c["secteur"]
+    for texte in (c.get("secteur"), c.get("specialites"), c.get("nom")):
+        s = unicodedata.normalize("NFD", str(texte or "").lower())
+        s = "".join(x for x in s if unicodedata.category(x) != "Mn")
+        for motif, secteur in MOTS_SECTEURS:
+            if re.search(motif, s):
+                return secteur
+    return None
+
+
 def fabriquer_client(c, noms):
     """Commande d'Oscar : plusieurs maquettes DIFFÉRENTES pour un commerce qu'il a choisi lui-même (pas de vérification)."""
     nom = str(c["nom"]).strip()
-    secteur = c.get("secteur") if c.get("secteur") in rendu.SECTEURS else "plombiers, électriciens et artisans du bâtiment"
+    secteur = secteur_de(c)
+    if not secteur:  # 25 déc. 2026 : avant, un métier inconnu devenait « plombier » sans prévenir (34 maquettes ratées le 20/12)
+        journal("Commande client refusée : métier inconnu pour %s (« %s »). Choisir un nom de rendu.SECTEURS." % (nom, c.get("secteur") or "vide"))
+        return None
     fam = rendu.famille_de(secteur)[0]
     n = max(1, min(4, int(c.get("maquettes", 3) or 3)))
     themes = sorted(rendu.THEMES[fam])
