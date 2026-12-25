@@ -12,6 +12,7 @@ Aucune bibliothèque à installer : seulement Python.
 import json
 import os
 import re
+import shutil
 import sys
 import time
 import unicodedata
@@ -23,6 +24,7 @@ from pathlib import Path
 
 import photos
 import rendu
+import structures
 import verif
 
 ICI = Path(__file__).resolve().parent
@@ -449,8 +451,9 @@ def entrelacer(fiches):
     return melange
 
 
-def fabriquer_site(fiche, faits, theme=None, mise=None, recherches=None, cle_photos=None):
-    """Remplit le modèle de site. L'IA écrit les textes ; si elle échoue, des textes sobres prennent le relais."""
+def fabriquer_site(fiche, faits, theme=None, mise=None, recherches=None, cle_photos=None, structure=None):
+    """Remplit le modèle de site. L'IA écrit les textes ; si elle échoue, des textes sobres prennent le relais.
+    structure = (nom, palette) : site de trois pages composé par structures.py, renvoyé sous forme {chemin: html}."""
     famille = rendu.famille_de(fiche["secteur"])[0]
     brut, auteur = None, "textes de secours"
     try:
@@ -465,10 +468,14 @@ def fabriquer_site(fiche, faits, theme=None, mise=None, recherches=None, cle_pho
     if brut is not None and refuses:
         journal("  %d textes écartés (faits non vérifiables), remplacés par des textes sobres : %s" % (len(refuses), ", ".join(refuses[:6])))
     try:
-        images = photos.photos_pour(fiche["secteur"], cle_photos or faits.get("nom", ""), journal=journal, recherches=recherches)
+        images = photos.photos_pour(fiche["secteur"], cle_photos or faits.get("nom", ""), n=6 if structure else 4, journal=journal, recherches=recherches)
     except Exception as e:
         images = []
         journal("  photos indisponibles (%s)" % str(e)[:100])
+    images = [p for p in images if str(p.get("src", "")).startswith("https://")]
+    if structure and len(images) >= 3:
+        pages = structures.fabriquer(rendu.donnees(fiche["secteur"], faits, textes, images), *structure)
+        return pages, "modèle %s/%d · %s" % (structure[0], structure[1], auteur)
     html, modele_site = rendu.fabriquer(fiche["secteur"], faits, textes, images, theme=theme, mise=mise)
     if not (4000 <= len(html) <= 240000) or "lorem ipsum" in html.lower():
         raise ValueError("site hors limites")
@@ -580,7 +587,7 @@ a:focus-visible{outline:2px solid var(--encre);outline-offset:4px}
 <header><small>ORBE, studio digital · pour %(nom)s%(ville)s</small><h1>%(n)d propositions de site</h1>
 <p>Trois ambiances, trois façons de présenter votre travail. Cliquez sur une proposition pour la voir en grand, sur ordinateur comme sur téléphone. Les photos sont des exemples : elles seront remplacées par les vôtres.</p></header>
 <main>%(cartes)s</main>
-<footer>Propositions réalisées par ORBE, studio digital · societe.orbe@gmail.com · 06 72 61 66 09</footer>
+<footer>Propositions réalisées par ORBE, studio digital · contact@orbe33.com · 06 72 61 66 09</footer>
 </body></html>""" % {"nom": rendu.esc(nom), "ville": (" à " + rendu.esc(ville)) if ville else "", "n": len(maquettes), "cartes": cartes}
 
 
@@ -618,6 +625,14 @@ def secteur_de(c):
 RANG_STYLE = {}
 
 
+def ecrire_pages(dossier, pages):
+    """Écrit un site : une seule page (texte) ou plusieurs ({chemin: html})."""
+    for chemin, html in (pages if isinstance(pages, dict) else {"index.html": pages}).items():
+        f = dossier / chemin
+        f.parent.mkdir(parents=True, exist_ok=True)
+        f.write_text(html, "utf-8")
+
+
 def fabriquer_client(c, noms):
     """Commande d'Oscar : plusieurs maquettes DIFFÉRENTES pour un commerce qu'il a choisi lui-même (pas de vérification)."""
     nom = str(c["nom"]).strip()
@@ -636,29 +651,29 @@ def fabriquer_client(c, noms):
     base = slug_libre(nom)
     (DOCS / base).mkdir(parents=True, exist_ok=True)
     maquettes = []
-    # 25 déc. 2026 : une commande d'une seule maquette prenait toujours le 1er style et la 1re mise en page, d'où des sites
-    # tous pareils. On tourne maintenant sur les 9 combinaisons, d'un commerce au suivant.
+    # 26 déc. 2026 : six architectures (structures.py) × trois ambiances. Un compteur commun à tous les métiers :
+    # deux maquettes qui se suivent n'ont jamais la même architecture, et un site refait en change aussi.
+    if "tour" not in RANG_STYLE:
+        RANG_STYLE["tour"] = int(time.time() // 3600)
     depart = 0
-    if n == 1:  # chaque famille a son propre tour : deux fleuristes du même passage n'ont jamais le même style
-        RANG_STYLE[fam] = RANG_STYLE.get(fam, len(noms) + int(time.time() // 86400)) + 1
-        depart = RANG_STYLE[fam]
     for i in range(n):
         th, mi = themes[(depart + i) % len(themes)], mises[(depart + depart // 3 + i) % len(mises)]
+        RANG_STYLE["tour"] += 1
+        archi = (structures.NOMS[RANG_STYLE["tour"] % len(structures.NOMS)], RANG_STYLE["tour"] // len(structures.NOMS) % 3)
         try:
             html, modele = fabriquer_site({"secteur": secteur}, faits, theme=th, mise=mi,
-                                          recherches=c.get("photos"), cle_photos="%s-%d" % (nom, i + 1))
+                                          recherches=c.get("photos"), cle_photos="%s-%d" % (nom, i + 1), structure=archi)
         except Exception as e:
             journal("  maquette %d impossible : %s" % (i + 1, e))
             continue
         d = DOCS / base / str(i + 1)
-        d.mkdir(parents=True, exist_ok=True)
-        (d / "index.html").write_text(html, "utf-8")
+        ecrire_pages(d, html)
         maquettes.append({"url": BASE_SITE + base + "/%d/" % (i + 1), "theme": th, "mise": mi, "par": modele})
         journal("  maquette %d prête (%s)" % (i + 1, modele))
     if not maquettes:
         return None
     if len(maquettes) == 1:  # 16 nov. 2026 : une seule maquette (prospects du jour) → elle est la page elle-même
-        (DOCS / base / "index.html").write_text((DOCS / base / "1" / "index.html").read_text("utf-8"), "utf-8")
+        shutil.copytree(DOCS / base / "1", DOCS / base, dirs_exist_ok=True)
     else:
         (DOCS / base / "index.html").write_text(page_choix(nom, faits["ville"], maquettes), "utf-8")
     lien = BASE_SITE + base + "/"

@@ -29,3 +29,9 @@ ORBE crée des sites pour des commerces. L'usine cherche des commerces sans site
 - Le QG est l'appli https://qg-orbe.vercel.app (comptes d'Oscar et Marin). Les contacts restent dans Supabase, jamais ici.
 - `outils/lien_qg.py` : la nuit, l'usine prend les contacts les mieux notés du QG, fabrique leur maquette, la contrôle, puis la livre au QG. Une maquette refusée est refaite au passage suivant.
 - `.github/workflows/contacts.yml` : chaque nuit, écarte les nouvelles entreprises qui ont déjà un site. Sans IA payante.
+
+## Architectures de site (26/12/2026)
+
+- `structures.py` : six architectures vraiment différentes (affiche, journal, vitrine, colonne, comptoir, rideau), trois ambiances chacune, trois pages par site (accueil, offre, contact). Polices et composition ne sont jamais partagées entre architectures.
+- `usine.py` passe à l'architecture suivante à chaque maquette commandée : deux maquettes qui se suivent ne se ressemblent pas. Sans au moins 3 photos, l'ancien modèle `v2.html` prend le relais.
+- Pour varier encore : ajouter une fonction dans `structures.py`, son nom dans `NOMS`, ses `POLICES` et ses `PALETTES`. Ne pas décliner une architecture existante.

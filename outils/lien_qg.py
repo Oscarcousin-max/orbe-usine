@@ -152,6 +152,9 @@ def commandes(n, refaire=False):
 def controler(page, p):
     """Les défauts qui rendent une maquette invendable. Liste vide = prête à présenter."""
     t = page.read_text("utf-8", "ignore")
+    for autre in ("offre", "contact"):  # sites de trois pages (structures.py) : on contrôle tout
+        if (page.parent / autre / "index.html").exists():
+            t += (page.parent / autre / "index.html").read_text("utf-8", "ignore")
     visible = simple(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)\b.*?</\1>", " ", t, flags=re.S | re.I)))
     d = []
     if simple(p["nom"]) not in visible:

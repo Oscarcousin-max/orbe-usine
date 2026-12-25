@@ -1008,3 +1008,52 @@ def fabriquer(secteur, faits, textes, photos=None, theme=None, mise=None):
     if not carte:
         page = page.replace('<div class="carte apparait"></div>', "")
     return page, "v2-%s/%s/%s" % (fam, theme_nom, mise)
+
+
+def donnees(secteur, faits, textes, photos):
+    """Tout ce dont structures.py a besoin pour composer un site : textes vérifiés, coordonnées réelles, photos."""
+    fam, etiquette, type_ld, alcool = famille_de(secteur)
+    nom, ville = str(faits.get("nom", "")).strip(), _ville_courte(faits)
+    var = variante(secteur)
+    txt = dict(DEFAUTS[fam])
+    txt.update(var.get("defauts", {}))
+    txt.update({k: v for k, v in (textes or {}).items() if k in LIMITES})
+    nav = dict(var.get("nav") or FAMILLES[fam]["nav"])
+    adresse = str(faits.get("adresse") or "").strip()
+    maps = "https://www.google.com/maps/search/?api=1&query=" + urllib.parse.quote(adresse or (nom + " " + ville).strip())
+    tel = str(faits.get("telephone") or "").strip()
+    num = re.sub(r"[^\d+]", "", tel)
+    mail = str(faits.get("email") or "").strip()
+    mail = mail if re.fullmatch(r"[^@\s]+@[^@\s]+\.[a-zA-Z]{2,}", mail) else ""
+    lien, joindre, verbe = ("tel:" + num, tel, "Appeler") if len(num) >= 10 else ("mailto:" + mail, mail, "Écrire") if mail else (maps, "Nous trouver", "Venir")
+    lignes = [("Adresse", '%s<br><a href="%s" target="_blank" rel="noopener">Itinéraire</a>' % (esc(adresse or ville or "Nouvelle-Aquitaine"), esc(maps)))]
+    if len(num) >= 10:
+        lignes.append(("Téléphone", '<a href="tel:%s">%s</a>' % (esc(num), esc(tel))))
+    if mail:
+        lignes.append(("E-mail", '<a href="mailto:%s">%s</a>' % (esc(mail), esc(mail))))
+    horaires = horaires_fr(faits.get("horaires"))
+    lignes.append(("Horaires", "<table>%s</table>" % "".join("<tr><td>%s</td><td>%s</td></tr>" % (esc(j), esc(h)) for j, h in horaires) if horaires else "Appelez-nous pour connaître nos horaires." if len(num) >= 10 else "Contactez-nous pour connaître nos horaires."))
+    gestes = ['<a class="b" href="%s">%s</a>' % (esc(lien), esc(verbe))]
+    if not lien.startswith("https"):
+        gestes.append('<a class="b c" href="%s" target="_blank" rel="noopener">Itinéraire</a>' % esc(maps))
+    carte = ""
+    try:
+        lat, lon = float(faits.get("lat")), float(faits.get("lon"))
+        carte = ('<iframe title="Plan d’accès" loading="lazy" referrerpolicy="no-referrer" src="https://www.openstreetmap.org/export/embed.html?bbox=%.5f,%.5f,%.5f,%.5f&amp;layer=mapnik&amp;marker=%.5f,%.5f"></iframe>'
+                 % (lon - .007, lat - .0035, lon + .007, lat + .0035, lat, lon))
+    except (TypeError, ValueError):
+        pass
+    auteurs = {}
+    for ph in photos:
+        auteurs.setdefault(ph.get("auteur") or "photographe", ph.get("lien") or "#")
+    mentions = "<p>© %s</p>%s<p>Photos d’illustration : %s. Elles seront remplacées par les vôtres.</p><p>Proposition de site réalisée par ORBE, Bordeaux.</p>" % (
+        esc(nom), "<p>L’abus d’alcool est dangereux pour la santé, à consommer avec modération.</p>" if alcool else "",
+        ", ".join('<a href="%s" target="_blank" rel="noopener nofollow">%s</a>' % (esc(u), esc(a)) for a, u in auteurs.items()))
+    favicon = "data:image/svg+xml," + urllib.parse.quote('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" fill="#111"/><text x="32" y="45" text-anchor="middle" font-family="Georgia,serif" font-size="40" fill="#fff">%s</text></svg>' % esc(_initiale(nom)))
+    desc = ("%s. %s" % (txt["accroche"].rstrip("."), txt["sous_titre"]))[:200]
+    tete = ('<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">'
+            '<meta name="description" content="%s"><meta property="og:title" content="%s"><meta property="og:image" content="%s"><link rel="icon" href="%s">'
+            '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>%s' % (esc(desc), esc(nom), esc(photos[0]["src"]), favicon, _jsonld(faits, type_ld)))
+    return {"nom": nom, "lieu": etiquette + (", " + ville if ville else ""), "adresse": adresse or ville, "lien": esc(lien), "joindre": joindre, "verbe": verbe,
+            "t": txt, "lab_offre": nav.get("offre") or nav.get("carte") or "L’offre", "alt": "Photo d’illustration, " + etiquette.lower(),
+            "photos": photos, "coord": "<dl>%s</dl>" % "".join("<div><dt>%s</dt><dd>%s</dd></div>" % l for l in lignes), "gestes": "".join(gestes), "carte": carte, "mentions": mentions, "tete": tete}
