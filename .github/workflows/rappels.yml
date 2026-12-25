@@ -12,6 +12,7 @@ jobs:
     steps:
       - name: Envoyer
         run: |
+          if [ "$(TZ=Europe/Paris date +%F)" \< "2027-01-02" ]; then exit 0; fi  # pause de Noël demandée par Oscar
           if [ "$(date -u +%u)" = "7" ]; then
             T="Bilan de la semaine"; M="Dimanche soir : note tes rendez-vous et ventes dans le QG, et choisis la zone de la carte de la semaine."
           else
