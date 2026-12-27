@@ -1,25 +1,9 @@
-02:22:46 Demande : 0 site(s)
-02:22:47 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-02:22:47 Commande client : Auto École Béglaise — 1 maquettes (services à domicile sur devis)
-02:22:47     modèles groq : canopylabs/orpheus-arabic-saudi, openai/gpt-oss-20b, whisper-large-v3-turbo, openai/gpt-oss-safeguard-20b, meta-llama/llama-prompt-guard-2-86m, whisper-large-v3, canopylabs/orpheus-v1-english, qwen/qwen3.8-27b, allam-2-7b, openai/gpt-oss-120b, meta-llama/llama-prompt-guard-2-22m
-02:22:56   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e2_d
-02:23:02   photos : 6 (Unsplash)
-02:23:02   maquette 1 prête (modèle colonne/2 · openai/gpt-oss-120b)
-02:23:02   page de choix : https://oscarcousin-max.github.io/orbe-usine/auto-ecole-beglaise/
-02:23:02 Commande client : Training Arena 33 — 1 maquettes (studios de yoga, pilates et coachs sportifs)
-02:23:16   photos : 6 (Unsplash)
-02:23:16   maquette 1 prête (modèle comptoir/2 · openai/gpt-oss-120b)
-02:23:16   page de choix : https://oscarcousin-max.github.io/orbe-usine/training-arena-33/
-02:23:16 Commande client : Maison Thiers — 1 maquettes (boulangeries et artisans du pain)
-02:23:30   photos : 6 (Unsplash)
-02:23:30   maquette 1 prête (modèle rideau/2 · openai/gpt-oss-120b)
-02:23:30   page de choix : https://oscarcousin-max.github.io/orbe-usine/maison-thiers/
-02:23:30 Commande client : Fidji Toilettage — 1 maquettes (toiletteurs pour chiens)
-02:23:48   photos : 6 (Unsplash)
-02:23:48   maquette 1 prête (modèle affiche/0 · openai/gpt-oss-120b)
-02:23:48   page de choix : https://oscarcousin-max.github.io/orbe-usine/fidji-toilettage/
-02:23:48 Commande client : Fleurs De Bastide — 1 maquettes (fleuristes créateurs)
-02:24:04   photos : 6 (Unsplash)
-02:24:04   maquette 1 prête (modèle journal/0 · openai/gpt-oss-120b)
-02:24:04   page de choix : https://oscarcousin-max.github.io/orbe-usine/fleurs-de-bastide-6/
-02:24:04 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
+01:36:37 Demande : 0 site(s)
+01:36:37 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+01:36:37 Commande client : Fleurs De Bastide — 1 maquettes (fleuristes créateurs)
+01:36:37     modèles groq : allam-2-7b, meta-llama/llama-prompt-guard-2-22m, whisper-large-v3-turbo, canopylabs/orpheus-v1-english, openai/gpt-oss-safeguard-20b, canopylabs/orpheus-arabic-saudi, openai/gpt-oss-120b, openai/gpt-oss-20b, qwen/qwen3.8-27b, meta-llama/llama-prompt-guard-2-86m, whisper-large-v3
+01:36:46   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : o3_d
+01:36:53   photos : 6 (Unsplash)
+01:36:53   maquette 1 prête (modèle vitrine/0 · openai/gpt-oss-120b)
+01:36:53   page de choix : https://oscarcousin-max.github.io/orbe-usine/fleurs-de-bastide-7/
+01:36:53 Aucun nouveau site pour ce passage : seulement les sites récents refaits.
