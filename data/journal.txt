@@ -1,171 +1,175 @@
-04:14:11 Demande : 20 site(s)
-04:14:11 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
-04:14:11 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
-04:14:11 Départements : 33, 62, 63, 64, 65
-04:14:13 Carte : hôtels de charme — 55 sans site noté et joignables
-04:14:20     note trop basse (< 50) : 3
-04:14:20     écarté : bâtiment, coiffure ou restaurant : 3
-04:14:20     écarté : nom d'organisme, de santé ou d'enseigne : 2
-04:14:20     écarté : 20 salariés ou plus : 1
-04:14:24     note trop basse (< 50) : 4
-04:14:24     écarté : entreprise fermée : 2
-04:14:24     écarté : association, organisme public ou société civile : 1
-04:14:31     écarté : entreprise fermée : 3
-04:14:31     note trop basse (< 50) : 3
-04:14:31     écarté : association, organisme public ou société civile : 1
-04:14:43     note trop basse (< 50) : 12
-04:14:43     écarté : association, organisme public ou société civile : 1
-04:14:43     écarté : entreprise fermée : 1
-04:14:43     écarté : bâtiment, coiffure ou restaurant : 1
-04:14:49     note trop basse (< 50) : 4
-04:14:49   13 notés 50/100 ou plus
-04:14:51 Carte : chambres d'hôtes et gîtes de charme — 71 sans site noté et joignables
-04:14:53     note trop basse (< 50) : 3
-04:14:53     écarté : pas de numéro français joignable : 2
-04:15:08     note trop basse (< 50) : 22
-04:15:21     note trop basse (< 50) : 16
-04:15:21     écarté : entreprise fermée : 1
-04:15:21     écarté : pas de numéro français joignable : 1
-04:15:21     écarté : association, organisme public ou société civile : 1
-04:15:33     note trop basse (< 50) : 16
-04:15:33     écarté : pas de numéro français joignable : 1
-04:15:34     note trop basse (< 50) : 1
-04:15:34     écarté : association, organisme public ou société civile : 1
-04:15:34   6 notés 50/100 ou plus
-04:15:36 Carte : décorateurs, antiquaires, galeries — 29 sans site noté et joignables
-04:15:37     écarté : pas de numéro français joignable : 2
-04:15:37     écarté : entreprise fermée : 1
-04:15:37     écarté : nom d'organisme, de santé ou d'enseigne : 1
-04:15:40     écarté : entreprise fermée : 2
-04:15:40     note trop basse (< 50) : 2
-04:15:40     écarté : pas de numéro français joignable : 1
-04:15:43     écarté : pas de numéro français joignable : 1
-04:15:43     écarté : bâtiment, coiffure ou restaurant : 1
-04:15:43     écarté : 20 salariés ou plus : 1
-04:15:43     note trop basse (< 50) : 1
-04:15:49     note trop basse (< 50) : 3
-04:15:49     écarté : pas de numéro français joignable : 2
-04:15:49     écarté : 20 à 49 salariés : 1
-04:15:50     note trop basse (< 50) : 1
-04:15:50   9 notés 50/100 ou plus
-04:15:52 Carte : garages et carrosseries indépendants — 105 sans site noté et joignables
-04:15:52     note trop basse (< 50) : 1
-04:16:06     note trop basse (< 50) : 9
-04:16:06     écarté : 20 salariés ou plus : 2
-04:16:06     écarté : entreprise fermée : 1
-04:16:17     note trop basse (< 50) : 10
-04:16:17     écarté : pas de numéro français joignable : 3
-04:16:17     écarté : entreprise fermée : 1
-04:16:26     note trop basse (< 50) : 5
-04:16:26     écarté : entreprise fermée : 3
-04:16:26     écarté : 20 salariés ou plus : 1
-04:16:26     écarté : nom d'organisme, de santé ou d'enseigne : 1
-04:16:48     note trop basse (< 50) : 18
-04:16:48     écarté : entreprise fermée : 4
-04:16:48     écarté : 20 à 49 salariés : 1
-04:16:55     note trop basse (< 50) : 5
-04:16:55     écarté : entreprise fermée : 1
-04:16:55   39 notés 50/100 ou plus
-04:16:57 Carte : réparateurs de téléphone et informatique — 34 sans site noté et joignables
-04:17:01     note trop basse (< 50) : 3
-04:17:01     écarté : nom d'organisme, de santé ou d'enseigne : 2
-04:17:01     écarté : pas de numéro français joignable : 1
-04:17:01     écarté : entreprise fermée : 1
-04:17:05     note trop basse (< 50) : 3
-04:17:05     écarté : association, organisme public ou société civile : 1
-04:17:05     écarté : entreprise fermée : 1
-04:17:10     note trop basse (< 50) : 4
-04:17:14     note trop basse (< 50) : 3
-04:17:16     écarté : entreprise fermée : 2
-04:17:16     note trop basse (< 50) : 2
-04:17:16   11 notés 50/100 ou plus
-04:17:16 78 candidats
-04:17:16 Commerce : Homabel (Liévin)
-04:17:18   écarté : Site trouvé : https://homabel.com/
-04:17:18 Commerce : Esponda (Saint-Jean-Pied-de-Port)
-04:17:19       DuckDuckGo : bloqué (202)
-04:17:23       Mojeek : HTTP Error 403: Forbidden
-04:17:24   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:17:24     modèles groq : openai/gpt-oss-safeguard-20b, canopylabs/orpheus-arabic-saudi, meta-llama/llama-prompt-guard-2-86m, allam-2-7b, whisper-large-v3, whisper-large-v3-turbo, canopylabs/orpheus-v1-english, openai/gpt-oss-120b, meta-llama/llama-prompt-guard-2-22m, qwen/qwen3.8-27b, openai/gpt-oss-20b
-04:17:41   photos : 4 (Unsplash)
-04:17:48   prêt : https://oscarcousin-max.github.io/orbe-usine/esponda/
-04:17:48 Commerce : Askatasuna (?)
-04:17:48       DuckDuckGo : bloqué (202)
-04:17:52       Mojeek : HTTP Error 403: Forbidden
-04:17:53   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:18:03   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d
-04:18:14   photos : 4 (Unsplash)
-04:18:21   prêt : https://oscarcousin-max.github.io/orbe-usine/askatasuna/
-04:18:21 Commerce : Repar auto (?)
-04:18:21   écarté : Site trouvé : https://reparauto.fr/
-04:18:21 Commerce : Mgt Phone (?)
-04:18:21   écarté : Site trouvé : https://mgtphone.fr/
-04:18:21 Commerce : Magasin Central (Saint-Jean-de-Luz)
-04:18:23   écarté : Site trouvé : https://www.magasincentral.com/
-04:18:23 Commerce : Hôtel de France (Maubourguet)
-04:18:25   écarté : Site trouvé : https://hotel-france.fr/
-04:18:25 Commerce : Notre petite maison (Beussent)
-04:18:26   écarté : Site trouvé : https://www.notrepetitemaison.fr/
-04:18:26 Commerce : The Motor Lab (?)
-04:18:27   écarté : Site trouvé : https://motorlab.fr/
-04:18:27 Commerce : Kompa (Hasparren)
-04:18:28   écarté : Site trouvé : https://kompa.fr/
-04:18:28 Commerce : Hemisphere Sud (?)
-04:18:30   écarté : Site trouvé : https://www.hemisphere-sud.com/
-04:18:30 Commerce : Hôtel Argi Eder (Ainhoa)
-04:18:31   écarté : Site trouvé : http://argieder.es/
-04:18:31 Commerce : L'Épinette (?)
-04:18:32       DuckDuckGo : bloqué (202)
-04:18:36       Mojeek : HTTP Error 403: Forbidden
-04:18:38   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:18:46   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : o2_d
-04:18:46   photos : 4 (Unsplash)
-04:18:53   prêt : https://oscarcousin-max.github.io/orbe-usine/l-epinette/
-04:18:53 Commerce : Doc Auto (?)
-04:18:55   écarté : Site trouvé : https://www.doc-auto.fr/
-04:18:55 Commerce : Mediaclinic (?)
-04:18:56   écarté : Site trouvé : https://www.mediaclinic.fr/
-04:18:56 Commerce : Arte n Deco (?)
-04:18:59   écarté : Site trouvé : https://www.artedeco.fr/
-04:18:59 Commerce : Hôtel central (?)
-04:19:01   écarté : Site trouvé : https://www.central.com/
-04:19:01 Commerce : L'Accalmie (Wimereux)
-04:19:04   écarté : Site trouvé : https://www.accalmie.fr/
-04:19:04 Commerce : Garage Sandia (?)
-04:19:09   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:19:23   photos : 4 (Unsplash)
-04:19:30   prêt : https://oscarcousin-max.github.io/orbe-usine/garage-sandia/
-04:19:30 Commerce : ICC informatique (?)
-04:19:33   écarté : Site trouvé : https://icc-informatique.fr/
-04:19:33 Commerce : Balea (Saint-Jean-de-Luz)
-04:19:56   écarté : Site trouvé : https://www.balea.com/
-04:19:56 Commerce : Hôtel Lastiry (Sare)
-04:20:02   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:20:10   photos : 4 (Unsplash)
-04:20:17   prêt : https://oscarcousin-max.github.io/orbe-usine/hotel-lastiry/
-04:20:17 Commerce : La Haute Muraille (?)
-04:20:19   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:20:23     groq/openai/gpt-oss-120b : réponse vide
-04:20:31   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e1_d
-04:20:31   photos : 4 (Unsplash)
-04:20:38   prêt : https://oscarcousin-max.github.io/orbe-usine/la-haute-muraille/
-04:20:38 Commerce : OCS Garage (?)
-04:20:40   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:20:48   photos : 4 (Unsplash)
-04:20:55   prêt : https://oscarcousin-max.github.io/orbe-usine/ocs-garage/
-04:20:55 Commerce : Info Phone Service (?)
-04:21:21   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:21:28   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_t
-04:21:41   photos : 4 (Unsplash)
-04:21:48   prêt : https://oscarcousin-max.github.io/orbe-usine/info-phone-service/
-04:21:48 Commerce : Antic & Brocs (Neuville-sous-Montreuil)
-04:21:50   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:22:06   photos : 4 (Unsplash)
-04:22:13   prêt : https://oscarcousin-max.github.io/orbe-usine/antic-brocs/
-04:22:13 Commerce : Hôtel National (?)
-04:22:17   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
-04:22:26   photos : 4 (Unsplash)
-04:22:33   prêt : https://oscarcousin-max.github.io/orbe-usine/hotel-national/
-04:22:33 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 10 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
-04:22:33 Écartés car déjà un site : 17 · fermés : 0 · non vérifiables : 0
-04:22:33 Terminé : 10 site(s) prêt(s).
+02:44:56 Demande : 20 site(s)
+02:44:56 Revérification des sites récents : 0 retiré(s) car le commerce a déjà un site
+02:44:56 Rythme : 0 déjà faits aujourd'hui, 10 au plus par jour → 10 pour ce passage
+02:44:56 Départements : 33, 11, 12, 13, 14
+02:44:59 Carte : hôtels de charme — 56 sans site noté et joignables
+02:45:04     écarté : association, organisme public ou société civile : 3
+02:45:04     note trop basse (< 50) : 1
+02:45:10     note trop basse (< 50) : 3
+02:45:10     écarté : association, organisme public ou société civile : 1
+02:45:10     écarté : entreprise fermée : 1
+02:45:10     écarté : bâtiment, coiffure ou restaurant : 1
+02:45:10     écarté : pas de numéro français joignable : 1
+02:45:22     note trop basse (< 50) : 4
+02:45:22     écarté : entreprise fermée : 2
+02:45:22     écarté : association, organisme public ou société civile : 2
+02:45:22     écarté : bâtiment, coiffure ou restaurant : 1
+02:45:22     écarté : pas de numéro français joignable : 1
+02:45:22     écarté : 20 salariés ou plus : 1
+02:45:42     écarté : bâtiment, coiffure ou restaurant : 6
+02:45:42     note trop basse (< 50) : 2
+02:45:42     écarté : association, organisme public ou société civile : 1
+02:45:50     écarté : bâtiment, coiffure ou restaurant : 3
+02:45:50     note trop basse (< 50) : 3
+02:45:50     écarté : nom d'organisme, de santé ou d'enseigne : 2
+02:45:50     écarté : 20 salariés ou plus : 1
+02:45:50   16 notés 50/100 ou plus
+02:45:52 Carte : chambres d'hôtes et gîtes de charme — 77 sans site noté et joignables
+02:46:11     note trop basse (< 50) : 18
+02:46:11     écarté : association, organisme public ou société civile : 4
+02:46:11     écarté : entreprise fermée : 2
+02:46:22     note trop basse (< 50) : 11
+02:46:22     écarté : pas de numéro français joignable : 2
+02:46:22     écarté : association, organisme public ou société civile : 1
+02:46:38     note trop basse (< 50) : 14
+02:46:38     écarté : pas de numéro français joignable : 4
+02:46:38     écarté : entreprise fermée : 2
+02:46:38     écarté : 20 salariés ou plus : 1
+02:46:46     note trop basse (< 50) : 4
+02:46:46     écarté : association, organisme public ou société civile : 1
+02:46:46     écarté : 20 à 49 salariés : 1
+02:46:49     note trop basse (< 50) : 3
+02:46:49     écarté : pas de numéro français joignable : 2
+02:46:49   7 notés 50/100 ou plus
+02:46:52 Carte : décorateurs, antiquaires, galeries — 79 sans site noté et joignables
+02:46:58     note trop basse (< 50) : 4
+02:46:58     écarté : entreprise fermée : 2
+02:46:58     écarté : pas de numéro français joignable : 1
+02:47:01     écarté : pas de numéro français joignable : 2
+02:47:01     note trop basse (< 50) : 1
+02:47:01     écarté : entreprise fermée : 1
+02:47:20     note trop basse (< 50) : 15
+02:47:20     écarté : bâtiment, coiffure ou restaurant : 2
+02:47:20     écarté : association, organisme public ou société civile : 2
+02:47:20     écarté : entreprise fermée : 2
+02:47:20     écarté : pas de numéro français joignable : 1
+02:47:41     écarté : pas de numéro français joignable : 11
+02:47:41     note trop basse (< 50) : 7
+02:47:41     écarté : entreprise fermée : 1
+02:47:41     écarté : 20 à 49 salariés : 1
+02:47:42     écarté : pas de numéro français joignable : 2
+02:47:42     écarté : nom d'organisme, de santé ou d'enseigne : 1
+02:47:42     écarté : entreprise fermée : 1
+02:47:42   22 notés 50/100 ou plus
+02:47:45 Carte : boutiques de mode et maroquinerie — 235 sans site noté et joignables
+02:47:54     note trop basse (< 50) : 8
+02:47:54     écarté : pas de numéro français joignable : 2
+02:47:54     écarté : association, organisme public ou société civile : 1
+02:48:11     note trop basse (< 50) : 6
+02:48:11     écarté : association, organisme public ou société civile : 3
+02:48:11     écarté : pas de numéro français joignable : 3
+02:48:46     note trop basse (< 50) : 16
+02:48:46     écarté : entreprise fermée : 4
+02:48:46     écarté : association, organisme public ou société civile : 3
+02:48:46     écarté : bâtiment, coiffure ou restaurant : 2
+02:48:46     écarté : 20 à 49 salariés : 1
+02:48:46     écarté : pas de numéro français joignable : 1
+02:49:15     note trop basse (< 50) : 10
+02:49:15     écarté : pas de numéro français joignable : 7
+02:49:15     écarté : association, organisme public ou société civile : 4
+02:49:15     écarté : 20 à 49 salariés : 2
+02:49:15     écarté : entreprise fermée : 1
+02:49:15     écarté : nom d'organisme, de santé ou d'enseigne : 1
+02:49:31     écarté : pas de numéro français joignable : 10
+02:49:31     note trop basse (< 50) : 3
+02:49:31     écarté : entreprise fermée : 1
+02:49:31     écarté : 20 salariés ou plus : 1
+02:49:31   53 notés 50/100 ou plus
+02:49:33 Carte : domaines viticoles et châteaux familiaux — 10 sans site noté et joignables
+02:49:36     note trop basse (< 50) : 3
+02:49:40     note trop basse (< 50) : 3
+02:49:40     écarté : association, organisme public ou société civile : 1
+02:49:40     écarté : nom d'organisme, de santé ou d'enseigne : 1
+02:49:40   2 notés 50/100 ou plus
+02:49:40 100 candidats
+02:49:40 Commerce : Decorama Caen (?)
+02:49:40       DuckDuckGo : bloqué (202)
+02:49:44       Mojeek : HTTP Error 403: Forbidden
+02:49:46   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:49:46     modèles groq : canopylabs/orpheus-arabic-saudi, whisper-large-v3-turbo, qwen/qwen3.8-27b, canopylabs/orpheus-v1-english, meta-llama/llama-prompt-guard-2-22m, openai/gpt-oss-20b, whisper-large-v3, meta-llama/llama-prompt-guard-2-86m, allam-2-7b, openai/gpt-oss-safeguard-20b, openai/gpt-oss-120b
+02:50:04   photos : 4 (Unsplash)
+02:50:11   prêt : https://oscarcousin-max.github.io/orbe-usine/decorama-caen/
+02:50:11 Commerce : Mer et Soleil (?)
+02:50:43   écarté : Site trouvé : https://locations-mer-et-soleil.fr/
+02:50:43 Commerce : Le 6.3 RestoHome (?)
+02:50:53       DuckDuckGo : bloqué (202)
+02:50:57       Mojeek : HTTP Error 403: Forbidden
+02:50:58   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:51:16   photos : 4 (Unsplash)
+02:51:22   prêt : https://oscarcousin-max.github.io/orbe-usine/le-6-3-restohome/
+02:51:22 Commerce : Normandie Plage (Hermanville-sur-Mer)
+02:51:23       DuckDuckGo : bloqué (202)
+02:51:27       Mojeek : HTTP Error 403: Forbidden
+02:51:28   écarté : Site trouvé : https://www.normandie.fr/
+02:51:28 Commerce : Arsouille (?)
+02:51:29   écarté : Site trouvé : https://arsouille.fr/
+02:51:29 Commerce : Maison Pollet (?)
+02:51:33   écarté : Site trouvé : https://maisonpollet.fr/
+02:51:33 Commerce : Le Dressing de Cindy (?)
+02:51:39   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:51:53   photos : 4 (Unsplash)
+02:52:00   prêt : https://oscarcousin-max.github.io/orbe-usine/le-dressing-de-cindy/
+02:52:00 Commerce : Hôtel de la Mer (?)
+02:52:06   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:52:14   photos : 4 (Unsplash)
+02:52:21   prêt : https://oscarcousin-max.github.io/orbe-usine/hotel-de-la-mer/
+02:52:21 Commerce : Gîtes de la Barbacane (?)
+02:52:27   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:52:37   1 textes écartés (faits non vérifiables), remplacés par des textes sobres : e3_d
+02:52:51   photos : 4 (Unsplash)
+02:52:58   prêt : https://oscarcousin-max.github.io/orbe-usine/gites-de-la-barbacane/
+02:52:58 Commerce : Domaine de Baronarques (?)
+02:53:00   écarté : Site trouvé : https://www.domaine-de-baronarques.com/
+02:53:00 Commerce : Maison cinquante-quatre (?)
+02:53:01   écarté : Site trouvé : https://maisoncinquantequatre.com/
+02:53:01 Commerce : La Petite Boutique (?)
+02:53:33   écarté : Site trouvé : https://www.la-petite-boutique.fr/
+02:53:33 Commerce : Ma campagne (?)
+02:53:37   écarté : Site trouvé : https://campagne.com/
+02:53:37 Commerce : Résidence Les Carmes (Arles)
+02:53:39   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:53:47   photos : 4 (Unsplash)
+02:53:54   prêt : https://oscarcousin-max.github.io/orbe-usine/residence-les-carmes/
+02:53:54 Commerce : Plaisir de Riva (?)
+02:53:57   écarté : Site trouvé : https://plaisirderiva.com/
+02:53:57 Commerce : La Robe Parfaite (?)
+02:53:59   écarté : Site trouvé : https://robeparfaite.com/fr/
+02:53:59 Commerce : La Maison du Tripot (?)
+02:54:04   écarté : Site trouvé : https://www.lamaisondutripot.fr/
+02:54:04 Commerce : Le Vieux Pressoir (Surville)
+02:54:09   écarté : Site trouvé : https://vieuxpressoir.com/
+02:54:09 Commerce : Les Bohèmes (?)
+02:54:10   écarté : Site trouvé : https://www.lesbohemes.fr/
+02:54:10 Commerce : Papaye et Goyave (?)
+02:54:12   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:54:21   photos : 4 (Unsplash)
+02:54:28   prêt : https://oscarcousin-max.github.io/orbe-usine/papaye-et-goyave/
+02:54:28 Commerce : La Grande Bruyère (Touffréville)
+02:54:30   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:54:39   photos : 4 (Unsplash)
+02:54:46   prêt : https://oscarcousin-max.github.io/orbe-usine/la-grande-bruyere/
+02:54:46 Commerce : Gourmandine (Saint-Andiol)
+02:54:47   écarté : Site trouvé : https://gourmandine.fr/
+02:54:47 Commerce : Living Boom (?)
+02:54:49   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:54:58   photos : 4 (Unsplash)
+02:55:05   prêt : https://oscarcousin-max.github.io/orbe-usine/living-boom/
+02:55:05 Commerce : Les Mères Poules (?)
+02:55:07   écarté : Site trouvé : https://www.lesmerespoules.fr/
+02:55:07 Commerce : Les Résidences de Métifiot (Saint-Rémy-de-Provence)
+02:55:09   vérifié : Vérifié sur Bing : aucun site à son nom. — fabrication du site…
+02:55:19   photos : 4 (Unsplash)
+02:55:27   prêt : https://oscarcousin-max.github.io/orbe-usine/les-residences-de-metifiot/
+02:55:27 Moteurs de recherche : DuckDuckGo 0 ok / 3 bloqué, Bing 11 ok / 0 bloqué, Mojeek 0 ok / 3 bloqué
+02:55:27 Écartés car déjà un site : 15 · fermés : 0 · non vérifiables : 0
+02:55:27 Terminé : 10 site(s) prêt(s).
