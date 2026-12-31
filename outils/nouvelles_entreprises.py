@@ -27,7 +27,7 @@ METIERS = [
     ("55.10", "hôtel", 3), ("55.20", "chambres d'hôtes et gîtes", 3),
     ("47.71", "boutique de mode", 3), ("47.72", "chaussures et maroquinerie", 3), ("47.77", "bijouterie", 3),
     ("47.76", "fleuriste et animalerie", 3), ("47.59", "déco et maison", 3), ("47.78", "boutique spécialisée", 3),
-    ("47.75", "parfumerie et beauté", 3), ("47.61", "librairie", 1), ("47.65", "jeux et jouets", 3), ("47.64", "sport", 3),
+    ("47.75", "parfumerie et beauté", 3), ("47.65", "jeux et jouets", 3), ("47.64", "sport", 3),
     ("47.79", "friperie et occasion", 3), ("47.2", "commerce de bouche", 2), ("47.4", "téléphonie et informatique", 2),
     ("45.20", "garage", 2), ("45.11", "vente de voitures", 2), ("93.13", "salle de sport", 3), ("96.04", "spa et bien-être", 3),
     ("85.51", "coach sportif, yoga, pilates", 3), ("85.53", "auto-école", 3), ("85.52", "école de musique ou d'art", 2),
@@ -35,13 +35,27 @@ METIERS = [
     ("75.00", "vétérinaire", 2), ("68.31", "agence immobilière", 2), ("79.1", "agence de voyage", 2),
     ("93.29", "loisirs", 2), ("95.2", "réparation", 2), ("77.", "location", 1), ("88.91", "crèche", 2),
     ("96.02B", "institut de beauté", 2), ("96.09", "services à la personne", 2), ("86.90F", "bien-être et thérapies", 2),
-    ("85.59", "formation", 2), ("82.30", "événementiel", 2), ("81.2", "nettoyage", 1), ("70.22", "conseil", 1), ("88.10", "aide à domicile", 1),
+    ("85.59", "formation", 2), ("82.30", "événementiel", 2), ("81.2", "nettoyage", 1), ("70.22", "conseil", 1), ("69.10", "avocat ou juridique", 3), ("88.10", "aide à domicile", 1),
     ("32.12", "bijoutier créateur", 3), ("23.41", "céramiste", 3), ("13.", "créateur textile", 2), ("14.", "créateur de vêtements", 2),
 ]
 
 
+# Depuis le 5 janvier 2027, l'INSEE écrit les codes NAF 2025 à la place des codes NAF 2008.
+# data/naf25.json : code NAF 2025 → code NAF 2008 le plus fréquent, tiré du dernier fichier qui portait les deux.
+TABLE = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data", "naf25.json")
+try:
+    with open(TABLE, encoding="utf-8") as _f:
+        NAF25 = json.load(_f)
+except FileNotFoundError:
+    NAF25 = {}
+
+
 def metier(naf):
-    return next(((m, p) for d, m, p in METIERS if naf.startswith(d)), None)
+    # Les codes propres à la NAF 2025 finissent par G, H, J, K, L ou Y : on repasse par l'ancien code.
+    naf = naf or ""
+    if naf[-1:] in "GHJKLY":
+        naf = NAF25.get(naf, "")
+    return next(((m, p) for d, m, p in METIERS if naf.startswith(d)), None) if naf else None
 
 
 def envoyer(lot):
@@ -66,8 +80,14 @@ def main():
     colonnes = {r[0] for r in db.execute("describe select * from " + etab).fetchall()}
     nomen = db.execute("select nomenclatureActivitePrincipaleEtablissement n, count(*) c from %s where dateCreationEtablissement > '2026-01-01' group by 1 order by 2 desc limit 1" % etab).fetchone()[0]
     print("Nomenclature :", nomen, "· colonnes NAF 2025 :", any("NAF25" in c for c in colonnes))
-    if nomen != "NAFRev2":
-        sys.exit("Les codes sont passés en NAF 2025 : mettre à jour la liste METIERS avant de continuer.")
+    if nomen != "NAFRev2" and not NAF25:
+        sys.exit("Les codes sont passés en NAF 2025 et data/naf25.json manque.")
+    if nomen == "NAFRev2" and "activitePrincipaleNAF25Etablissement" in colonnes and os.environ.get("TABLE_NAF"):
+        # Affiche la table de passage pour nos métiers (des codes, aucun nom d'entreprise).
+        paires = db.execute("""select activitePrincipaleNAF25Etablissement n25, activitePrincipaleEtablissement n08, count(*) c from %s
+            where etatAdministratifEtablissement = 'A' and activitePrincipaleNAF25Etablissement is not null and activitePrincipaleEtablissement is not null
+            group by 1, 2 qualify row_number() over (partition by n25 order by c desc) = 1""" % etab).fetchall()
+        print("TABLE_NAF " + json.dumps({a: b for a, b, _ in paires if any(b.startswith(d) for d, _, _ in METIERS)}, sort_keys=True))
     # Date réelle du fichier : dernier jour où l'INSEE y a traité une fiche (des créations y sont déclarées d'avance).
     fin = db.execute("select max(try_cast(dateDernierTraitementEtablissement as timestamp))::date from %s where try_cast(dateDernierTraitementEtablissement as timestamp) <= now()" % etab).fetchone()[0]
     print("Fichier arrêté au :", fin)

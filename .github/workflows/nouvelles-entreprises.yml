@@ -30,4 +30,5 @@ jobs:
       - name: Trier et ranger
         env:
           JOURS: ${{ github.event.inputs.jours || '60' }}
+          TABLE_NAF: ${{ github.event_name == 'workflow_dispatch' && '1' || '' }}
         run: python outils/nouvelles_entreprises.py

@@ -1,0 +1,28 @@
+name: Radar des reprises (Nouvelle-Aquitaine)
+# 31/12/2026 : chaque jour ouvré, lit le bulletin officiel BODACC et range dans la base privée les commerces
+# qui viennent d'être repris. Gratuit, sans Claude. Passe avant « Contacts des nouvelles entreprises ».
+on:
+  schedule:
+    - cron: "10 2 * * 2-6"
+  workflow_dispatch:
+    inputs:
+      jours:
+        description: "Annonces des combien de derniers jours ?"
+        default: "10"
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  reprises:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q duckdb==2.0.1
+      - name: Lire le BODACC et ranger
+        env:
+          JOURS: ${{ github.event.inputs.jours || '10' }}
+        run: python outils/radar_reprises.py
