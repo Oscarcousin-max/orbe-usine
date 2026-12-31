@@ -20,12 +20,13 @@ from collections import Counter
 from datetime import date, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from lien_qg import appeler
 from nouvelles_entreprises import DEPTS, envoyer, metier
 
 BODACC = "https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/annonces-commerciales/records"
 ANNUAIRE = "https://recherche-entreprises.api.gouv.fr/search"
 JOURS = int(os.environ.get("JOURS", "10"))
-compte_annonces = Counter()
+compte_annonces, vendeurs = Counter(), set()
 
 
 def lire(url):
@@ -68,6 +69,7 @@ def sirens(a):
     tous = numeros(a.get("registre"))
     compte_annonces["avec ancien propriétaire connu" if anciens else "vendeur non précisé"] += 1
     acheteurs = numeros(a.get("listepersonnes")) & tous or tous
+    vendeurs.update(anciens)
     return acheteurs - anciens
 
 
@@ -127,6 +129,9 @@ def main():
     print("Par département :", ", ".join("%s %d" % c for c in par_dept.most_common()))
     ajoutees = sum(envoyer(garde[i:i + 500])["nouvelles"] for i in range(0, len(garde), 500))
     print("Ajoutées dans la base privée : %d" % ajoutees)
+    # Un vendeur n'est pas un prospect : s'il est dans la liste des reprises, il est écarté (rien n'est supprimé).
+    ecartes = sum(appeler("vendeurs", lot)["ok"] for lot in (sorted(vendeurs - set(vus))[i:i + 100] for i in range(0, len(vendeurs - set(vus)), 100)))
+    print("Vendeurs écartés : %d" % ecartes)
     if vus and compte["annuaire muet"] > len(vus) / 2:
         sys.exit("L'annuaire officiel ne répond pas : à relancer.")
 
