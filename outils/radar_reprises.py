@@ -25,6 +25,7 @@ from nouvelles_entreprises import DEPTS, envoyer, metier
 BODACC = "https://bodacc-datadila.opendatasoft.com/api/explore/v2.1/catalog/datasets/annonces-commerciales/records"
 ANNUAIRE = "https://recherche-entreprises.api.gouv.fr/search"
 JOURS = int(os.environ.get("JOURS", "10"))
+compte_annonces = Counter()
 
 
 def lire(url):
@@ -55,11 +56,19 @@ def annonces():
         decalage += 100
 
 
+def numeros(v):
+    """Tous les numéros SIREN écrits dans un champ (texte, liste ou JSON imbriqué)."""
+    t = v if isinstance(v, str) else json.dumps(v or "", ensure_ascii=False)
+    return {re.sub(r"\D", "", x) for x in re.findall(r"(?<!\d)\d{3}[ .\u00a0]?\d{3}[ .\u00a0]?\d{3}(?!\d)", t)}
+
+
 def sirens(a):
-    """Le champ « registre » porte l'acheteur ; les anciens propriétaires sont dans un autre champ."""
-    brut = a.get("registre")
-    brut = brut if isinstance(brut, list) else re.split(r"[,;]", str(brut or ""))
-    return {s for s in (re.sub(r"\D", "", str(x)) for x in brut) if len(s) == 9}
+    """L'acheteur seulement. « registre » cite aussi le vendeur : on retire les anciens propriétaires et exploitants."""
+    anciens = numeros(a.get("listeprecedentproprietaire")) | numeros(a.get("listeprecedentexploitant"))
+    tous = numeros(a.get("registre"))
+    compte_annonces["avec ancien propriétaire connu" if anciens else "vendeur non précisé"] += 1
+    acheteurs = numeros(a.get("listepersonnes")) & tous or tous
+    return acheteurs - anciens
 
 
 def fiche(siren):
@@ -113,6 +122,7 @@ def main():
         par_metier[m[0]] += 1
         par_dept[cp[:2]] += 1
     print("BODACC, %d jours :" % JOURS, ", ".join("%s %d" % c for c in compte.items()))
+    print("Annonces :", dict(compte_annonces))
     print("Dans nos métiers : %d · %s" % (len(garde), ", ".join("%s %d" % c for c in par_metier.most_common())))
     print("Par département :", ", ".join("%s %d" % c for c in par_dept.most_common()))
     ajoutees = sum(envoyer(garde[i:i + 500])["nouvelles"] for i in range(0, len(garde), 500))
