@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chercheur Alzheimer</title>
+<style>
+  :root {
+    --fond: #14161a;
+    --carte: #1c1f25;
+    --bord: #2a2e36;
+    --texte: #e8e9ec;
+    --doux: #9aa0ab;
+    --faible: #6b717c;
+    --accent: #c9a227;
+    --vert: #4f9d69;
+    --rouge: #b4554b;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--fond); color: var(--texte);
+    font: 15px/1.55 -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  header {
+    border-bottom: 1px solid var(--bord); padding: 20px 28px;
+    display: flex; align-items: baseline; gap: 18px; flex-wrap: wrap;
+    position: sticky; top: 0; background: rgba(20,22,26,.94);
+    backdrop-filter: blur(8px); z-index: 10;
+  }
+  h1 { font-size: 17px; font-weight: 600; margin: 0; letter-spacing: .2px; }
+  .etat { font-size: 13px; color: var(--doux); display: flex; align-items: center; gap: 7px; }
+  .pastille { width: 7px; height: 7px; border-radius: 50%; background: var(--faible); }
+  .pastille.vive { background: var(--vert); animation: pulse 2s infinite; }
+  .pastille.souci { background: var(--rouge); }
+  @keyframes pulse { 0%,100% { opacity: 1 } 50% { opacity: .35 } }
+  header .pousse { margin-left: auto; display: flex; gap: 8px; }
+  button {
+    font: inherit; font-size: 13px; padding: 7px 15px; border-radius: 7px;
+    border: 1px solid var(--bord); background: var(--carte); color: var(--texte);
+    cursor: pointer; transition: border-color .15s, background .15s;
+  }
+  button:hover { border-color: #3c424d; background: #232730; }
+  button.principal { background: var(--accent); border-color: var(--accent); color: #17191d; font-weight: 600; }
+  button.principal:hover { background: #d8af2c; }
+  button:disabled { opacity: .4; cursor: default; }
+  main { padding: 26px 28px 60px; max-width: 1180px; margin: 0 auto; }
+  .chiffres { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 26px; }
+  .chiffre { background: var(--carte); border: 1px solid var(--bord); border-radius: 10px; padding: 14px 16px; }
+  .chiffre .v { font-size: 25px; font-weight: 600; font-variant-numeric: tabular-nums; letter-spacing: -.5px; }
+  .chiffre .l { font-size: 11.5px; color: var(--doux); text-transform: uppercase; letter-spacing: .6px; margin-top: 3px; }
+  .jauge { height: 3px; background: var(--bord); border-radius: 2px; overflow: hidden; margin-bottom: 26px; }
+  .jauge > i { display: block; height: 100%; background: var(--accent); width: 0; transition: width .4s; }
+  h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .8px; color: var(--doux);
+       font-weight: 600; margin: 30px 0 12px; }
+  .piste {
+    background: var(--carte); border: 1px solid var(--bord); border-radius: 10px;
+    padding: 15px 17px; margin-bottom: 10px;
+  }
+  .piste.forte { border-color: #6d5a1c; }
+  .piste .tete { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+  .piste .nom { font-weight: 600; font-size: 15.5px; }
+  .piste .note {
+    font-size: 11.5px; font-variant-numeric: tabular-nums; padding: 2px 8px; border-radius: 20px;
+    border: 1px solid var(--bord); color: var(--doux); margin-left: auto;
+  }
+  .piste.forte .note { border-color: var(--accent); color: var(--accent); }
+  .piste .sous { font-size: 13px; color: var(--doux); margin-top: 2px; }
+  .piste p { margin: 9px 0 0; font-size: 14px; }
+  .piste .detail { font-size: 12.5px; color: var(--faible); margin-top: 9px; line-height: 1.6; }
+  .piste .detail b { color: var(--doux); font-weight: 500; }
+  .vide { color: var(--faible); font-size: 14px; padding: 18px 0; }
+  .journal {
+    font: 12px/1.75 ui-monospace, SFMono-Regular, Menlo, monospace;
+    background: #101215; border: 1px solid var(--bord); border-radius: 10px;
+    padding: 13px 15px; max-height: 260px; overflow-y: auto; color: var(--faible);
+  }
+  .journal .ok { color: var(--doux); }
+  .journal .bien { color: var(--vert); }
+  .journal .mal { color: var(--rouge); }
+  .avis {
+    background: #1a1712; border: 1px solid #3a3020; border-radius: 10px;
+    padding: 13px 16px; font-size: 13.5px; color: #cdbf9a; margin-bottom: 22px;
+  }
+  .onglets { display: flex; gap: 4px; margin: 30px 0 14px; border-bottom: 1px solid var(--bord); }
+  .onglets button { border: 0; background: none; border-radius: 0; padding: 9px 14px; color: var(--doux); }
+  .onglets button.actif { color: var(--texte); box-shadow: inset 0 -2px 0 var(--accent); }
+  .onglets button:hover { background: none; color: var(--texte); }
+</style>
+</head>
+<body>
+<header>
+  <h1>Chercheur Alzheimer</h1>
+  <div class="etat"><span class="pastille" id="pastille"></span><span id="etat">à l'arrêt</span></div>
+  <div class="pousse">
+    <button id="rapport">Rapport</button>
+    <button id="marche" class="principal">Démarrer</button>
+  </div>
+</header>
+
+<main>
+  <div class="avis" id="avis">
+    Qwen doit tourner dans LM Studio sur ce Mac, serveur en marche. Laisse cette fenêtre ouverte :
+    le chercheur travaille tant qu'elle est là. Tout ce qu'il trouve est une piste à vérifier,
+    jamais une conclusion, et rien ici n'est un conseil médical.
+  </div>
+
+  <div class="chiffres">
+    <div class="chiffre"><div class="v" id="n-faits">0</div><div class="l">dossiers examinés</div></div>
+    <div class="chiffre"><div class="v" id="n-restants">—</div><div class="l">restants</div></div>
+    <div class="chiffre"><div class="v" id="n-pistes">0</div><div class="l">pistes retenues</div></div>
+    <div class="chiffre"><div class="v" id="n-idees">0</div><div class="l">idées libres</div></div>
+    <div class="chiffre"><div class="v" id="n-heures">0 h</div><div class="l">temps de travail</div></div>
+  </div>
+  <div class="jauge"><i id="jauge"></i></div>
+
+  <div class="onglets">
+    <button class="actif" data-vue="pistes">Pistes</button>
+    <button data-vue="idees">Idées libres</button>
+    <button data-vue="journal">Journal</button>
+  </div>
+
+  <div id="vue-pistes"><div class="vide">Rien encore. Clique sur Démarrer.</div></div>
+  <div id="vue-idees" hidden><div class="vide">Rien encore.</div></div>
+  <div id="vue-journal" hidden><div class="journal" id="journal"></div></div>
+</main>
+
+<script>
+"use strict";
+
+const QWEN = "http://127.0.0.1:1234/v1/chat/completions";
+const MODELE = "qwen/qwen3.5-9b";
+const CLE = "chercheur-alzheimer-2";
+const PART_IDEES = 0.18;   // une analyse sur six est une idée libre
+
+let base = { dossiers: [], cibles: [] };
+let etat = { faits: {}, pistes: [], idees: [], secondes: 0, curseur: 0 };
+let marche = false, debutTour = 0;
+
+/* ---------------------------------------------------------- mémoire */
+function charger() {
+  try {
+    const b = localStorage.getItem(CLE);
+    if (b) etat = Object.assign(etat, JSON.parse(b));
+  } catch (e) { note("mémoire illisible, on repart de zéro", "mal"); }
+}
+function garder() {
+  try { localStorage.setItem(CLE, JSON.stringify(etat)); }
+  catch (e) {
+    etat.idees = etat.idees.slice(0, 120);
+    etat.pistes = etat.pistes.slice(0, 200);
+    try { localStorage.setItem(CLE, JSON.stringify(etat)); } catch (e2) {}
+  }
+}
+
+/* ---------------------------------------------------------- journal */
+function note(txt, classe) {
+  const j = document.getElementById("journal");
+  const h = new Date().toLocaleTimeString("fr-FR", { hour: "2-digit", minute: "2-digit" });
+  const l = document.createElement("div");
+  l.className = classe || "";
+  l.textContent = `${h}  ${txt}`;
+  j.prepend(l);
+  while (j.childElementCount > 300) j.lastElementChild.remove();
+}
+
+/* ------------------------------------------------- l'appel à Qwen */
+async function demander(consigne, question, grille, jetons) {
+  const r = await fetch(QWEN, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: MODELE,
+      messages: [{ role: "system", content: consigne }, { role: "user", content: question }],
+      temperature: grille.libre ? 0.75 : 0,
+      max_tokens: jetons || 900,
+      response_format: { type: "json_schema", json_schema: { name: "fiche", strict: true, schema: grille.schema } }
+    })
+  });
+  if (!r.ok) throw new Error("Qwen " + r.status);
+  const d = await r.json();
+  return JSON.parse(d.choices[0].message.content);
+}
+
+/* ------------------------------ mission A : examiner un médicament */
+const GRILLE_A = { schema: {
+  type: "object",
+  properties: {
+    role_de_la_cible: { type: "string", enum: [
+      "elle aggrave la maladie", "elle protege du cerveau", "la fiche ne permet pas de trancher" ] },
+    preuve_du_role: { type: "string" },
+    ce_que_fait_le_medicament: { type: "string", enum: [
+      "il bloque la cible", "il active la cible", "il s'y fixe sans qu'on sache l'effet" ] },
+    bon_sens: { type: "string", enum: [
+      "le medicament va dans le bon sens", "il va dans le mauvais sens", "impossible a dire" ] },
+    atteint_le_cerveau: { type: "string", enum: [
+      "probablement oui", "probablement non", "inconnu" ] },
+    pourquoi_le_cerveau: { type: "string" },
+    interet: { type: "string", enum: [
+      "piste serieuse", "piste faible", "sans interet" ] },
+    a_verifier: { type: "string" },
+    explication: { type: "string" }
+  },
+  required: ["role_de_la_cible","preuve_du_role","ce_que_fait_le_medicament","bon_sens",
+             "atteint_le_cerveau","pourquoi_le_cerveau","interet","a_verifier","explication"]
+}};
+
+const CONSIGNE_A = `Tu es chercheur. On te donne un medicament deja autorise chez l'humain pour une autre maladie, et une proteine impliquee dans la maladie d'Alzheimer sur laquelle ce medicament agit. Personne ne l'a encore teste contre Alzheimer.
+
+Tu dois dire si cela vaut la peine d'etre essaye.
+
+role_de_la_cible : lis la fonction de la proteine. Si son exces, son accumulation ou son activite abime les neurones, elle aggrave. Si elle nettoie, repare, protege ou nourrit les neurones, elle protege. Si la fiche ne le dit pas, dis-le.
+preuve_du_role : recopie le bout de la fonction qui te fait dire cela.
+
+bon_sens : croise les deux precedents.
+- la cible aggrave ET le medicament la bloque => bon sens.
+- la cible protege ET le medicament l'active => bon sens.
+- l'inverse dans les deux cas => mauvais sens.
+- sinon => impossible a dire.
+
+atteint_le_cerveau : un anticorps ou une grosse proteine passe tres mal dans le cerveau. Une petite molecule passe souvent. Si tu ne sais pas, dis inconnu.
+pourquoi_le_cerveau : en une phrase.
+
+interet : piste serieuse seulement si le sens est bon ET que le medicament a une chance d'atteindre le cerveau.
+a_verifier : la seule chose qu'il faudrait mesurer en premier pour trancher.
+explication : deux phrases simples, en francais, pour quelqu'un qui n'est pas medecin.
+
+N'invente rien que la fiche ne contient pas.`;
+
+function noterA(f, d) {
+  let n = 0;
+  if (f.bon_sens === "le medicament va dans le bon sens") n += 4;
+  else if (f.bon_sens === "impossible a dire") n += 1;
+  if (f.atteint_le_cerveau === "probablement oui") n += 3;
+  else if (f.atteint_le_cerveau === "inconnu") n += 1;
+  const s = d.score_lien_alzheimer || 0;
+  if (s >= 0.5) n += 2; else if (s >= 0.3) n += 1;
+  if (f.interet === "piste serieuse") n += 2;
+  // une preuve genetique humaine vaut plus qu'un indice de litterature
+  const p = d.preuves_du_lien || {};
+  if ((p.genetic_association || 0) >= 0.3) n += 1;
+  return n;  // sur 12
+}
+
+function questionA(d) {
+  return `MEDICAMENT : ${d.medicament}
+Type : ${d.type}
+Ce qu'il fait : ${d.mecanisme || "non precise"} (${d.action || "?"})
+Ce qu'il soigne aujourd'hui : ${(d.soigne_aujourdhui || []).join(", ") || "non precise"}
+
+PROTEINE VISEE : ${d.cible} — ${d.cible_nom}
+Famille : ${d.cible_famille || "non precisee"}
+Fonction : ${d.cible_fonction || "non precisee"}
+
+LIEN AVEC ALZHEIMER : ${d.score_lien_alzheimer} sur 1
+Types de preuves : ${Object.entries(d.preuves_du_lien || {}).map(([k, v]) => k + " " + v).join(", ") || "aucune"}`;
+}
+
+/* ------------------------------------ mission B : une idée libre */
+const GRILLE_B = { libre: true, schema: {
+  type: "object",
+  properties: {
+    idee: { type: "string" },
+    faits_utilises: { type: "array", items: { type: "string" } },
+    pourquoi_ca_pourrait_marcher: { type: "string" },
+    comment_la_tester: { type: "string" },
+    ce_qui_pourrait_la_tuer: { type: "string" }
+  },
+  required: ["idee","faits_utilises","pourquoi_ca_pourrait_marcher","comment_la_tester","ce_qui_pourrait_la_tuer"]
+}};
+
+const CONSIGNE_B = `Tu es chercheur et on te laisse proposer librement une piste contre la maladie d'Alzheimer.
+
+On te donne quelques proteines impliquees dans la maladie, avec leur fonction, et quelques medicaments autorises avec ce qu'ils font.
+
+Propose UNE idee : une association de deux medicaments, un detournement inattendu, un mecanisme auquel personne ne semble avoir pense. Vise haut, mais reste honnete.
+
+Regle absolue : faits_utilises doit citer les elements precis du dossier sur lesquels ton idee repose, recopies. Une idee que tu ne peux rattacher a aucun fait donne ne vaut rien : dans ce cas dis-le dans l'idee.
+
+ce_qui_pourrait_la_tuer : la raison la plus serieuse pour laquelle ton idee pourrait ne pas marcher. Sois dur avec toi-meme.
+
+comment_la_tester : la premiere experience concrete a faire.
+
+Ecris en francais simple.`;
+
+function questionB() {
+  const tire = (liste, n) => liste.slice().sort(() => Math.random() - .5).slice(0, n);
+  const cs = tire(base.cibles.slice(0, 150), 4);
+  const ms = tire(base.dossiers.filter(d => d.a_examiner), 4);
+  return `PROTEINES IMPLIQUEES DANS ALZHEIMER
+${cs.map(c => `- ${c.gene} (${c.nom}) — lien ${c.score_alzheimer} — ${(c.fonction || "").slice(0, 280)}`).join("\n")}
+
+MEDICAMENTS AUTORISES DISPONIBLES
+${ms.map(m => `- ${m.medicament} : ${m.mecanisme || "?"} — vise ${m.cible} — soigne aujourd'hui ${(m.soigne_aujourdhui || []).slice(0,3).join(", ") || "?"}`).join("\n")}`;
+}
+
+/* ------------------------------------------------- la boucle */
+async function unTour() {
+  const restants = base.dossiers.filter((d, i) => d.a_examiner && !etat.faits["d" + i]);
+  const faireIdee = Math.random() < PART_IDEES && base.dossiers.length > 0;
+
+  if (!faireIdee && restants.length === 0 && base.dossiers.length) {
+    note("tous les dossiers sont examinés — je continue sur les idées libres", "ok");
+  }
+
+  if (faireIdee || restants.length === 0) {
+    const f = await demander(CONSIGNE_B, questionB(), GRILLE_B, 1100);
+    if (f.faits_utilises && f.faits_utilises.length) {
+      etat.idees.unshift({ ...f, le: Date.now() });
+      note("idée : " + String(f.idee).slice(0, 90), "ok");
+    } else {
+      note("idée écartée : rattachée à aucun fait", "mal");
+    }
+    return;
+  }
+
+  const d = restants[0];
+  const i = base.dossiers.indexOf(d);
+  const f = await demander(CONSIGNE_A, questionA(d), GRILLE_A, 900);
+  const n = noterA(f, d);
+  etat.faits["d" + i] = n;
+
+  if (n >= 7) {
+    etat.pistes.push({ ...f, note: n, medicament: d.medicament, cible: d.cible,
+      cible_nom: d.cible_nom, soigne: d.soigne_aujourdhui, mecanisme: d.mecanisme,
+      lien: d.score_lien_alzheimer, le: Date.now() });
+    etat.pistes.sort((a, b) => b.note - a.note);
+    note(`${n}/12  ${d.medicament} → ${d.cible}  — retenu`, "bien");
+  } else {
+    note(`${n}/12  ${d.medicament} → ${d.cible}`);
+  }
+}
+
+async function boucle() {
+  while (marche) {
+    const t = Date.now();
+    try {
+      await unTour();
+      document.getElementById("pastille").className = "pastille vive";
+      document.getElementById("etat").textContent = "au travail";
+    } catch (e) {
+      document.getElementById("pastille").className = "pastille souci";
+      document.getElementById("etat").textContent = "Qwen ne répond pas";
+      note("Qwen ne répond pas (" + e.message + ") — nouvel essai dans 30 s", "mal");
+      await new Promise(r => setTimeout(r, 30000));
+    }
+    etat.secondes += (Date.now() - t) / 1000;
+    garder(); dessiner();
+    await new Promise(r => setTimeout(r, 400));
+  }
+}
+
+/* ------------------------------------------------- affichage */
+function dessiner() {
+  const faits = Object.keys(etat.faits).length;
+  const total = base.dossiers.filter(d => d.a_examiner).length;
+  document.getElementById("n-faits").textContent = faits;
+  document.getElementById("n-restants").textContent = total ? Math.max(0, total - faits) : "—";
+  document.getElementById("n-pistes").textContent = etat.pistes.length;
+  document.getElementById("n-idees").textContent = etat.idees.length;
+  const h = etat.secondes / 3600;
+  document.getElementById("n-heures").textContent = h < 1 ? Math.round(etat.secondes / 60) + " min" : h.toFixed(1) + " h";
+  document.getElementById("jauge").style.width = total ? (100 * faits / total) + "%" : "0%";
+
+  const vp = document.getElementById("vue-pistes");
+  if (!etat.pistes.length) vp.innerHTML = '<div class="vide">Aucune piste retenue pour l\'instant.</div>';
+  else vp.innerHTML = etat.pistes.slice(0, 60).map(p => `
+    <div class="piste ${p.note >= 9 ? "forte" : ""}">
+      <div class="tete">
+        <span class="nom">${ech(p.medicament)}</span>
+        <span class="sous">→ ${ech(p.cible)} · ${ech(p.cible_nom || "")}</span>
+        <span class="note">${p.note}/12</span>
+      </div>
+      <p>${ech(p.explication || "")}</p>
+      <div class="detail">
+        <b>Soigne aujourd'hui :</b> ${ech((p.soigne || []).slice(0,4).join(", ") || "non précisé")}<br>
+        <b>Effet :</b> ${ech(p.ce_que_fait_le_medicament)} — ${ech(p.bon_sens)}<br>
+        <b>Cerveau :</b> ${ech(p.atteint_le_cerveau)} — ${ech(p.pourquoi_le_cerveau || "")}<br>
+        <b>À vérifier :</b> ${ech(p.a_verifier || "")}
+      </div>
+    </div>`).join("");
+
+  const vi = document.getElementById("vue-idees");
+  if (!etat.idees.length) vi.innerHTML = '<div class="vide">Aucune idée pour l\'instant.</div>';
+  else vi.innerHTML = etat.idees.slice(0, 40).map(i => `
+    <div class="piste">
+      <div class="tete"><span class="nom">${ech(String(i.idee).slice(0, 150))}</span></div>
+      <p>${ech(i.pourquoi_ca_pourrait_marcher || "")}</p>
+      <div class="detail">
+        <b>S'appuie sur :</b> ${ech((i.faits_utilises || []).join(" · "))}<br>
+        <b>Test :</b> ${ech(i.comment_la_tester || "")}<br>
+        <b>Ce qui pourrait la tuer :</b> ${ech(i.ce_qui_pourrait_la_tuer || "")}
+      </div>
+    </div>`).join("");
+}
+
+function ech(s) {
+  return String(s == null ? "" : s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+}
+
+/* ------------------------------------------------- commandes */
+document.getElementById("marche").onclick = () => {
+  marche = !marche;
+  const b = document.getElementById("marche");
+  b.textContent = marche ? "Mettre en pause" : "Démarrer";
+  b.classList.toggle("principal", !marche);
+  if (marche) { note("chercheur en marche", "ok"); boucle(); }
+  else {
+    note("en pause");
+    document.getElementById("pastille").className = "pastille";
+    document.getElementById("etat").textContent = "en pause";
+  }
+};
+
+document.getElementById("rapport").onclick = () => {
+  const l = [];
+  l.push("# Rapport du chercheur Alzheimer");
+  l.push("");
+  l.push(`Fait le ${new Date().toLocaleString("fr-FR")}.`);
+  l.push(`${Object.keys(etat.faits).length} dossiers examinés, ${(etat.secondes/3600).toFixed(1)} h de travail.`);
+  l.push(`${etat.pistes.length} pistes retenues, ${etat.idees.length} idées libres.`);
+  l.push("");
+  l.push("## Les pistes, de la plus forte à la plus faible");
+  l.push("");
+  etat.pistes.slice(0, 40).forEach((p, n) => {
+    l.push(`### ${n + 1}. ${p.medicament} → ${p.cible} (${p.note}/12)`);
+    l.push("");
+    l.push(p.explication || "");
+    l.push("");
+    l.push(`- Soigne aujourd'hui : ${(p.soigne || []).join(", ") || "non précisé"}`);
+    l.push(`- Ce qu'il fait sur la cible : ${p.mecanisme || "?"} — ${p.ce_que_fait_le_medicament}`);
+    l.push(`- Sens de l'effet : ${p.bon_sens}`);
+    l.push(`- Rôle de la cible : ${p.role_de_la_cible} (« ${(p.preuve_du_role || "").slice(0,200)} »)`);
+    l.push(`- Atteint le cerveau : ${p.atteint_le_cerveau} — ${p.pourquoi_le_cerveau}`);
+    l.push(`- Lien de la cible avec Alzheimer : ${p.lien} sur 1`);
+    l.push(`- À vérifier en premier : ${p.a_verifier}`);
+    l.push("");
+  });
+  l.push("## Les idées libres");
+  l.push("");
+  etat.idees.slice(0, 30).forEach((i, n) => {
+    l.push(`### Idée ${n + 1}`);
+    l.push("");
+    l.push(i.idee);
+    l.push("");
+    l.push(`- Pourquoi : ${i.pourquoi_ca_pourrait_marcher}`);
+    l.push(`- S'appuie sur : ${(i.faits_utilises || []).join(" ; ")}`);
+    l.push(`- Comment la tester : ${i.comment_la_tester}`);
+    l.push(`- Ce qui pourrait la tuer : ${i.ce_qui_pourrait_la_tuer}`);
+    l.push("");
+  });
+  l.push("---");
+  l.push("");
+  l.push("Fiches remplies par un modèle local à partir de bases publiques (Open Targets, ClinicalTrials.gov).");
+  l.push("Ce sont des pistes à vérifier, pas des conclusions. Rien ici n'est un conseil médical.");
+
+  const nom = "rapport-chercheur-" + new Date().toISOString().slice(0, 10) + ".md";
+  const texte = l.join("\n");
+  (async () => {
+    const d = await claude.use("downloads");
+    if (!d) { note("téléchargement indisponible ici — le rapport reste en mémoire", "mal"); return; }
+    try { await d.save({ filename: nom, data: texte }); note("rapport exporté", "ok"); }
+    catch (e) { note("export refusé", "mal"); }
+  })();
+};
+
+document.querySelectorAll(".onglets button").forEach(b => {
+  b.onclick = () => {
+    document.querySelectorAll(".onglets button").forEach(x => x.classList.remove("actif"));
+    b.classList.add("actif");
+    ["pistes", "idees", "journal"].forEach(v => {
+      document.getElementById("vue-" + v).hidden = (v !== b.dataset.vue);
+    });
+  };
+});
+
+window.addEventListener("beforeunload", e => {
+  if (marche) { e.preventDefault(); e.returnValue = ""; }
+});
+
+/* ------------------------------------------------- démarrage */
+(async () => {
+  charger();
+  try {
+    const [d, c] = await Promise.all([
+      fetch("base/dossiers.json").then(r => r.json()),
+      fetch("base/cibles.json").then(r => r.json())
+    ]);
+    base.dossiers = d; base.cibles = c;
+    const n = d.filter(x => x.a_examiner).length;
+    note(`base chargée : ${d.length} couples médicament-cible, ${n} jamais testés contre Alzheimer`, "ok");
+  } catch (e) {
+    note("la base ne se charge pas : " + e.message, "mal");
+  }
+  dessiner();
+})();
+</script>
+</body>
+</html>

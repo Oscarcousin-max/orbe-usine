@@ -1,0 +1,12 @@
+{
+ "construite_le": "2027-01-02 12:47",
+ "cibles": 400,
+ "medicaments": 2426,
+ "essais_cliniques": 4382,
+ "dossiers": 2426,
+ "dossiers_a_examiner": 1413,
+ "sources": [
+  "Open Targets Platform (cibles, medicaments, mecanismes)",
+  "ClinicalTrials.gov (essais deja menes)"
+ ]
+}
